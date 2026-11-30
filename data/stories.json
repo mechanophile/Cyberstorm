@@ -1,7 +1,513 @@
 {
- "updatedAt": "2026-11-30T16:00:54.169Z",
+ "updatedAt": "2026-11-30T16:30:59.606Z",
  "sample": false,
  "stories": [
+  {
+   "id": "1859e7b61d",
+   "title": "​British Prime Minister Warns of AI Tool Use in Cyberattack on Welfare Systems",
+   "headline": "​British Prime Minister Warns of AI Tool Use in Cyberattack on Welfare Systems",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "​British Prime Minister Warns of AI Tool Use in Cyberattack on Welfare Systems The420",
+   "how": "Not yet reported.",
+   "status": "Warning issued",
+   "tone": "amber",
+   "statusText": "Reported as: warning issued.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:27:03.000Z",
+   "updatedAt": "2026-11-30T16:27:03.000Z",
+   "sourceName": "The420",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2xZUFltcS14b0ltTUZEUmgzZmljY0JOcUFmNjFhaWdlT0s3bGNUcU53cWdWQ3ltOGhaQ0ptNmdtWmo3bmJscDZyeTJSWmVGdDRldWFETVVkMVBkZHJTZTFUUmxRU3N3eGtQZlhVcUhxNW84bVlPMk05dWJOZE1KdTFkSV9tc1pvd20zRXphODhHN285Ykw3M1RLZlFyX05EZks5SE5fSEFGdVFWaWdlbHRuaXJSaG8zeE5RNDNNQ1hFTV95TGxtbUh3QnB1M1ZKdEI3SERaTFdicXJKNE91b3ZXTDkzLXZkbW03UVZB?oc=5",
+   "sources": [
+    {
+     "name": "The420",
+     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2xZUFltcS14b0ltTUZEUmgzZmljY0JOcUFmNjFhaWdlT0s3bGNUcU53cWdWQ3ltOGhaQ0ptNmdtWmo3bmJscDZyeTJSWmVGdDRldWFETVVkMVBkZHJTZTFUUmxRU3N3eGtQZlhVcUhxNW84bVlPMk05dWJOZE1KdTFkSV9tc1pvd20zRXphODhHN285Ykw3M1RLZlFyX05EZks5SE5fSEFGdVFWaWdlbHRuaXJSaG8zeE5RNDNNQ1hFTV95TGxtbUh3QnB1M1ZKdEI3SERaTFdicXJKNE91b3ZXTDkzLXZkbW03UVZB?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:27:03.000Z",
+     "text": "​British Prime Minister Warns of AI Tool Use in Cyberattack on Welfare Systems",
+     "source": "The420"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "bff2b2c071",
+   "title": "Hackers exploit critical WP Rocket flaw to run PHP code on WordPress sites",
+   "headline": "Hackers exploit critical WP Rocket flaw to run PHP code on WordPress sites",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Hackers exploit critical WP Rocket flaw to run PHP code on WordPress sites Mezha.net",
+   "how": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. (reported by BleepingComputer)",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:24:51.000Z",
+   "updatedAt": "2026-11-30T16:24:51.000Z",
+   "sourceName": "Mezha.net",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmR1SjFicERtN1NodHNIa3lmUVhkTFR2VmU4M0N2YmljNnFWMlJDYkRZSjNHRENSdHJ6UDdDMUdoTTNyLVJ3Z29RR2I0UVl0bGl6VWota3lMNFY3TEdzclVXYjdiSG5TTEFqWENzS2sxYXVMaDlNX2Vib0VsSlE2R0g5RTVHcExSUko0?oc=5",
+   "sources": [
+    {
+     "name": "Mezha.net",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObmR1SjFicERtN1NodHNIa3lmUVhkTFR2VmU4M0N2YmljNnFWMlJDYkRZSjNHRENSdHJ6UDdDMUdoTTNyLVJ3Z29RR2I0UVl0bGl6VWota3lMNFY3TEdzclVXYjdiSG5TTEFqWENzS2sxYXVMaDlNX2Vib0VsSlE2R0g5RTVHcExSUko0?oc=5"
+    },
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:20:14.000Z",
+     "text": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "source": "BleepingComputer"
+    },
+    {
+     "at": "2026-11-30T16:24:51.000Z",
+     "text": "Hackers exploit critical WP Rocket flaw to run PHP code on WordPress sites",
+     "source": "Mezha.net"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "cbe2d9ce74",
+   "title": "Czechia shuts down eDoklady after cyberattack; people must carry physical ID",
+   "headline": "Czechia shuts down eDoklady after cyberattack; people must carry physical ID",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Czechia shuts down eDoklady after cyberattack; people must carry physical ID Expats.cz",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:19:00.000Z",
+   "updatedAt": "2026-11-30T16:19:00.000Z",
+   "sourceName": "Expats.cz",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVBHNVV1RFdBRmdNakpMU2dNUnQ5cExURk5jQ3E1WEtUTGJNZDFJMEV6aGMxQ1EtQW5tWXNjOEx0OWJFMTcxNW5fWXlET0J0Z0ZYcURZQkV2V3JQcWg2dTNIZG1Vem56VllRN21weTdzU0paenVfZjRxbXdjQjdzWW15dkxScDZvdDNtNlVFZnl6MGZ5c3pZSVpCQ3ZJLWlNelV0bEJCUXhxWkw5TUlsdTM0N2x1aDA?oc=5",
+   "sources": [
+    {
+     "name": "Expats.cz",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSVBHNVV1RFdBRmdNakpMU2dNUnQ5cExURk5jQ3E1WEtUTGJNZDFJMEV6aGMxQ1EtQW5tWXNjOEx0OWJFMTcxNW5fWXlET0J0Z0ZYcURZQkV2V3JQcWg2dTNIZG1Vem56VllRN21weTdzU0paenVfZjRxbXdjQjdzWW15dkxScDZvdDNtNlVFZnl6MGZ5c3pZSVpCQ3ZJLWlNelV0bEJCUXhxWkw5TUlsdTM0N2x1aDA?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:19:00.000Z",
+     "text": "Czechia shuts down eDoklady after cyberattack; people must carry physical ID",
+     "source": "Expats.cz"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "9368b4d3f1",
+   "title": "Cameroon Flags Nearly CFAF 18 Billion in Financial Flows Linked to Online Fraud",
+   "headline": "Cameroon Flags Nearly CFAF 18 Billion in Financial Flows Linked to Online Fraud",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Cameroon Flags Nearly CFAF 18 Billion in Financial Flows Linked to Online Fraud Business in Cameroon",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:17:14.000Z",
+   "updatedAt": "2026-11-30T16:17:14.000Z",
+   "sourceName": "Business in Cameroon",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWFdpUE8yTGZ6a1h3THo3Q2lQQlVmOEJodXBUeFc3TkMzUnhiQWJpdjY4RW8yY0xpVnB2MUQ0NEtRWUVGdloyZzgzVVptaHFxbFEwQUFKTnhzNVVSVUEza0QyNHozblc1VnlITVVwSW5jRjBSZUNXbVNjUTN2UEVLYUtPMUtiaUdQWnNjSkN0RV9PaGNrOXdodUtYNWgzd3pkOWQ2emtxdEYyTnV1QlRUcFBiXzN1YlZVNmhDVnVHTmlyVm13aHlvWlZiMmFDQVktTWdqSm9rTVd6bDQ?oc=5",
+   "sources": [
+    {
+     "name": "Business in Cameroon",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQWFdpUE8yTGZ6a1h3THo3Q2lQQlVmOEJodXBUeFc3TkMzUnhiQWJpdjY4RW8yY0xpVnB2MUQ0NEtRWUVGdloyZzgzVVptaHFxbFEwQUFKTnhzNVVSVUEza0QyNHozblc1VnlITVVwSW5jRjBSZUNXbVNjUTN2UEVLYUtPMUtiaUdQWnNjSkN0RV9PaGNrOXdodUtYNWgzd3pkOWQ2emtxdEYyTnV1QlRUcFBiXzN1YlZVNmhDVnVHTmlyVm13aHlvWlZiMmFDQVktTWdqSm9rTVd6bDQ?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:17:14.000Z",
+     "text": "Cameroon Flags Nearly CFAF 18 Billion in Financial Flows Linked to Online Fraud",
+     "source": "Business in Cameroon"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "f133b5590a",
+   "title": "Chinese Nat’l Wanted for Illegal Online Gambling, Fraud Arrested at Athens Airport",
+   "headline": "Chinese Nat’l Wanted for Illegal Online Gambling, Fraud Arrested at Athens Airport",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Chinese Nat’l Wanted for Illegal Online Gambling, Fraud Arrested at Athens Airport tovima.com",
+   "how": "Not yet reported.",
+   "status": "Arrests made",
+   "tone": "green",
+   "statusText": "Reported as: arrests made.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:16:28.000Z",
+   "updatedAt": "2026-11-30T16:16:28.000Z",
+   "sourceName": "tovima.com",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0V5bUUwNndsRHRjQS1pQkcwVWkyMUlMeUhkZkhac3ZRLU5hRzEzRnF5X0hRczAwMDRHaHdzVms4Q2NfNnFjZTNlQ1d3RWIzajUtM0ZmTkUtTWxWNFN6Y29uc2tmamtDdklhNjFzZ3MyV3BfcnRRV2JKaXFWd0hOblhRS2dvZ0FQTGFOMUlwZHdRcUQ4THU0ZDI3cHhsMGZyRlphSUdMZkFseUVRekxB?oc=5",
+   "sources": [
+    {
+     "name": "tovima.com",
+     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPN0V5bUUwNndsRHRjQS1pQkcwVWkyMUlMeUhkZkhac3ZRLU5hRzEzRnF5X0hRczAwMDRHaHdzVms4Q2NfNnFjZTNlQ1d3RWIzajUtM0ZmTkUtTWxWNFN6Y29uc2tmamtDdklhNjFzZ3MyV3BfcnRRV2JKaXFWd0hOblhRS2dvZ0FQTGFOMUlwZHdRcUQ4THU0ZDI3cHhsMGZyRlphSUdMZkFseUVRekxB?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:16:28.000Z",
+     "text": "Chinese Nat’l Wanted for Illegal Online Gambling, Fraud Arrested at Athens Airport",
+     "source": "tovima.com"
+    }
+   ],
+   "breaking": false,
+   "ai": false
+  },
+  {
+   "id": "ee489c4503",
+   "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+   "headline": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+   "category": "Malware",
+   "country": "Ukraine",
+   "region": "Europe",
+   "what": "A Moscow court has ordered compulsory outpatient psychiatric treatment for a programmer accused of attacking Russian Post's systems in 2021, according to the Russian Legal Information Agency (RAPSI). The court found he had used malware to copy information without authorization, b",
+   "how": "Not yet reported.",
+   "status": "Arrests made",
+   "tone": "green",
+   "statusText": "Reported as: arrests made.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:15:00.000Z",
+   "updatedAt": "2026-11-30T16:15:00.000Z",
+   "sourceName": "The Register (Security)",
+   "sourceUrl": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
+   "sources": [
+    {
+     "name": "The Register (Security)",
+     "url": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:15:00.000Z",
+     "text": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+     "source": "The Register (Security)"
+    }
+   ],
+   "breaking": false,
+   "ai": false
+  },
+  {
+   "id": "915bb26d24",
+   "title": "Nature Human Behaviour Policy Analysis Calls for Upstream Safeguards Against Deepfake Pollution",
+   "headline": "Nature Human Behaviour Policy Analysis Calls for Upstream Safeguards Against Deepfake Pollution",
+   "category": "Deepfake",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Nature Human Behaviour Policy Analysis Calls for Upstream Safeguards Against Deepfake Pollution CASRAI",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:13:23.000Z",
+   "updatedAt": "2026-11-30T16:13:23.000Z",
+   "sourceName": "CASRAI",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczBaVVJnSnllam1pam1vQzF5WmhzclU1SVFCc3o0RWV1ZmFvNW92OTFOT2w2enBjT2t6ZkgySDFJaEl5V3FLdDNwM3R5YXdYZGpxVjA4TnVranVaS3l1SXB5UVRtdDgycEZuN1pxU3hrOEkwbFV2bmo0dWJUSHd3Y3JDR0dscHB6NnEwZ243SEc3LXYwNFhsU0hHSUF0a0R0cmt2Q1gwaDNCSHdMM0E?oc=5",
+   "sources": [
+    {
+     "name": "CASRAI",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOczBaVVJnSnllam1pam1vQzF5WmhzclU1SVFCc3o0RWV1ZmFvNW92OTFOT2w2enBjT2t6ZkgySDFJaEl5V3FLdDNwM3R5YXdYZGpxVjA4TnVranVaS3l1SXB5UVRtdDgycEZuN1pxU3hrOEkwbFV2bmo0dWJUSHd3Y3JDR0dscHB6NnEwZ243SEc3LXYwNFhsU0hHSUF0a0R0cmt2Q1gwaDNCSHdMM0E?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:13:23.000Z",
+     "text": "Nature Human Behaviour Policy Analysis Calls for Upstream Safeguards Against Deepfake Pollution",
+     "source": "CASRAI"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "11354b8080",
+   "title": "Retirement Systems of Alabama takes system offline after attempted cyberattack",
+   "headline": "Retirement Systems of Alabama takes system offline after attempted cyberattack",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Retirement Systems of Alabama takes system offline after attempted cyberattack Yellowhammer News",
+   "how": "Not yet reported.",
+   "status": "Ongoing",
+   "tone": "red",
+   "statusText": "Reported as: ongoing.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:10:11.000Z",
+   "updatedAt": "2026-11-30T16:10:11.000Z",
+   "sourceName": "Yellowhammer News",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDNaUEtLUW1JTUxkT2o3ajhsYXJOR2I0eFVwam9pb0JGbjltSU1nX1VmZnVaY1pqX2ZROG9kdGJWOW5jMVQ0OW1ma3hpdUoxZ2YxZWo5bmFYTzJ6RENTQWFaRzBtdDVWQXpkbjA2Nm90N1RKVkNuVXF4ZXhDZm1kb1dOT1FTbktXTkhQVUQtUjhKQ1BKdF9WY0VENlBBY2d0MW9rWmktUHc3S3Fy?oc=5",
+   "sources": [
+    {
+     "name": "Yellowhammer News",
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDNaUEtLUW1JTUxkT2o3ajhsYXJOR2I0eFVwam9pb0JGbjltSU1nX1VmZnVaY1pqX2ZROG9kdGJWOW5jMVQ0OW1ma3hpdUoxZ2YxZWo5bmFYTzJ6RENTQWFaRzBtdDVWQXpkbjA2Nm90N1RKVkNuVXF4ZXhDZm1kb1dOT1FTbktXTkhQVUQtUjhKQ1BKdF9WY0VENlBBY2d0MW9rWmktUHc3S3Fy?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:10:11.000Z",
+     "text": "Retirement Systems of Alabama takes system offline after attempted cyberattack",
+     "source": "Yellowhammer News"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "e233a7fece",
+   "title": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "headline": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Kazakh education platform has 2nd cyberattack, this time aimed at students The Record from Recorded Future News",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:08:18.000Z",
+   "updatedAt": "2026-11-30T16:08:18.000Z",
+   "sourceName": "The Record from Recorded Future News",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QVkJhQWY2T3BCZWFNMDhWU0dRV1dEczI5ZUwyWDNyQUdybl9xN0tFTWdEVEdXcFJFMlRuVjBQdXVEV3k5SHNKTWZ6NU1oRTFiUEI5OUN1WmNfZ3VNTHVyYVRDSUVGV3NzdGJV?oc=5",
+   "sources": [
+    {
+     "name": "The Record from Recorded Future News",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QVkJhQWY2T3BCZWFNMDhWU0dRV1dEczI5ZUwyWDNyQUdybl9xN0tFTWdEVEdXcFJFMlRuVjBQdXVEV3k5SHNKTWZ6NU1oRTFiUEI5OUN1WmNfZ3VNTHVyYVRDSUVGV3NzdGJV?oc=5"
+    },
+    {
+     "name": "The Record",
+     "url": "https://therecord.media/kazakhstan-bilimclass-second-breach"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T15:55:00.000Z",
+     "text": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+     "source": "The Record"
+    },
+    {
+     "at": "2026-11-30T16:08:18.000Z",
+     "text": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+     "source": "The Record from Recorded Future News"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "be67f69500",
+   "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+   "headline": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages CyberSecurityNews",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:03:59.000Z",
+   "updatedAt": "2026-11-30T16:03:59.000Z",
+   "sourceName": "CyberSecurityNews",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ISlpYak5UczdWOWN1RWZaQTNtY3dhOThJMXVwTjFIblR6dWNkczlfLUtocVBndV8wNm00aUI2U2JYZ1JKcjFIeW1xLUppQzc4d29pcWwyeGc4N3huazh0LUpsRkM5OHZBdzQyNWtFWUo4czc2MVJ0ONIBfkFVX3lxTE9OREV6YW9yVmtPcHNKMV9xZlVVWkg1a2lydkdnaUkwZERmZFJoamRoRWR3LXNuU1ZXaThkSG1Qb0VDYnVVWWREM1dobWRjOW1fQTI2WmtIa0V6endjdGltTVlUU2tlU1VGdGVzT1loZzF4RC1ORVNGNHFkTWp4Zw?oc=5",
+   "sources": [
+    {
+     "name": "CyberSecurityNews",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ISlpYak5UczdWOWN1RWZaQTNtY3dhOThJMXVwTjFIblR6dWNkczlfLUtocVBndV8wNm00aUI2U2JYZ1JKcjFIeW1xLUppQzc4d29pcWwyeGc4N3huazh0LUpsRkM5OHZBdzQyNWtFWUo4czc2MVJ0ONIBfkFVX3lxTE9OREV6YW9yVmtPcHNKMV9xZlVVWkg1a2lydkdnaUkwZERmZFJoamRoRWR3LXNuU1ZXaThkSG1Qb0VDYnVVWWREM1dobWRjOW1fQTI2WmtIa0V6endjdGltTVlUU2tlU1VGdGVzT1loZzF4RC1ORVNGNHFkTWp4Zw?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:03:59.000Z",
+     "text": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+     "source": "CyberSecurityNews"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "caa96ee1b4",
+   "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "headline": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+   "category": "Data Breach",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:02:56.000Z",
+   "updatedAt": "2026-11-30T16:02:56.000Z",
+   "sourceName": "The Hacker News",
+   "sourceUrl": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:02:56.000Z",
+     "text": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+     "source": "The Hacker News"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "cdb62d8384",
+   "title": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
+   "headline": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
+   "category": "AI Scams",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams WWD",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:02:23.000Z",
+   "updatedAt": "2026-11-30T16:02:23.000Z",
+   "sourceName": "WWD",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTh2NkNET0x4d3lqQXNnc2xRZFBBSVpLcGtGS2VPS1pOMjdqUmY4RGo2a2JVdEpPQl9lVUxOZlRlV0hVRkNDdU9GWmI4RmpNME1wcnNPZWl3VWp5Sk9UVTlUOEE2SmY1TTBhSW5YeFJZRlJuVkZPelg2cHN0UVVwdjRuc1BwTHJ1em5aakN6WGxpMHU2R0hSenpwSnduUUZES3pnWTk3S2lpM1E?oc=5",
+   "sources": [
+    {
+     "name": "WWD",
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTTh2NkNET0x4d3lqQXNnc2xRZFBBSVpLcGtGS2VPS1pOMjdqUmY4RGo2a2JVdEpPQl9lVUxOZlRlV0hVRkNDdU9GWmI4RmpNME1wcnNPZWl3VWp5Sk9UVTlUOEE2SmY1TTBhSW5YeFJZRlJuVkZPelg2cHN0UVVwdjRuc1BwTHJ1em5aakN6WGxpMHU2R0hSenpwSnduUUZES3pnWTk3S2lpM1E?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:02:23.000Z",
+     "text": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
+     "source": "WWD"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "67d4afeda7",
+   "title": "Trump Crypto Ventures Show Cracks Amid Loan Moves, Fraud Accusations",
+   "headline": "Trump Crypto Ventures Show Cracks Amid Loan Moves, Fraud Accusations",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Trump Crypto Ventures Show Cracks Amid Loan Moves, Fraud Accusations Investor's Business Daily",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T16:00:00.000Z",
+   "updatedAt": "2026-11-30T16:00:00.000Z",
+   "sourceName": "Investor's Business Daily",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUpEUHB4VDZOM2xOWkJyYmlrUURoSkxqNGlLVmdXampzNzREbE9vbFpOLXpzUEpxTEpCLUlFN1FNMEIzVmhTekRnbl9Tc1RIeVBHdDV2dzMwOTdkSEVoTE92amU1Y1lnbTNMMVJfSjRWR0UwWmpJWVZSajdkQ3h4cHlRWHdTOXNaR3UxY0ZHZHRVdmlDcWkzZVZWaDNwT3BsajJiLVQ1aEdwM1ZxTU9GZHRYUW1RbVVjM1JIVFZR?oc=5",
+   "sources": [
+    {
+     "name": "Investor's Business Daily",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUpEUHB4VDZOM2xOWkJyYmlrUURoSkxqNGlLVmdXampzNzREbE9vbFpOLXpzUEpxTEpCLUlFN1FNMEIzVmhTekRnbl9Tc1RIeVBHdDV2dzMwOTdkSEVoTE92amU1Y1lnbTNMMVJfSjRWR0UwWmpJWVZSajdkQ3h4cHlRWHdTOXNaR3UxY0ZHZHRVdmlDcWkzZVZWaDNwT3BsajJiLVQ1aEdwM1ZxTU9GZHRYUW1RbVVjM1JIVFZR?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T16:00:00.000Z",
+     "text": "Trump Crypto Ventures Show Cracks Amid Loan Moves, Fraud Accusations",
+     "source": "Investor's Business Daily"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "02e247f126",
+   "title": "RSA identifies ‘attempted cyberattack’ on its systems",
+   "headline": "RSA identifies ‘attempted cyberattack’ on its systems",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "RSA identifies ‘attempted cyberattack’ on its systems WSFA",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T15:59:00.000Z",
+   "updatedAt": "2026-11-30T15:59:00.000Z",
+   "sourceName": "WSFA",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVDZQOEx2WGtPTEtrWkdQNlVWM1M4THVuZmhFaUdlUzdsNHRxV2RtYmM2NXZ0cENReF9LZ25ISmdsSXBMY29FeHlLRkdQNWI0V01leS1PdEJCYU1LNjFGRDFWck9tUGpER1ZXUkxlbTRTeVk1ejlXUjRHell4MFlpR2JjODJuTldW?oc=5",
+   "sources": [
+    {
+     "name": "WSFA",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVDZQOEx2WGtPTEtrWkdQNlVWM1M4THVuZmhFaUdlUzdsNHRxV2RtYmM2NXZ0cENReF9LZ25ISmdsSXBMY29FeHlLRkdQNWI0V01leS1PdEJCYU1LNjFGRDFWck9tUGpER1ZXUkxlbTRTeVk1ejlXUjRHell4MFlpR2JjODJuTldW?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T15:59:00.000Z",
+     "text": "RSA identifies ‘attempted cyberattack’ on its systems",
+     "source": "WSFA"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
   {
    "id": "6425dee02a",
    "title": "Data Breach Website Blog Form",
@@ -35,7 +541,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
+  },
+  {
+   "id": "97af748c92",
+   "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "headline": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+   "category": "Malware",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading.",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T15:48:50.000Z",
+   "updatedAt": "2026-11-30T15:48:50.000Z",
+   "sourceName": "Dark Reading",
+   "sourceUrl": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+   "sources": [
+    {
+     "name": "Dark Reading",
+     "url": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T15:48:50.000Z",
+     "text": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+     "source": "Dark Reading"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "d5bc9ca577",
@@ -70,7 +611,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "66114006a0",
@@ -105,7 +646,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "f9f34322df",
@@ -140,7 +681,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
+  },
+  {
+   "id": "79cc1a95a0",
+   "title": "Hackers \"paralyzed\" the Czech Republic’s key state digital services",
+   "headline": "Hackers \"paralyzed\" the Czech Republic’s key state digital services",
+   "category": "Fraud",
+   "country": "Czech Republic",
+   "region": "Europe",
+   "what": "Hackers \"paralyzed\" the Czech Republic’s key state digital services Українські Національні Новини (УНН)",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T15:35:32.000Z",
+   "updatedAt": "2026-11-30T15:35:32.000Z",
+   "sourceName": "Українські Національні Новини (УНН)",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmFaX05ZT2FraEJOTjVVU2dTcHQ5bjRSX1Q1bWlOMWtFQlc0Vk1xTXdzQUp4WHBCR1RSWUxQQ2JNYTRqVzlTeUxuVU0yUk9nWTdJNXV2T1ZVVnlISVNlQzBiUWY1MXMyZlhxRXFacV9fNjE1Wk1NTlNQc2xfY0hXMnN6YW7SAYMBQVVfeXFMTi1oRER4ZW04dkxtVnhtYUMxMl9PREFoX051YzJNNjd3bmo4bE5VTUhhTVlQSnl4bTkxLXItSEVMdG1fazcwX1VwQmh6a0dnM2tiU0J0QUdodVZ4SnYyXzZhRldJSUhBRmgzdElRNFl5dzJ1RmFWSE1LVkQxRzhuWFFsTFE?oc=5",
+   "sources": [
+    {
+     "name": "Українські Національні Новини (УНН)",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQmFaX05ZT2FraEJOTjVVU2dTcHQ5bjRSX1Q1bWlOMWtFQlc0Vk1xTXdzQUp4WHBCR1RSWUxQQ2JNYTRqVzlTeUxuVU0yUk9nWTdJNXV2T1ZVVnlISVNlQzBiUWY1MXMyZlhxRXFacV9fNjE1Wk1NTlNQc2xfY0hXMnN6YW7SAYMBQVVfeXFMTi1oRER4ZW04dkxtVnhtYUMxMl9PREFoX051YzJNNjd3bmo4bE5VTUhhTVlQSnl4bTkxLXItSEVMdG1fazcwX1VwQmh6a0dnM2tiU0J0QUdodVZ4SnYyXzZhRldJSUhBRmgzdElRNFl5dzJ1RmFWSE1LVkQxRzhuWFFsTFE?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T15:35:32.000Z",
+     "text": "Hackers \"paralyzed\" the Czech Republic’s key state digital services",
+     "source": "Українські Національні Новини (УНН)"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "649e9469b1",
@@ -175,7 +751,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "6c258d748c",
@@ -192,13 +768,17 @@
    "severity": 2,
    "advice": [],
    "publishedAt": "2026-11-30T15:29:00.000Z",
-   "updatedAt": "2026-11-30T15:29:00.000Z",
+   "updatedAt": "2026-11-30T16:12:47.000Z",
    "sourceName": "GenomeWeb",
    "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzBJLVItUkppTUpGa0duMV96TUxEbjU2a2Y2YjlBSmc1d1pYTjFoYkdCWlFlRVlnbnRpcXdnS3Q4a09MV21ITXNHdXRXWGxGMEJaYmpCcmllN000dXpOZm1VRXF0UXExUTc5SXNpcHI4U3BNeW9fdWxsRVR4LWFYQ1RhMnFSSEV2a09HQkktbmhKRWhDeHNJYjdndVFTeTZC?oc=5",
    "sources": [
     {
      "name": "GenomeWeb",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUzBJLVItUkppTUpGa0duMV96TUxEbjU2a2Y2YjlBSmc1d1pYTjFoYkdCWlFlRVlnbnRpcXdnS3Q4a09MV21ITXNHdXRXWGxGMEJaYmpCcmllN000dXpOZm1VRXF0UXExUTc5SXNpcHI4U3BNeW9fdWxsRVR4LWFYQ1RhMnFSSEV2a09HQkktbmhKRWhDeHNJYjdndVFTeTZC?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ndTh1N2tTbnFObjRVWFBSd3N1cmJlVTdEc3RqTm5IdFRudUFVcUJIdG42X3BpRU1tWm5JbWg4ZC1aTUlyNGVwQ2wxSEtuU3NtRklUc1hLQ1JtVGVMdFV2dTBjNVlJcWVxQUJmUEFvbThBY3J0MWdveGtUUUJHa1k?oc=5"
     }
    ],
    "updates": [
@@ -206,11 +786,60 @@
      "at": "2026-11-30T15:29:00.000Z",
      "text": "Caris Faces Second Class Action Lawsuit Related to Data Breach, Ransomware Attack",
      "source": "GenomeWeb"
+    },
+    {
+     "at": "2026-11-30T16:12:47.000Z",
+     "text": "Walgreens faces class action over alleged ransomware data breach",
+     "source": "Beinsure"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
+  },
+  {
+   "id": "bcdc54016f",
+   "title": "Hackers steal over 50,000 AI, cloud and payment credentials; India second worst hit",
+   "headline": "Hackers steal over 50,000 AI, cloud and payment credentials; India second worst hit",
+   "category": "Fraud",
+   "country": "India",
+   "region": "Asia",
+   "what": "Hackers steal over 50,000 AI, cloud and payment credentials; India second worst hit Telegraph India",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T15:28:26.000Z",
+   "updatedAt": "2026-11-30T15:28:26.000Z",
+   "sourceName": "Telegraph India",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm9faUxXSk9ENFNDSkhOb1lQemoxMzBGYnZKRjZBZWFkRGdFNDBUY0lyQkFxclU1N3FLNXQ2dm1WRjQyTUQwVF9aT1NPbTFLRTZ3VUgyYkZhM2ZibjJ1WnlJSWJKdFoxazA5Tk9USkdWNXotRWN2S3JpeEdXdThJQnk3S3NfckZ1cTd6R1cwOEYxYXJVLW1zV19xak56MlhvcVlfNHFSX3ItVTdkd2xsQmJVWjloc215M0lNQU90VjA5UlA4dGFtNDZmOE9DN2Mwa29jZGk3YlZBdGhVUnfSAeMBQVVfeXFMUEQ3dE92MkNlTC1NV1hpRGtrMWdjR0lyV2VkYi0zQndUb1JqZTE2LWFCWGdWSGd1Y3RzamltODRNSGVXaXcyMHNFSmtzR3VNNWVnS0RVZjEwUEk5VEdRM0RmWkZtMHR6X1JBTWQ4bDMxMVhIZDF6Sm5mOS0tU29rcTNKbm83NFUtellpSTRUT295S1I1X243V1JLdTNCSU0wYUVsRkpPMUVxNGxaWkhBRWUxSnhhUWVZNGVLaTRFZ2k1TlFYU0p5ZXl0QlNFLWlQQmxnZ2dCQlhxd1NwMTZnM0tNd0k?oc=5",
+   "sources": [
+    {
+     "name": "Telegraph India",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcm9faUxXSk9ENFNDSkhOb1lQemoxMzBGYnZKRjZBZWFkRGdFNDBUY0lyQkFxclU1N3FLNXQ2dm1WRjQyTUQwVF9aT1NPbTFLRTZ3VUgyYkZhM2ZibjJ1WnlJSWJKdFoxazA5Tk9USkdWNXotRWN2S3JpeEdXdThJQnk3S3NfckZ1cTd6R1cwOEYxYXJVLW1zV19xak56MlhvcVlfNHFSX3ItVTdkd2xsQmJVWjloc215M0lNQU90VjA5UlA4dGFtNDZmOE9DN2Mwa29jZGk3YlZBdGhVUnfSAeMBQVVfeXFMUEQ3dE92MkNlTC1NV1hpRGtrMWdjR0lyV2VkYi0zQndUb1JqZTE2LWFCWGdWSGd1Y3RzamltODRNSGVXaXcyMHNFSmtzR3VNNWVnS0RVZjEwUEk5VEdRM0RmWkZtMHR6X1JBTWQ4bDMxMVhIZDF6Sm5mOS0tU29rcTNKbm83NFUtellpSTRUT295S1I1X243V1JLdTNCSU0wYUVsRkpPMUVxNGxaWkhBRWUxSnhhUWVZNGVLaTRFZ2k1TlFYU0p5ZXl0QlNFLWlQQmxnZ2dCQlhxd1NwMTZnM0tNd0k?oc=5"
+    },
+    {
+     "name": "The Federal",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQb3dkOWd6X19uYU8zd3RZOFZhMG1DRV8wRGwyVm9RTFRFeG92UElRaExwZnhnMVdsczlmVXdSQnUzdE9yM0tEUTdqb1pYMU1vS1VTN3JhUXplcndsTmVRRXY4NW9ZUFRmMURxd3NQVmsyVmpReTdwdWNzVUxXd1hGdzB2LXlHLXZ2WnpxV2dSd1AydnNyMC1mSkI4VjVBWWt2SEtfa1ZETE10dHBVN2JuLW9XYmZ6RFpsMEE?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T13:50:56.000Z",
+     "text": "India second-worst hit as hackers steal 50,000 digital credentials in 10 days",
+     "source": "The Federal"
+    },
+    {
+     "at": "2026-11-30T15:28:26.000Z",
+     "text": "Hackers steal over 50,000 AI, cloud and payment credentials; India second worst hit",
+     "source": "Telegraph India"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "4c8ca2ee8a",
@@ -245,7 +874,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "3007e4b7b8",
@@ -280,7 +909,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "c5598a7f7b",
@@ -315,7 +944,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "3f6f8d8364",
@@ -350,7 +979,77 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
+  },
+  {
+   "id": "159ce0fc46",
+   "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "headline": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+   "category": "Data Breach",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look.",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T15:16:38.000Z",
+   "updatedAt": "2026-11-30T15:16:38.000Z",
+   "sourceName": "The Hacker News",
+   "sourceUrl": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T15:16:38.000Z",
+     "text": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+     "source": "The Hacker News"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
+   "id": "6ff8455aea",
+   "title": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks",
+   "headline": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks The Daily Star",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T15:16:38.000Z",
+   "updatedAt": "2026-11-30T15:16:38.000Z",
+   "sourceName": "The Daily Star",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2tBTWd1azFCNk9tMC1LOHd5RGVfVDRwRDdwUTNhRDhlRDZyZVJWV0ZNOGVkelFDcS1RdzE1RW10NkdaODlFeGk0UWFCakJGYXVnNkoydWNaZ3BXU2haUmt2NTJpbGh1Yll1dWducTdCRlRqNmdDX3hLN19YVkVWamRhOXM4cV9kNXFMRUFhVXRLZnhKSUwxOFM5NlFnak1zT1pRWDB2M3NJUFFLdDFUakVQMG1fa2JrY0NFYUg0Zi1IcjBaNGJZQWU2TGNEV1ZUUmNVUEVPTFd0MjI4X25PYkZn?oc=5",
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM2tBTWd1azFCNk9tMC1LOHd5RGVfVDRwRDdwUTNhRDhlRDZyZVJWV0ZNOGVkelFDcS1RdzE1RW10NkdaODlFeGk0UWFCakJGYXVnNkoydWNaZ3BXU2haUmt2NTJpbGh1Yll1dWducTdCRlRqNmdDX3hLN19YVkVWamRhOXM4cV9kNXFMRUFhVXRLZnhKSUwxOFM5NlFnak1zT1pRWDB2M3NJUFFLdDFUakVQMG1fa2JrY0NFYUg0Zi1IcjBaNGJZQWU2TGNEV1ZUUmNVUEVPTFd0MjI4X25PYkZn?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T15:16:38.000Z",
+     "text": "'Sold, traded, tortured': The ordeal of Bangladeshis trapped in Southeast Asia’s scam networks",
+     "source": "The Daily Star"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "7559e482a9",
@@ -385,7 +1084,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "f25162c1dc",
@@ -425,7 +1124,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4ca6427404",
@@ -460,7 +1159,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "9540e50fd1",
@@ -504,7 +1203,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e867c2aa24",
@@ -539,7 +1238,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "c3b6a3f0ab",
@@ -574,7 +1273,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "bd63c4b8f8",
@@ -591,13 +1290,17 @@
    "severity": 2,
    "advice": [],
    "publishedAt": "2026-11-30T14:55:29.000Z",
-   "updatedAt": "2026-11-30T14:55:29.000Z",
+   "updatedAt": "2026-11-30T16:05:41.000Z",
    "sourceName": "ClassAction.org",
    "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXFDM2JiM1dJcUdDU2tQX1pmbzVQNzZBOTRlTDZlQ1pyTXdZSTZ1VEp5d0ZISmd2UmxpM1Ewc2JmQkU4dWluaXozU0pkZkJnd1NNb1lXd0Vaakl5YzNmYTc0d1dGbl8zZFBhcXItbHZNbkpRM2VnaFlmY2gwNE5aN1BIYnIwVzNvVGpTTGhBTTA1c3lPSUxWNzJzQlY1cE0?oc=5",
    "sources": [
     {
      "name": "ClassAction.org",
      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXFDM2JiM1dJcUdDU2tQX1pmbzVQNzZBOTRlTDZlQ1pyTXdZSTZ1VEp5d0ZISmd2UmxpM1Ewc2JmQkU4dWluaXozU0pkZkJnd1NNb1lXd0Vaakl5YzNmYTc0d1dGbl8zZFBhcXItbHZNbkpRM2VnaFlmY2gwNE5aN1BIYnIwVzNvVGpTTGhBTTA1c3lPSUxWNzJzQlY1cE0?oc=5"
+    },
+    {
+     "name": "Beinsure",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVGFXd2I3VkJPNXJDemJRUzZMZDVKWTZRMEg1ZzR3ZXVySS1PUXVGeXgxUkdBZTN2RDRFeXVqWVJxemRqQU9DbDBkejZLZFA3d3BaUjN3RmJxdHp0aWFYMWJiUW1SMDRsZXJLRUFPaXN0TldqLWwyTGRkaFY3ZDAwMzdldUc5UTROQkJCcksxYVVnNTQ?oc=5"
     }
    ],
    "updates": [
@@ -605,11 +1308,16 @@
      "at": "2026-11-30T14:55:29.000Z",
      "text": "Valley Endodontics & Oral Surgery Data Breach Exposes SSNs",
      "source": "ClassAction.org"
+    },
+    {
+     "at": "2026-11-30T16:05:41.000Z",
+     "text": "Valley Endodontics & Oral Surgery data breach exposes patient medical records",
+     "source": "Beinsure"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "9bbd0e6375",
@@ -644,7 +1352,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "01c2c1c902",
@@ -679,7 +1387,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "056101c30a",
@@ -714,7 +1422,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2398851b00",
@@ -749,7 +1457,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2a09d64c0d",
@@ -802,7 +1510,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "0c32d61e0b",
@@ -837,7 +1545,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
+  },
+  {
+   "id": "1244aa9c41",
+   "title": "As hackers breach Air Force system, Trump’s cybersecurity cuts deserve scrutiny",
+   "headline": "As hackers breach Air Force system, Trump’s cybersecurity cuts deserve scrutiny",
+   "category": "Data Breach",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "As hackers breach Air Force system, Trump’s cybersecurity cuts deserve scrutiny Yahoo",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T14:45:06.000Z",
+   "updatedAt": "2026-11-30T14:45:06.000Z",
+   "sourceName": "Yahoo",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHZBMnlOc016QzdYXzdvSjhvWVhpQlc2YWNRU0NiOGNleEZaSjJreTVueXFsb2JCWmFfTzNyNFRzaW9UY2ZuTVdocHdJWUxrQmFkY0J6QUlHNDRVdnpoQ3c0aVRvZ015THNudWwxWmF3aFR5Wk1LUnlvLUZ0aVM3ZEdVNHh2TXZLWFdPczBaOWptU2VFV0E?oc=5",
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHZBMnlOc016QzdYXzdvSjhvWVhpQlc2YWNRU0NiOGNleEZaSjJreTVueXFsb2JCWmFfTzNyNFRzaW9UY2ZuTVdocHdJWUxrQmFkY0J6QUlHNDRVdnpoQ3c0aVRvZ015THNudWwxWmF3aFR5Wk1LUnlvLUZ0aVM3ZEdVNHh2TXZLWFdPczBaOWptU2VFV0E?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T14:45:06.000Z",
+     "text": "As hackers breach Air Force system, Trump’s cybersecurity cuts deserve scrutiny",
+     "source": "Yahoo"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "2a9a00cb02",
@@ -872,7 +1615,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2de7bfdccc",
@@ -907,7 +1650,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "74da9e8842",
@@ -942,7 +1685,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "88d694f91c",
@@ -977,7 +1720,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "c6c1a2cfdf",
@@ -1012,7 +1755,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "0205d06764",
@@ -1061,7 +1804,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "22fd2a4a36",
@@ -1096,7 +1839,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "6ef5eb21ff",
@@ -1131,7 +1874,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "ee904f3351",
@@ -1166,7 +1909,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "7a73a10310",
@@ -1201,7 +1944,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2a332611f0",
@@ -1236,7 +1979,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "70863cec38",
@@ -1271,7 +2014,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "b3511e7380",
@@ -1340,7 +2083,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "11f08cdd59",
@@ -1375,7 +2118,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "0d5aa22374",
@@ -1410,7 +2153,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "484446f23f",
@@ -1445,7 +2188,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4de0291cd7",
@@ -1480,7 +2223,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "7f2e6a1ed7",
@@ -1515,7 +2258,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "0bb66b0c2d",
@@ -1568,7 +2311,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "37b5236f74",
@@ -1617,7 +2360,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "53c7f25957",
@@ -1661,7 +2404,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e33b04bf1c",
@@ -1696,7 +2439,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "427b0feeae",
@@ -1750,7 +2493,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "989a6ada20",
@@ -1787,6 +2530,41 @@
    "ai": false
   },
   {
+   "id": "da49f7636c",
+   "title": "Czech government digital services remain offline after cyberattack",
+   "headline": "Czech government digital services remain offline after cyberattack",
+   "category": "Fraud",
+   "country": "United States",
+   "region": "North America",
+   "what": "Czech government digital services remain offline after cyberattack US Muslims",
+   "how": "Not yet reported.",
+   "status": "Ongoing",
+   "tone": "red",
+   "statusText": "Reported as: ongoing.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-11-30T13:10:48.000Z",
+   "updatedAt": "2026-11-30T13:10:48.000Z",
+   "sourceName": "US Muslims",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDRDOGFuZlZRZk5OOUFudVRISDYyejIwaWR5QTh5RG1TUTdUZUlaWDZzZ0V1ZjMyRmdiNjdUQ3FaQlRYeUF5dkhRenpIR1NnTTRCclRYNW1PNGhONXIzbEtIczZ0VnliYnRQWkwwdDkzMloyQk1HdWNkN21GMzRpbnJRbGJDbXVBejYtNnRVeloybC1QdE51S2g2QzAycWVBV1pscGdsNUtfYzNQM1Q4SS1MOWRLWmPSAbcBQVVfeXFMUFQ0QzhhbmZWUWZOTjlBbnVUSEg2MnoyMGlkeUE4eURtU1E3VGVJWlg2c2dFdWYzMkZnYjY3VENxWkJUWHlBeXZIUXp6SEdTZ000QnJUWDVtTzRoTjVyM2xLSHM2dFZ5YmJ0UFpMMHQ5MzJaMkJNR3VjZDdtRjM0aW5yUWxiQ211QXo2LTZ0VXpaMmwtUHROdUtoNkMwMnFlQVdabHBnbDVLX2MzUDNUOEktTDlkS1pj?oc=5",
+   "sources": [
+    {
+     "name": "US Muslims",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDRDOGFuZlZRZk5OOUFudVRISDYyejIwaWR5QTh5RG1TUTdUZUlaWDZzZ0V1ZjMyRmdiNjdUQ3FaQlRYeUF5dkhRenpIR1NnTTRCclRYNW1PNGhONXIzbEtIczZ0VnliYnRQWkwwdDkzMloyQk1HdWNkN21GMzRpbnJRbGJDbXVBejYtNnRVeloybC1QdE51S2g2QzAycWVBV1pscGdsNUtfYzNQM1Q4SS1MOWRLWmPSAbcBQVVfeXFMUFQ0QzhhbmZWUWZOTjlBbnVUSEg2MnoyMGlkeUE4eURtU1E3VGVJWlg2c2dFdWYzMkZnYjY3VENxWkJUWHlBeXZIUXp6SEdTZ000QnJUWDVtTzRoTjVyM2xLSHM2dFZ5YmJ0UFpMMHQ5MzJaMkJNR3VjZDdtRjM0aW5yUWxiQ211QXo2LTZ0VXpaMmwtUHROdUtoNkMwMnFlQVdabHBnbDVLX2MzUDNUOEktTDlkS1pj?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T13:10:48.000Z",
+     "text": "Czech government digital services remain offline after cyberattack",
+     "source": "US Muslims"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
+  },
+  {
    "id": "94666d46c6",
    "title": "North Korea's hackers are generating billions to fund its nuclear ambitions, CNN reports",
    "headline": "North Korea's hackers are generating billions to fund its nuclear ambitions, CNN reports",
@@ -1819,7 +2597,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "9b0c54ac3d",
@@ -1854,7 +2632,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "b1506691cc",
@@ -1889,7 +2667,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "008cb397ae",
@@ -1924,7 +2702,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "d8804b8d34",
@@ -1959,7 +2737,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "56b45c2092",
@@ -1994,7 +2772,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e8786a8927",
@@ -2029,7 +2807,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2c05380767",
@@ -2064,7 +2842,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "a9dc6e08d6",
@@ -2099,7 +2877,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "b831fe007c",
@@ -2168,7 +2946,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "42905167b5",
@@ -2203,7 +2981,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "f4a18e0573",
@@ -2238,7 +3016,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
+  },
+  {
+   "id": "1b2a62ba82",
+   "title": "NodeLabs Proposes Crypto Crime Framework for India's Kerala as Cyber Fraud Hits ₹814 Cr",
+   "headline": "NodeLabs Proposes Crypto Crime Framework for India's Kerala as Cyber Fraud Hits ₹814 Cr",
+   "category": "Fraud",
+   "country": "India",
+   "region": "Asia",
+   "what": "NodeLabs Proposes Crypto Crime Framework for India's Kerala as Cyber Fraud Hits ₹814 Cr The Crypto Times",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-11-30T12:03:55.000Z",
+   "updatedAt": "2026-11-30T12:03:55.000Z",
+   "sourceName": "The Crypto Times",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFxa2dqclhrbHVCTVFGOEgzSVkxQ240THJpMnpNS3MyOXo2TG9oa0stTlRjeTlJcTNnM2JWY3dPXzhHUGRhXy1kRUFic0xJN3Q2c29oWDJmSUgyc2NoY2pHTlAxM1h4RzVOczVmMWJBX2dVQmdpTFVpNmgtN0Y3Vnk4V050VkRTQWE3Y1hQdG0xQ0RnLVlNR2VwZFZzdDZPLXROU2x6VzF1eGNLSHRKMFpnX3N0SGNkVE5mU3dHTXJSVjFDQmFj?oc=5",
+   "sources": [
+    {
+     "name": "The Crypto Times",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcTFxa2dqclhrbHVCTVFGOEgzSVkxQ240THJpMnpNS3MyOXo2TG9oa0stTlRjeTlJcTNnM2JWY3dPXzhHUGRhXy1kRUFic0xJN3Q2c29oWDJmSUgyc2NoY2pHTlAxM1h4RzVOczVmMWJBX2dVQmdpTFVpNmgtN0Y3Vnk4V050VkRTQWE3Y1hQdG0xQ0RnLVlNR2VwZFZzdDZPLXROU2x6VzF1eGNLSHRKMFpnX3N0SGNkVE5mU3dHTXJSVjFDQmFj?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-11-30T12:03:55.000Z",
+     "text": "NodeLabs Proposes Crypto Crime Framework for India's Kerala as Cyber Fraud Hits ₹814 Cr",
+     "source": "The Crypto Times"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "ba6dc11aa4",
@@ -2273,7 +3086,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "ca0ce420d5",
@@ -2308,7 +3121,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "f3bd3797ae",
@@ -2343,7 +3156,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "00514b5cc2",
@@ -2378,7 +3191,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "acbdd011c3",
@@ -2413,7 +3226,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "ae750153a0",
@@ -2448,7 +3261,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "cae7d0085c",
@@ -2483,7 +3296,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "c35a45a116",
@@ -2518,7 +3331,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "151354793b",
@@ -2553,7 +3366,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "18a1c13a35",
@@ -2588,7 +3401,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "8447ac0105",
@@ -2657,7 +3470,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e2948fa40b",
@@ -2692,7 +3505,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "aac15b9f7e",
@@ -2727,7 +3540,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "35e17a5156",
@@ -2767,7 +3580,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4fc655b5d3",
@@ -2802,7 +3615,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "be37959bfa",
@@ -2846,7 +3659,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e6eedd6c62",
@@ -2881,7 +3694,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "700148436e",
@@ -2916,7 +3729,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "cb97a6dc77",
@@ -2956,7 +3769,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4e409178f4",
@@ -2991,7 +3804,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "925821783d",
@@ -3026,7 +3839,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "bd15b99bab",
@@ -3061,7 +3874,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "09eb482425",
@@ -3096,7 +3909,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "62f759a6d1",
@@ -3131,7 +3944,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "d449fbbf56",
@@ -3171,7 +3984,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "ceeb0bd9da",
@@ -3206,7 +4019,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "bef0871c63",
@@ -3246,7 +4059,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e751b45976",
@@ -3290,7 +4103,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "108c4674e5",
@@ -3325,7 +4138,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2cf2ed8b7f",
@@ -3360,7 +4173,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "13ba2429cd",
@@ -3395,7 +4208,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "1bd2e46289",
@@ -3430,7 +4243,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "b9ba87884a",
@@ -3465,7 +4278,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "a16c980f95",
@@ -3500,7 +4313,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "e5d580770a",
@@ -3535,7 +4348,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "52719c570f",
@@ -3570,7 +4383,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "d51564fa84",
@@ -3605,7 +4418,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4fbf34829f",
@@ -3649,7 +4462,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "30940dfbfd",
@@ -3684,7 +4497,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "a2fb95aaad",
@@ -3724,7 +4537,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "dffa022cba",
@@ -3759,7 +4572,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "71699124d5",
@@ -3794,7 +4607,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "456649c910",
@@ -3811,7 +4624,7 @@
    "severity": 3,
    "advice": [],
    "publishedAt": "2026-11-30T09:52:25.000Z",
-   "updatedAt": "2026-11-30T15:30:04.000Z",
+   "updatedAt": "2026-11-30T15:51:06.000Z",
    "sourceName": "Telegraph India",
    "sourceUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWJnWUxiS00yS2h6Z0hqNFF2WHhyei1NMHlkRFVzaGVQMkxCRU1pUWVGaHNVbUQ0dnlZa0t0NU1naUxGVU9sQmowLURnMGhSSk1aa2tGTUFlWWhocWxsdmt3NC03Ujh6ZTNsLVdodEJQZ3U5OEh0YzltdEJjbnVCdHFZbWRmWVpscFpINE5BSWNzM2VMcGVaWkVxUVRheThSVURwUThSd0xSSG9TT1R4UmpKd2RET3dlVEZhYV96aWx4Sm8yZ0c0bTdMQzc4UdIB0wFBVV95cUxPbDVFVWs5VTJNc1Z4Z2czZ1dGRzZzdlpSdXNyaFVWMS13WWlHdG1VR1JfU2lQYXBYMWg2Ri1JRGhrUDB0Sk9MdWY2QWU1Qm9aOXpUZzFmdHN0RHhfTmVDRDMxYWl4bGFXN0JaZUpGVndwUUFJYk5wclpTeTktOTZkNnZ4VTA0TnMxZldLRVF2SkNTeVJfZC1zNDBueG1xZDQzcFJqbGJWSDVoRnluN01BdWIzODV3czcyYjdYMjllSC1Wbk9uWnJOSVV4MlhBWjliY1A4?oc=5",
    "sources": [
@@ -3854,6 +4667,10 @@
     {
      "name": "India Legal",
      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOWXMtVXMySmp6RURSVEdOR21waElXUFltaW83Q2Y0QVBPc0UzZjR1WEd6Y1ZNX21FRGxnWkF1YW1EOFJKZkJXYk9WOEFrSzM0ci0xdmxnclVlVGVWa1ppLVM3cGJQNG96QWY0eHg4ckhxNzUwejd0eExMMWFvbXAzbHJEUnI1dzZZYkdnQndHY0Npdl96VlJjd2k1REttQm00NlRISXA3NlVCSG5HTUF5bVpPeVF4SnBrUHFhWnFQMXVkdF9GUUQxSnpiVmhXNGdUQmp3R1pwWDdNbUhVbE5rRG0xdEphQUFYOHotdHdlMzJSRmprd1JzNFNSWG45b2k5?oc=5"
+    },
+    {
+     "name": "Rediff.com",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcW1IcFJ5ZUpFZVBHdXpZaUlnRVEyNlB6alZsSC1lQnRGX0p1SFgyc2drOExwN1YzRDdOSWo3VTU2ZHBoZTVxSERHU0J0MXlJeWRmd2xNVlBWYXdVVURlbFA3NTdZTjBybGRXZ1RmM1VnM1FmWDVkNkV3Q1VlaWhfNHV0OHhLQlJabDZ4b0w3LVpfOFoyZU5IdnhqdlBwVXNabng3MkdPa2xLeFRxeHJ3MVYyeWZ2dUU20gG7AUFVX3lxTE03bHpsYkRhSDFrX2VycjhuZVhjS3BabnpjeDNicjAxMmoyRzNTdEZHRG1kdXNsSzlDekFHNGhsS2x4bFdYWER6c29wZE8zNHZLbjVQbWZ0aEx2b25rYmxwWm5Ra29OaG9ib1JrMnRzZjZ2dVk0d09QOS14RnBzN29kV1hhbHdkYjVzTHdIVGZ5cXRrenZsX0ZuWFJUZ3dMTENZNVpTQWJoYldPU1Q4MGp4azNMbWVYMGNMaXM?oc=5"
     }
    ],
    "updates": [
@@ -3916,6 +4733,11 @@
      "at": "2026-11-30T15:30:04.000Z",
      "text": "Digital arrest scam: Banks must release frozen funds to victims within 48 hours of refund orders, says SC",
      "source": "Deccan Herald"
+    },
+    {
+     "at": "2026-11-30T15:51:06.000Z",
+     "text": "Banks must return cyber fraud victims' frozen money within 48 hours: SC",
+     "source": "Rediff.com"
     }
    ],
    "breaking": false,
@@ -3988,7 +4810,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4222709d90",
@@ -4023,7 +4845,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "81599c153a",
@@ -4058,7 +4880,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "34634d86ee",
@@ -4093,7 +4915,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "23bbb1a941",
@@ -4128,7 +4950,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "1abd80031c",
@@ -4199,7 +5021,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "d4817d8fdf",
@@ -4234,7 +5056,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "c002cc0356",
@@ -4269,7 +5091,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "eeab0dbd66",
@@ -4304,7 +5126,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "3d03f6e1f1",
@@ -4339,7 +5161,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "24113951d9",
@@ -4374,7 +5196,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4c37b14e53",
@@ -4409,7 +5231,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "5d885b0f56",
@@ -4449,7 +5271,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "53c93a9854",
@@ -4484,7 +5306,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "13ff78b73b",
@@ -4519,7 +5341,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "fb600fdf8f",
@@ -4554,7 +5376,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "be28cdda3f",
@@ -4604,7 +5426,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "b78ffac3b2",
@@ -4639,7 +5461,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "4c4a51f9a1",
@@ -4674,7 +5496,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "ae561dd0bf",
@@ -4709,7 +5531,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "feb77597e7",
@@ -4778,7 +5600,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "9fb5d1ad10",
@@ -4813,7 +5635,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "9a44492bee",
@@ -4848,7 +5670,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "04d56971c0",
@@ -4883,7 +5705,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "f6735faf16",
@@ -4923,7 +5745,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "691ec527df",
@@ -4967,7 +5789,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "306f401764",
@@ -5002,7 +5824,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "9ecde1299b",
@@ -5046,7 +5868,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "32e1126623",
@@ -5081,7 +5903,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "bd431b6acb",
@@ -5116,7 +5938,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "54121b8522",
@@ -5151,7 +5973,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "adc22e7840",
@@ -5186,7 +6008,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "2ab4b4436e",
@@ -5226,7 +6048,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "d172b8a608",
@@ -5261,7 +6083,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "f89ca79130",
@@ -5296,7 +6118,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "b81bf2a7e8",
@@ -5340,7 +6162,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.605Z"
   },
   {
    "id": "a1f63730f8",
@@ -5375,7 +6197,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "0627947517",
@@ -5410,7 +6232,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e7042c733b",
@@ -5445,7 +6267,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "ab75295a26",
@@ -5480,7 +6302,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "3d769ed3fb",
@@ -5520,7 +6342,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "054265afa6",
@@ -5555,7 +6377,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "5dcc0859d2",
@@ -5590,7 +6412,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "d48390458c",
@@ -5630,7 +6452,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "a04eec339e",
@@ -5665,7 +6487,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "5358da4f45",
@@ -5709,7 +6531,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "38f86dd633",
@@ -5744,7 +6566,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "1cfa8e6192",
@@ -5813,7 +6635,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "239d3fe16e",
@@ -5857,7 +6679,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "7d325848d4",
@@ -5892,7 +6714,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "ba03b423d6",
@@ -5927,7 +6749,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "0b8336a24f",
@@ -5962,7 +6784,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "341ec366d8",
@@ -6006,7 +6828,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "2568cbebd0",
@@ -6041,7 +6863,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c37fc06c99",
@@ -6076,7 +6898,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "39bdfd0105",
@@ -6111,7 +6933,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "cfc2764330",
@@ -6146,7 +6968,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "10ecdafa8f",
@@ -6181,7 +7003,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "3d5994da43",
@@ -6216,7 +7038,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "550160c3a1",
@@ -6251,7 +7073,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "16ca0ccb1e",
@@ -6295,7 +7117,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "6939ff675c",
@@ -6339,7 +7161,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c79e439faf",
@@ -6374,7 +7196,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "68a63a54ed",
@@ -6409,7 +7231,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "f2b1dbee25",
@@ -6444,7 +7266,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "a542507cc9",
@@ -6513,7 +7335,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "15d2aed722",
@@ -6548,7 +7370,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e9ff49ef14",
@@ -6583,7 +7405,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "1f43ff3a64",
@@ -6618,7 +7440,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "32d1651719",
@@ -6653,7 +7475,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "65a5cef983",
@@ -6697,7 +7519,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "79ac694741",
@@ -6741,7 +7563,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "99b077ddac",
@@ -6781,7 +7603,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "8273f93f3c",
@@ -6816,7 +7638,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "bcc3f89b10",
@@ -6883,7 +7705,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c2f37ef429",
@@ -6927,7 +7749,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "7a0c148ebd",
@@ -6962,7 +7784,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9f6ce7d538",
@@ -6997,7 +7819,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "13886cf8ff",
@@ -7032,7 +7854,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "22d0557838",
@@ -7072,7 +7894,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "82b1140313",
@@ -7107,7 +7929,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "01daace05e",
@@ -7176,7 +7998,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "f5f6c30f1a",
@@ -7211,7 +8033,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "daf3011b11",
@@ -7246,7 +8068,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "500288b3b5",
@@ -7290,7 +8112,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "4f365a7a22",
@@ -7325,7 +8147,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "a7fa61ead0",
@@ -7360,7 +8182,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "49ebef5e44",
@@ -7508,6 +8330,18 @@
     {
      "name": "WPMI Local 15 News",
      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQc2lVN1U4YlNEN2RRQm4tUVlac2lJU0hzQ28zVWt1eU9Ed1BxaGhtNTBqOGF5NEVuNzg0WUlqRWtYV1pwNWRHOWNhUzJfeENpM1Y0aHE1MU9HR3NrdGhudVdjSEFyUFhZUjdEMTNCOWRfZmlrNVlyUGU1QWlNVnNHc2dIa2NWVVZyV3dfTFdZZ1B1a3JWRHlvTjE5M1hLY3I5M3hPMmJPVFhjWE85bHIwUTBlVkF4WXhQWjVuMlgtVWhnQ253bnJfTUs3TlN6T2VXOEJqellwdFFwNHBULTFnN3FyaW5EeVMyLXBscjVLTjJ0ajNXWm9janZlUnN3bFU2TGZmdEpGWjdIeVJPbmZnYURSZExMWE5kbXJwb2tMei1qR29DNDFXVUVLWFJ6RmFZc1FWRm1QSDN0LV9haUp4MllISmNYajd3OUxJSTNRYm91VTJHeHExdHM2XzQ?oc=5"
+    },
+    {
+     "name": "Palm Beach Daily News",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONy14a0dVM1VQcW10X3FRZFo0ZUJDcFBpY2stTXE5MjJVUmh2RjhwdDludmtnV1JtU0lWc3g4RjhjNTFqc0NfeWNGSWpyLXZORFNuVnlSM1RLaE8xdE4xNFptVlFBbGtia2F2SVhZdGx3cnJRRDU1U0hZNGJSX2dzMElCbDJLWjVOcmNrNHJrSE5fUWQ4VTlGT0JIc3F2dzRfTU1iUGhPX18?oc=5"
+    },
+    {
+     "name": "WKRC",
+     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPaHU1WC1POHlXMDF6RlRUWlRxdkxycTBXZ2MxSkZBRmw2OGlCTTI4cHdjY0ZnMGJxcTQ3bktUUUx2NWdVU1JJbzMzdU9zTlBMd3NQa0RQaXAySmJEUzFFM2swT1JEcHk5THF3Z0xvbXFxb2hNb0tscHRCeUVjeHJFZllmbk5POThoT3BuSGdtblB6ZUdLX3lnVlZZYU8wY2Uzd0Vfci14WFpheU1aY1BEZS1ORklBclprRHphLVdFeGN4Tm1uaV81MS0xZFpuMWYxVnJvNjlxRXQyb0JoSllzSGttQS15ZERXYjVJaVNOVElxWXV5c3pmeTdvLUo1VHJqbG85ZS1kek1icnpCWkkzVzVPQjBVMHBYZER4WU45ZzNTVklWeElnUVMwX2ZhbHloZkIwb2ZJdHpjRG9FZFZka202ZDA2RkZfTS1PTHk0X0t1R0hFMVd1VHdEcG4?oc=5"
+    },
+    {
+     "name": "ABC13 Houston",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdnk3UENMbzU1SnpDZ1hCZVFkenpheDhTZi0tVjZrbjZhUXZxczJNZVphS0VNY09FWThyMnFYa1k1a1BVSDRBZmdrOXhBNlBVenhPdXRwRW1MeDY5OFhHR3prQTJyYnJJRzl2OUFfQ01xNFczZXFpZWhsNjJhQ2RBYU5qZDdvTjJYVjNwWXVvOVpTNERLM05pbHJaNktwWUZ6M1M3alZUMF9STFBpZU4zazdYeHQ4Z1FienBRazlrWEJ4dmVKdFloaTBVTDJKQ0Jyd1FBdHNZRlNrdW5iMEVrME90VQ?oc=5"
     }
    ],
    "updates": [
@@ -7520,6 +8354,11 @@
      "at": "2026-11-30T02:11:48.000Z",
      "text": "College Board investigating possible AI cyberattack that exposed user data",
      "source": "104.5 WOKV"
+    },
+    {
+     "at": "2026-11-30T03:31:25.000Z",
+     "text": "College Board investigating possible AI cyberattack that exposed user data",
+     "source": "ABC13 Houston"
     },
     {
      "at": "2026-11-30T11:07:36.000Z",
@@ -7560,6 +8399,11 @@
      "at": "2026-11-30T13:13:20.000Z",
      "text": "College Board probes suspected AI cyberattack that exposed some user data",
      "source": "WPMI Local 15 News"
+    },
+    {
+     "at": "2026-11-30T13:13:45.000Z",
+     "text": "College Board probes suspected AI cyberattack that exposed some user data",
+     "source": "WKRC"
     },
     {
      "at": "2026-11-30T13:14:30.000Z",
@@ -7677,6 +8521,11 @@
      "source": "The Palm Beach Post"
     },
     {
+     "at": "2026-11-30T14:17:00.000Z",
+     "text": "College Board says possible AI cyberattack exposed user data",
+     "source": "Palm Beach Daily News"
+    },
+    {
      "at": "2026-11-30T14:17:24.000Z",
      "text": "Possible AI cyberattack exposes College Board user data",
      "source": "Yahoo"
@@ -7684,7 +8533,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "851714b103",
@@ -7719,7 +8568,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "5e98a5272e",
@@ -7763,7 +8612,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "8be8990c73",
@@ -7798,7 +8647,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "a5864a9ec7",
@@ -7833,7 +8682,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9f2beb79ff",
@@ -7868,7 +8717,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "b7a65fb16d",
@@ -7912,7 +8761,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c1521c864a",
@@ -7947,7 +8796,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "d8e9e23164",
@@ -7991,7 +8840,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "76126994e1",
@@ -8026,7 +8875,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "0d9fa00670",
@@ -8061,7 +8910,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "162db092ca",
@@ -8096,7 +8945,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "710586de27",
@@ -8131,7 +8980,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e6b016e769",
@@ -8166,7 +9015,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "07a8bf4d02",
@@ -8201,7 +9050,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "556adada94",
@@ -8236,7 +9085,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "b51d3aff4d",
@@ -8271,7 +9120,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "2766643cb6",
@@ -8311,7 +9160,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9b63ffac70",
@@ -8346,7 +9195,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "55b73bbf41",
@@ -8381,7 +9230,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "bd78e69d24",
@@ -8425,7 +9274,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "d4fee6799e",
@@ -8460,7 +9309,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "1cc37cb51e",
@@ -8504,7 +9353,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "a609919bc7",
@@ -8539,7 +9388,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c3a126b88a",
@@ -8574,7 +9423,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "bc45249ce9",
@@ -8609,7 +9458,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c342b9cc8e",
@@ -8644,7 +9493,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "bf5f1a97a5",
@@ -8679,7 +9528,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "0b94fca6c2",
@@ -8723,7 +9572,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "ea85d2040c",
@@ -8758,7 +9607,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9758e7f5c5",
@@ -8793,7 +9642,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "fef80e9f19",
@@ -8837,7 +9686,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "8c699272f3",
@@ -8872,7 +9721,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "90f8a3e722",
@@ -8907,7 +9756,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "5c33995a7f",
@@ -8942,7 +9791,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e59df8aeb7",
@@ -9011,7 +9860,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "30f1c02fd5",
@@ -9055,7 +9904,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "0864e94a3f",
@@ -9090,7 +9939,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "babb60506a",
@@ -9130,7 +9979,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9dfed346d2",
@@ -9196,6 +10045,14 @@
     {
      "name": "10TV",
      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGZkMFBlUVlHb0g5bUpiLWFNZDBZNXFXWk1ZX3IzY2xPNDV6Qm55QmNnU1o4b1VmN0hqMU1wTmRVWDlMbnRiQk1jU0pWeWVlUDFzb3hOZTNFaXJXa2lhdnFVMjNXU3kxbE9CRmE3ckwyQXNHM0R2amVvVGp0VmJuSjZZT0p5VW9wM2ZIeVpPc2lITVkzVjh2VVhENnB2d0p3SU9kZUUxanJ1cnlHMlNrbkNBNXdqSmhSUVFJenlRNFI?oc=5"
+    },
+    {
+     "name": "wtsp.com",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcFU1OFoyWmRuaHBUWGVhQXdVX2JmblEzaHduX3JkVmFZYWlaejQtb0YtUlNCcHVNZnRrdWZvanIzMEk1bWVnTHJkakYxelVlTExhRXozMXR2cTdfbERrbG53TjdHbEVNdnRJaFVFU19OYy1iNTBFWTJ1LUlpUUgzcDNUWldKcklEcWRiWjNWZGRJQnlpTFZIYm03VXNHUk80WXIzOTZvUDJQQnBiWmozZ1lqYTJCeEQ1STVUVWJnUUk?oc=5"
+    },
+    {
+     "name": "cbs19.tv",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTnROaTN0b3JOYXdpT09ZR1VwZlB4TDNpd25SaHJPRHdBdUxOTFR6QkFQSldoYjVHdmdsLU95Rk9XZ2VUVUswQnBZU21IY1hTaFZiZE1xc0hrOGNnUExTWG95SXNENTJKVUlkMzBJanRJQUV1NWJXaDdZZjFpZWlNanBaVkFyQ1JNSkNyR0poYVhlZTZ5YnpTZzVPOEhYTTFVNUM2blpKNWVjUlo2X2I3Vm95a1BMWTR5ZUpzRWRZV00?oc=5"
     }
    ],
    "updates": [
@@ -9210,14 +10067,24 @@
      "source": "Modern Ghana"
     },
     {
+     "at": "2026-11-30T15:56:49.000Z",
+     "text": "College Board, which administers the SAT, says it was hit with an AI cyberattack",
+     "source": "cbs19.tv"
+    },
+    {
      "at": "2026-11-30T15:57:00.000Z",
      "text": "College Board, which administers the SAT, says it was hit with an AI cyberattack",
      "source": "10TV"
+    },
+    {
+     "at": "2026-11-30T15:57:00.000Z",
+     "text": "College Board, which administers the SAT, says it was hit with an AI cyberattack",
+     "source": "wtsp.com"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e7b2e95fb9",
@@ -9252,7 +10119,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9ec3c90351",
@@ -9287,7 +10154,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c9c1d607c0",
@@ -9322,7 +10189,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "723f0b659c",
@@ -9472,7 +10339,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "db4b3a3d1f",
@@ -9507,7 +10374,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "5fc6c16ca1",
@@ -9542,7 +10409,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "2f42b53047",
@@ -9652,7 +10519,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "8ba6977eb1",
@@ -9687,7 +10554,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "16c96d1c01",
@@ -9722,7 +10589,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "00939d404e",
@@ -9793,7 +10660,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "0ec30c9b27",
@@ -9837,7 +10704,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "b7d74abf4e",
@@ -9872,7 +10739,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "1b53a6c975",
@@ -9907,7 +10774,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "35c067128a",
@@ -9951,7 +10818,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "090b92ce73",
@@ -9986,7 +10853,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "284a5f34c5",
@@ -10021,7 +10888,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "c01a399f3a",
@@ -10056,7 +10923,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "16d8a2abf5",
@@ -10118,7 +10985,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "efd756497f",
@@ -10153,7 +11020,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "67188bbb1d",
@@ -10188,7 +11055,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "8202211ab9",
@@ -10232,7 +11099,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "48a4a02249",
@@ -10267,7 +11134,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "7ea6a4097d",
@@ -10302,7 +11169,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9ff9e91399",
@@ -10342,7 +11209,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "2a743976c2",
@@ -10377,7 +11244,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "2f4fade9cf",
@@ -10412,7 +11279,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9ba74a5a3f",
@@ -10447,7 +11314,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e95d579777",
@@ -10521,7 +11388,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "34e8fe91c9",
@@ -10565,7 +11432,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "f3dc5947b8",
@@ -10618,7 +11485,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "f0427be1dc",
@@ -10653,7 +11520,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "61ae1b42ce",
@@ -10688,7 +11555,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "9561d2dda6",
@@ -10737,7 +11604,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "e1091bd6a7",
@@ -10772,7 +11639,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "52f8b260e8",
@@ -10807,7 +11674,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   },
   {
    "id": "779ba8e22e",
@@ -10851,976 +11718,10 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "70903ed15b",
-   "title": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
-   "headline": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero TradingView",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:53:54.000Z",
-   "updatedAt": "2026-11-29T11:53:54.000Z",
-   "sourceName": "TradingView",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaFI0dklndGM0dDk0Y2xvTVdPTFlfb0pYbk5WMlZ3blJYTFVWbVlZNDFqaV83bW1XSkMxclZxWkNQZnhhcnE5Y1pYQ3dKWEwweHBaelllNm0wbHh6X3dsbFRPQkQ1RFhLemF1bHlJWmZya192SENESVRQQ0lTckhTVUl2a1BGWmNGbFdFTlN1Ym55NFN6ZTczN005dlRUZEltcW54Q1JGNTZXN3lyT1FGLW5pdS1NZlF2WGxaa1ZYQWxWTVRGRDd1al9n?oc=5",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaFI0dklndGM0dDk0Y2xvTVdPTFlfb0pYbk5WMlZ3blJYTFVWbVlZNDFqaV83bW1XSkMxclZxWkNQZnhhcnE5Y1pYQ3dKWEwweHBaelllNm0wbHh6X3dsbFRPQkQ1RFhLemF1bHlJWmZya192SENESVRQQ0lTckhTVUl2a1BGWmNGbFdFTlN1Ym55NFN6ZTczN005dlRUZEltcW54Q1JGNTZXN3lyT1FGLW5pdS1NZlF2WGxaa1ZYQWxWTVRGRDd1al9n?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:53:54.000Z",
-     "text": "Hackers Drain $5.7 Million From POTS Money, Sending IBS Token to Near Zero",
-     "source": "TradingView"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "b576764748",
-   "title": "Noida Cyber Fraud Case: PG Owner, Son Arrested Over Housing Foreign Nationals",
-   "headline": "Noida Cyber Fraud Case: PG Owner, Son Arrested Over Housing Foreign Nationals",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Noida Cyber Fraud Case: PG Owner, Son Arrested Over Housing Foreign Nationals The420",
-   "how": "Not yet reported.",
-   "status": "Arrests made",
-   "tone": "green",
-   "statusText": "Reported as: arrests made.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:48:57.000Z",
-   "updatedAt": "2026-11-29T11:48:57.000Z",
-   "sourceName": "The420",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iRTB3ZU9mNXpmREU2amphUU5vR3FOXzNvcjlsaG1pdjF5b2gwSWtTWWJlbXhPamZ0alRmZE5XZ1FTdVZQMW1OUjloa0RFbWNKWFNjbTRtZWktMjI3OTF2cjRYLUtvWVAzWGFleg?oc=5",
-   "sources": [
-    {
-     "name": "The420",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iRTB3ZU9mNXpmREU2amphUU5vR3FOXzNvcjlsaG1pdjF5b2gwSWtTWWJlbXhPamZ0alRmZE5XZ1FTdVZQMW1OUjloa0RFbWNKWFNjbTRtZWktMjI3OTF2cjRYLUtvWVAzWGFleg?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:48:57.000Z",
-     "text": "Noida Cyber Fraud Case: PG Owner, Son Arrested Over Housing Foreign Nationals",
-     "source": "The420"
-    }
-   ],
-   "breaking": false,
-   "ai": false
-  },
-  {
-   "id": "529119c2a9",
-   "title": "Bajaj Finance conducts cyber fraud awareness programme for students in Telangana’s Siddipet",
-   "headline": "Bajaj Finance conducts cyber fraud awareness programme for students in Telangana’s Siddipet",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Bajaj Finance conducts cyber fraud awareness programme for students in Telangana’s Siddipet PropNewsTime",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:45:57.000Z",
-   "updatedAt": "2026-11-29T11:45:57.000Z",
-   "sourceName": "PropNewsTime",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcDYwYlZHaFNvOHI2MjVVSFRxWC1BVmoyUDNBNFNsZEJGY2dTQ2lCMzdWR2laRXphMEx6X3dEc1lfdlZlaW5xOE5CTWw3SmNPTjRIWjh1VnNSNlZ5UXd2N210b0h3emM0OGtPQnBGaWdxcm13ZS1OcEs3VTFTQ29PbUZiM25laDhOZDJ1RHRLdnV5aHJGcGczdHJHQTB6azM2bzlJTVlvT2hUR0NWVnVfZ0tKZGstZmpXWHZkZVNvcDFFaUdmMjl1WUdVcGF0SkhXMERDY21KWmFmX00?oc=5",
-   "sources": [
-    {
-     "name": "PropNewsTime",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcDYwYlZHaFNvOHI2MjVVSFRxWC1BVmoyUDNBNFNsZEJGY2dTQ2lCMzdWR2laRXphMEx6X3dEc1lfdlZlaW5xOE5CTWw3SmNPTjRIWjh1VnNSNlZ5UXd2N210b0h3emM0OGtPQnBGaWdxcm13ZS1OcEs3VTFTQ29PbUZiM25laDhOZDJ1RHRLdnV5aHJGcGczdHJHQTB6azM2bzlJTVlvT2hUR0NWVnVfZ0tKZGstZmpXWHZkZVNvcDFFaUdmMjl1WUdVcGF0SkhXMERDY21KWmFmX00?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:45:57.000Z",
-     "text": "Bajaj Finance conducts cyber fraud awareness programme for students in Telangana’s Siddipet",
-     "source": "PropNewsTime"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "8e3cae594e",
-   "title": "US Prepares for 'Black-Level' Cyberattack That Could Cripple B...",
-   "headline": "US Prepares for 'Black-Level' Cyberattack That Could Cripple B...",
-   "category": "Fraud",
-   "country": "United States",
-   "region": "North America",
-   "what": "International Business Times, Singapore Edition",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:35:57.000Z",
-   "updatedAt": "2026-11-29T11:35:57.000Z",
-   "sourceName": "International Business Times, Singapore Edition",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHUtRzlBSjQtZEtBZWh2a2dIc3VlR0huN0tGdThkUzczaGJkYTV0X1dyV2FtbFQ2OUJiS1ZXc0Y5Y3huSy1VdmdsZThXUXlOZUlCdHlHYVZKRnFSM3AxUExnbGMwWmdLa3lzUTloTWQzV1p1amJFRTJpemFrbE9ycjM1N0dEa3VCTGNEZlMtRy1VcXVvOVV4NC01c3BpZ2RTamdPOTBQcjRIdG16VUVXQnRYWjc?oc=5",
-   "sources": [
-    {
-     "name": "International Business Times, Singapore Edition",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOHUtRzlBSjQtZEtBZWh2a2dIc3VlR0huN0tGdThkUzczaGJkYTV0X1dyV2FtbFQ2OUJiS1ZXc0Y5Y3huSy1VdmdsZThXUXlOZUlCdHlHYVZKRnFSM3AxUExnbGMwWmdLa3lzUTloTWQzV1p1amJFRTJpemFrbE9ycjM1N0dEa3VCTGNEZlMtRy1VcXVvOVV4NC01c3BpZ2RTamdPOTBQcjRIdG16VUVXQnRYWjc?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:35:57.000Z",
-     "text": "US Prepares for 'Black-Level' Cyberattack That Could Cripple B...",
-     "source": "International Business Times, Singapore Edition"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "6fcccdf64f",
-   "title": "Faridabad cyber fraud suspect arrested after Rs 1.22L theft",
-   "headline": "Faridabad cyber fraud suspect arrested after Rs 1.22L theft",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Faridabad cyber fraud suspect arrested after Rs 1.22L theft Inshorts",
-   "how": "Not yet reported.",
-   "status": "Arrests made",
-   "tone": "green",
-   "statusText": "Reported as: arrests made.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:25:02.000Z",
-   "updatedAt": "2026-11-29T11:25:02.000Z",
-   "sourceName": "Inshorts",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2hSUWtYV1ZEeTV4X1k4a0hLN1lkVlNmMkkzZDZ4YVVYNENVcUFuam1Pa3lMZnZPY09tOVFwSDF6bjNCQnREOVhfQXJ0b0hmSWpyblhabEFhbzlxSGdZZURoVUNDZDBRRzNKRTJKdGw1ck1VdGlEc3pFcVdGSUZBMXdzTUF3bFFOZ3o5RUl0dlFydGU0YTMyNHhpWGRJTEhKNEhseQ?oc=5",
-   "sources": [
-    {
-     "name": "Inshorts",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNd2hSUWtYV1ZEeTV4X1k4a0hLN1lkVlNmMkkzZDZ4YVVYNENVcUFuam1Pa3lMZnZPY09tOVFwSDF6bjNCQnREOVhfQXJ0b0hmSWpyblhabEFhbzlxSGdZZURoVUNDZDBRRzNKRTJKdGw1ck1VdGlEc3pFcVdGSUZBMXdzTUF3bFFOZ3o5RUl0dlFydGU0YTMyNHhpWGRJTEhKNEhseQ?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:25:02.000Z",
-     "text": "Faridabad cyber fraud suspect arrested after Rs 1.22L theft",
-     "source": "Inshorts"
-    }
-   ],
-   "breaking": false,
-   "ai": false
-  },
-  {
-   "id": "e7e6338156",
-   "title": "phishing scam netflix",
-   "headline": "phishing scam netflix",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "phishing scam netflix CILISOS",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:05:10.000Z",
-   "updatedAt": "2026-11-29T11:05:10.000Z",
-   "sourceName": "CILISOS",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGo5NHNDenZzSE4tcS14TVlBYVVNZ0FxZktpZnR1UGUyR1ZMbHJyMENLaDB4cXlnbF9mMmRmWnpvbGFfelpNdlQtdHpyNGxhNDFZbGpmeW1TcWVFcnl0WUtCLTkzWXI5OUVUTDFSQVJqeWRvak9CSU9NYnJ6c050Tm5IdTFDRzFMUUYtRlVwdWRuaWdjZG1lcnc5SWxqdDdQOUVESHFlQ3FsemlrYnFVSkxobEZLVkpnYTh6Umd30gG-AUFVX3lxTE1Eajk0c0N6dnNITi1xLXhNWUFhVU1nQXFmS2lmdHVQZTJHVkxscnIwQ0toMHhxeWdsX2YyZGZaem9sYV96Wk12VC10enI0bGE0MVlsamZ5bVNxZUVyeXRZS0ItOTNZcjk5RVRMMVJBUmp5ZG9qT0JJT01icnpzTnRObkh1MUNHMUxRRi1GVXB1ZG5pZ2NkbWVydzlJbGp0N1A5RURIcWVDcWx6aWticVVKTGhsRktWSmdhOHpSZ3c?oc=5",
-   "sources": [
-    {
-     "name": "CILISOS",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGo5NHNDenZzSE4tcS14TVlBYVVNZ0FxZktpZnR1UGUyR1ZMbHJyMENLaDB4cXlnbF9mMmRmWnpvbGFfelpNdlQtdHpyNGxhNDFZbGpmeW1TcWVFcnl0WUtCLTkzWXI5OUVUTDFSQVJqeWRvak9CSU9NYnJ6c050Tm5IdTFDRzFMUUYtRlVwdWRuaWdjZG1lcnc5SWxqdDdQOUVESHFlQ3FsemlrYnFVSkxobEZLVkpnYTh6Umd30gG-AUFVX3lxTE1Eajk0c0N6dnNITi1xLXhNWUFhVU1nQXFmS2lmdHVQZTJHVkxscnIwQ0toMHhxeWdsX2YyZGZaem9sYV96Wk12VC10enI0bGE0MVlsamZ5bVNxZUVyeXRZS0ItOTNZcjk5RVRMMVJBUmp5ZG9qT0JJT01icnpzTnRObkh1MUNHMUxRRi1GVXB1ZG5pZ2NkbWVydzlJbGp0N1A5RURIcWVDcWx6aWticVVKTGhsRktWSmdhOHpSZ3c?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:05:10.000Z",
-     "text": "phishing scam netflix",
-     "source": "CILISOS"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "05533e0612",
-   "title": "Jagex confirms Runescape data breach, so change your login details for the MMORPG",
-   "headline": "Jagex confirms Runescape data breach, so change your login details for the MMORPG",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Jagex confirms Runescape data breach, so change your login details for the MMORPG PCGamesN",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:03:25.000Z",
-   "updatedAt": "2026-11-29T16:24:40.000Z",
-   "sourceName": "PCGamesN",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkp6dkd3NVlaa2ZvalNkS0Z4Ny1yYm9YdkxCQ2NTc2hVbGZUcHM3MXVDZWphYXZxNU5xX0FBT281LW5FZkJnMnJ6SkhTdUZNVkRtSE9rM0xhYW5jQTNRY0cwa0xWLTlMU1dYcm5kbnplOTFlUEpmZFIxUGlPVjdsdkVn?oc=5",
-   "sources": [
-    {
-     "name": "PCGamesN",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWkp6dkd3NVlaa2ZvalNkS0Z4Ny1yYm9YdkxCQ2NTc2hVbGZUcHM3MXVDZWphYXZxNU5xX0FBT281LW5FZkJnMnJ6SkhTdUZNVkRtSE9rM0xhYW5jQTNRY0cwa0xWLTlMU1dYcm5kbnplOTFlUEpmZFIxUGlPVjdsdkVn?oc=5"
-    },
-    {
-     "name": "Mezha.net",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdE8tY1MzUlc5TlhTaVZUeXF4VTRUV2FOM05iYVdPN1c5bVMxZ0ttdlRwbDk4ZVFVYzFUV2tGNkRYVF8tNkpuWmpDeHV6R3ZLSDVfMmNFV01lZ2YtRE5zQUhhVjY2Mi0zUUV5YkVZcFJRSElwZ01aS0taOXMwcVhKdlRyZXVaNmU5ekNz?oc=5"
-    },
-    {
-     "name": "Eurogamer.net",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjNMc19FQUl0d0dYdzgtblIzei12b194U21Vc09XTFRiWTNtdGYzOHpOamVLa1hxR2pjRXVXSFJ3bEcxaFBCZFVRSXBlVDlnOWR6WDFkTm5OVXR1VkQxal9uZDZBMVltRzVpcHRZYlhsSThmQl9JdXNBMEphWC1pM2dPa1NrX2JxSUY0SEFzYjYtdXhJSDdQbUxDZ21YNm9tMFpLOEJUYjJxWWV0YUI4c0xpSGxQamNT?oc=5"
-    },
-    {
-     "name": "Gamereactor UK",
-     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE11RFZ4NFJNOGpwM3d4a29kSktsT2RhVFhYa0syZXpXcnJFbXNocVF5R3ZDYzl4X19HRmpLR1RRMm5xYUV2MUZGU2QwZnVYdnJRdVNOT18yNzV5OUZQajZ5RFVnd1ZNX2ZmM09jellDc1VVWFlCSGtRdXBXSQ?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:03:25.000Z",
-     "text": "Jagex confirms Runescape data breach, so change your login details for the MMORPG",
-     "source": "PCGamesN"
-    },
-    {
-     "at": "2026-11-29T16:08:40.000Z",
-     "text": "Jagex confirms RuneScape data breach and urges players to change passwords",
-     "source": "Gamereactor UK"
-    },
-    {
-     "at": "2026-11-29T16:17:10.000Z",
-     "text": "RuneScape has been hit by a data breach, and Jagex wants you to change your password now",
-     "source": "Eurogamer.net"
-    },
-    {
-     "at": "2026-11-29T16:24:40.000Z",
-     "text": "Jagex confirms RuneScape data breach and urges players to change passwords",
-     "source": "Mezha.net"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "ccd589b105",
-   "title": "SAP Investigates Cyberattack Targeting Its GitHub Source Code",
-   "headline": "SAP Investigates Cyberattack Targeting Its GitHub Source Code",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "SAP Investigates Cyberattack Targeting Its GitHub Source Code Demokratis.co.id",
-   "how": "Not yet reported.",
-   "status": "Investigating",
-   "tone": "blue",
-   "statusText": "Reported as: investigating.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:03:01.000Z",
-   "updatedAt": "2026-11-29T11:03:01.000Z",
-   "sourceName": "Demokratis.co.id",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzRKV1NrSmEzbmhPOHowVE1DZURSUmphZVFZQnh3dFkyQTZsN2hoUElmSnRXRWdpMVBfREVNbEFTOEtDQ0lWVS1fSW03cnRvQ3FWdWhMQUJ5U0dwUVBpam1ub2hqUGpmbGhYbHNzVQ?oc=5",
-   "sources": [
-    {
-     "name": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BTzRKV1NrSmEzbmhPOHowVE1DZURSUmphZVFZQnh3dFkyQTZsN2hoUElmSnRXRWdpMVBfREVNbEFTOEtDQ0lWVS1fSW03cnRvQ3FWdWhMQUJ5U0dwUVBpam1ub2hqUGpmbGhYbHNzVQ?oc=5"
-    },
-    {
-     "name": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HdEtPX0hoYm5oNGkxb2NRUjZaMVRUSUhBT19UNjVLVkdBTHZ2cjZ4TWRiR19pWG1sS2VRLVRIbE84ZXpCeldFdGVldFZPaVgweVloc1llNE1HUkljMlZlRVI5ZGlsWlZP?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:00:39.000Z",
-     "text": "SAP Investigates Cyberattack Involving Source Code on GitHub",
-     "source": "cwibc.co.id"
-    },
-    {
-     "at": "2026-11-29T11:03:01.000Z",
-     "text": "SAP Investigates Cyberattack Targeting Its GitHub Source Code",
-     "source": "Demokratis.co.id"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "8016cb03b1",
-   "title": "Actress and social media personality Sachzna Laparan revealed that she became a victim of a parcel scam all coming from the same mobile number. Link to full story in the comments.",
-   "headline": "Actress and social media personality Sachzna Laparan revealed that she became a victim of a parcel scam all co",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Actress and social media personality Sachzna Laparan revealed that she became a victim of a parcel scam all coming from the same mobile number. Link to full story in the comments.",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:00:07.000Z",
-   "updatedAt": "2026-11-29T11:00:07.000Z",
-   "sourceName": "Facebook",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGdGSkJJMVNtRm83QkllblB4Sldqc29ZVkFwaDhQVnR1ZTYtem5vQzgwck1YWGdTNW5yeWVDWGdrX1ZncWQ4ODF6ajdsRkt1S0kxU2pvdWtDTU5Jd3lkUVo4Q0VidmdncmQ0OXNrNjdwUkhlMS1NNEYwWFdlaUlsMWNWSTNzNHR4WjdmRkJmNGdCdkdSMjlZVGRJZTNwVW9zemJGbjVXSl91Q1cwYnBMOWxTREJHbUdQV2k5N0FkRk1sb0F4NnNLQjJsTlcwUklVT0t6LVdn?oc=5",
-   "sources": [
-    {
-     "name": "Facebook",
-     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONGdGSkJJMVNtRm83QkllblB4Sldqc29ZVkFwaDhQVnR1ZTYtem5vQzgwck1YWGdTNW5yeWVDWGdrX1ZncWQ4ODF6ajdsRkt1S0kxU2pvdWtDTU5Jd3lkUVo4Q0VidmdncmQ0OXNrNjdwUkhlMS1NNEYwWFdlaUlsMWNWSTNzNHR4WjdmRkJmNGdCdkdSMjlZVGRJZTNwVW9zemJGbjVXSl91Q1cwYnBMOWxTREJHbUdQV2k5N0FkRk1sb0F4NnNLQjJsTlcwUklVT0t6LVdn?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:00:07.000Z",
-     "text": "Actress and social media personality Sachzna Laparan revealed that she became a victim of a parcel scam all coming from the same mobile number. Link to full story in the comments.",
-     "source": "Facebook"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "182265d4be",
-   "title": "Social Security Insider Exploited Disability Recipients In $116K Fraud Scheme",
-   "headline": "Social Security Insider Exploited Disability Recipients In $116K Fraud Scheme",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Social Security Insider Exploited Disability Recipients In $116K Fraud Scheme The BayNet",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:00:00.000Z",
-   "updatedAt": "2026-11-29T11:00:00.000Z",
-   "sourceName": "The BayNet",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVFSQ2FUeUZuM1d6VkNUTTRRZTR6dkxRczhDV3hQWUNva1NhMFpZOUlWaXhqcHlNaWhmVTZPMXFLeFJDR1RQelhYOXB2WXE5TEVmQm1KUDQwWGRXVUxjNklEZUpwcDYwVXlFQk5GZUVOYzZaSXFETDgyeFl1QkpZVFJoR0RhT2F5cHBBaXJidUVCVU8xSFI1eDNUTVczWXEt?oc=5",
-   "sources": [
-    {
-     "name": "The BayNet",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVFSQ2FUeUZuM1d6VkNUTTRRZTR6dkxRczhDV3hQWUNva1NhMFpZOUlWaXhqcHlNaWhmVTZPMXFLeFJDR1RQelhYOXB2WXE5TEVmQm1KUDQwWGRXVUxjNklEZUpwcDYwVXlFQk5GZUVOYzZaSXFETDgyeFl1QkpZVFJoR0RhT2F5cHBBaXJidUVCVU8xSFI1eDNUTVczWXEt?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:00:00.000Z",
-     "text": "Social Security Insider Exploited Disability Recipients In $116K Fraud Scheme",
-     "source": "The BayNet"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "f269a67fb6",
-   "title": "Cyber Monday: Fraud fighting advice",
-   "headline": "Cyber Monday: Fraud fighting advice",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Cyber Monday: Fraud fighting advice Derbyshire Constabulary",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T11:00:00.000Z",
-   "updatedAt": "2026-11-29T11:00:00.000Z",
-   "sourceName": "Derbyshire Constabulary",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUVrSlNlSmVOZEd2TTY3RW8yR2prSmMtUDlaazBLaHFqR0Zza0dNMTI3UW1tSklTSWt0c3hfb3VBaW43ODZ1TTBkOW4xMnNDdEZvSkhkQ2JaQ2E4dDdHT2JKNnNOemFkVlhQNFEybk5pZ0RTcnFRdl9Id3lfTFBEbzdGQWFRMnlvNmo4V1h5OVRSRk9UZGxWb2U5c3BlSTVIZThMYnc4R3hTZTRxb3U3aDRaTQ?oc=5",
-   "sources": [
-    {
-     "name": "Derbyshire Constabulary",
-     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSUVrSlNlSmVOZEd2TTY3RW8yR2prSmMtUDlaazBLaHFqR0Zza0dNMTI3UW1tSklTSWt0c3hfb3VBaW43ODZ1TTBkOW4xMnNDdEZvSkhkQ2JaQ2E4dDdHT2JKNnNOemFkVlhQNFEybk5pZ0RTcnFRdl9Id3lfTFBEbzdGQWFRMnlvNmo4V1h5OVRSRk9UZGxWb2U5c3BlSTVIZThMYnc4R3hTZTRxb3U3aDRaTQ?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T11:00:00.000Z",
-     "text": "Cyber Monday: Fraud fighting advice",
-     "source": "Derbyshire Constabulary"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "03df29f44b",
-   "title": "Will the Massachusetts ban crypto kiosks, known to scam victims?",
-   "headline": "Will the Massachusetts ban crypto kiosks, known to scam victims?",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "See the original report for details.",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T10:50:08.000Z",
-   "updatedAt": "2026-11-29T19:47:00.000Z",
-   "sourceName": "Boston Herald",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGc2ZXpIdGhDeU1SY3ZiWFExNGNIOGxMX1NTNHBkOVF4c3p3R3JmVm5rY0ktd1J6N0pKU3FmNDA3NVlRNldJQVltd205ejlCNEVQQnF5Zzlsd3FPam5vUHUxcS1IUmtfYWJ5S0NPUHdoaEo2Uk1nQ0FPSjNsT2lEbjEzaG04UlV4M1V1Q0pkWFFfYUE4ZEhhWlJUT3JmOHRT?oc=5",
-   "sources": [
-    {
-     "name": "Boston Herald",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGc2ZXpIdGhDeU1SY3ZiWFExNGNIOGxMX1NTNHBkOVF4c3p3R3JmVm5rY0ktd1J6N0pKU3FmNDA3NVlRNldJQVltd205ejlCNEVQQnF5Zzlsd3FPam5vUHUxcS1IUmtfYWJ5S0NPUHdoaEo2Uk1nQ0FPSjNsT2lEbjEzaG04UlV4M1V1Q0pkWFFfYUE4ZEhhWlJUT3JmOHRT?oc=5"
-    },
-    {
-     "name": "Lodinews.com",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUjFjcTFfbmVwTHdsd01KVzdHVFhsSWJFYWVVWUs5RUhxSlFlR3NQT1p3Z3A3amJydlk5cXJjVFVvRnI1VlU0RkpwR2hBWWQ5enRDRm1OckdicTI0VGhDM0drRElKd2s4M2FiZlJhWU9CNHBoR2hxdE52X3JjelNJOVRPbXQ4eGR3RnBaQlU0Q1dYZw?oc=5"
-    },
-    {
-     "name": "Hanford Sentinel",
-     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNMHdsMnhEcDNRNWVWX1IzemtwaVFvc0VBUE50dXNsYlpUaF82LUV5NjJMRzdldjBUd0JsbXY2d1pJdmFBWW5UbTVkWjdWd3FCZ1VHRjF1MGtVMVNrR0x6bmhReFlKMXFYTDlwNmFLWHZZVE5YRUxyYjFCdTJhVElEakJUMUdMRkRsWEJtOWk5S3RNdzZ3UHktU2psbjIwc3ktMHJEeVF4UDliQnM4Q2pSUFhLSFJ1VnhiMXZaVkR4eG9ycmtDc3JCQjREWFQxQzNPYW5vdlRwTlI3QVk0OWJ4d2JaQmbSAeoBQVVfeXFMTzRTMDBGZC1IRUtnZllyNTNjcUVmVlRlRGZWVG1CZlBVcXhDbnc1QV9jNUtZcnRwRDg2TWtPWF9MTkpGaG93VGpka1JmV3dZaE1aaXY1YW51aWJNOEFNVFlNTFNtcllSU3RNemZMd1dkekhPRHFnREgyMkNyM1dBXzdzN1IxTEVBVm1wckRkdE9qMnBOODZLUTVLOUVOb2dYOWVMUElxems3LVlRak1tQi1wVXVtM3lVRlNxYU5QOTVNeFlhVDcwdGNlYXY2c1RuMWVTM1FTSjJ1akhuUzMwUi0xaDI3LTBMay13?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T10:50:08.000Z",
-     "text": "Will the Massachusetts ban crypto kiosks, known to scam victims?",
-     "source": "Boston Herald"
-    },
-    {
-     "at": "2026-11-29T19:47:00.000Z",
-     "text": "Will Massachusetts ban crypto kiosks, known to scam victims?",
-     "source": "Lodinews.com"
-    },
-    {
-     "at": "2026-11-29T19:47:00.000Z",
-     "text": "Will Massachusetts ban crypto kiosks, known to scam victims?",
-     "source": "Hanford Sentinel"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "91ccf9366f",
-   "title": "Lahore Petrol Pump Scam: How an App Cut Fuel by 30% – The Pakistan Daily",
-   "headline": "Lahore Petrol Pump Scam: How an App Cut Fuel by 30% – The Pakistan Daily",
-   "category": "Fraud",
-   "country": "Pakistan",
-   "region": "Asia",
-   "what": "Lahore Petrol Pump Scam: How an App Cut Fuel by 30% – The Pakistan Daily Howl.Link",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T10:42:18.000Z",
-   "updatedAt": "2026-11-29T10:42:18.000Z",
-   "sourceName": "Howl.Link",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0bmxXQzVnNkVIdHU5NXJXQlQzQTBJejUyMGFrSDlvZWhHRkp4YWt4b0lWbHBKX3lJUkw0?oc=5",
-   "sources": [
-    {
-     "name": "Howl.Link",
-     "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB0bmxXQzVnNkVIdHU5NXJXQlQzQTBJejUyMGFrSDlvZWhHRkp4YWt4b0lWbHBKX3lJUkw0?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T10:42:18.000Z",
-     "text": "Lahore Petrol Pump Scam: How an App Cut Fuel by 30% – The Pakistan Daily",
-     "source": "Howl.Link"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "8d432c8f62",
-   "title": "Privacy watchdog probes Prudential data breach",
-   "headline": "Privacy watchdog probes Prudential data breach",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Privacy watchdog probes Prudential data breach 香港電台新聞網",
-   "how": "Not yet reported.",
-   "status": "Investigating",
-   "tone": "blue",
-   "statusText": "Reported as: investigating.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T10:08:00.000Z",
-   "updatedAt": "2026-11-29T10:08:00.000Z",
-   "sourceName": "香港電台新聞網",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OZ3ZNRm1WZVdNS2tLc1FxdlZvRDA3QmxjM2NZbU56M2tMYWRiYmpwZENPV2dwV19sb2RfdE1ObTY4MFpQMTZqS3Y2MUpFU014QndCSGRHTzVLSTVqN3ZNRlRJQnlnRW80Y1dDaGx4cw?oc=5",
-   "sources": [
-    {
-     "name": "香港電台新聞網",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OZ3ZNRm1WZVdNS2tLc1FxdlZvRDA3QmxjM2NZbU56M2tMYWRiYmpwZENPV2dwV19sb2RfdE1ObTY4MFpQMTZqS3Y2MUpFU014QndCSGRHTzVLSTVqN3ZNRlRJQnlnRW80Y1dDaGx4cw?oc=5"
-    },
-    {
-     "name": "香港電台",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNkFxYlpEY2FBYU15U2dJTUFoSEkzS2RjOHR1VlJqUGp4aVR1eTV6bHN3V3FkVlg2VXZFX0JTdmVCdzZEZEtuN1pPck1ua25jT3JKUGhKcld2a3FnS05zMFJlMERjcHlJbVFjODduSnR4UEZkREUtWHBNMC1la2FnRVRVYlB1QXphTnQ1MFRCQmtxOWI5elRnSU9Kc05OQ2x1c2hv?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T10:08:00.000Z",
-     "text": "Privacy watchdog probes Prudential data breach",
-     "source": "香港電台新聞網"
-    },
-    {
-     "at": "2026-11-29T10:08:00.000Z",
-     "text": "Privacy watchdog probes Prudential data breach",
-     "source": "香港電台"
-    },
-    {
-     "at": "2026-11-29T10:08:00.000Z",
-     "text": "Privacy watchdog probes Prudential data breach",
-     "source": "香港電台新聞網"
-    },
-    {
-     "at": "2026-11-29T10:08:00.000Z",
-     "text": "Privacy watchdog probes Prudential data breach",
-     "source": "香港電台"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "dbfb9208ab",
-   "title": "Wake-Up Call: Unreported Ransomware Is Surging",
-   "headline": "Wake-Up Call: Unreported Ransomware Is Surging",
-   "category": "Ransomware",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Wake-Up Call: Unreported Ransomware Is Surging GovTech",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T10:02:06.000Z",
-   "updatedAt": "2026-11-29T10:33:49.000Z",
-   "sourceName": "GovTech",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5",
-   "sources": [
-    {
-     "name": "GovTech",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR3VjMWk5SzRLUW1uQXhGYm9yLWI0VDk1VmM1WDUxR1NYbG1peklobUdmNnNKelBLZUp3ZlNmS0gzRjhaTDhGb1hvYUpzVDFfRlZfNklBNnU3UGpJaEk4RUdTYTItNDFNd0hLb21VaC1xZUdzck1Hdy1mUk1UWDhWNDF4UW1pRjZvaTU2OW1ZalJYeEM1YmVsWTQtRGcwLW9ITEVj?oc=5"
-    },
-    {
-     "name": "Security Boulevard",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVMxODBMR2diTzIzSXNrUTZnNHBLek5UanN4UEIzV3dRcDJ4dWxSUWVHNGVONUpMWVdKR3NlVGZxaTdaZFoyRGd6a2tOR1RKQkFTSUw5T2FBbWh3VFp4TzlrRnVCdklrRE9sVC0zWGVVTzhvbU9rd1Fwd3dXc1pvUnRsWXJVZElJQXQyeg?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T10:02:06.000Z",
-     "text": "Wake-Up Call: Unreported Ransomware Is Surging",
-     "source": "GovTech"
-    },
-    {
-     "at": "2026-11-29T10:33:49.000Z",
-     "text": "Wake-Up Call: Unreported Ransomware Is Surging",
-     "source": "Security Boulevard"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "e3adb2de4a",
-   "title": "Prudential reports customer data breach on service portal",
-   "headline": "Prudential reports customer data breach on service portal",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Prudential reports customer data breach on service portal The Standard (HK)",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T10:01:56.000Z",
-   "updatedAt": "2026-11-29T10:01:56.000Z",
-   "sourceName": "The Standard (HK)",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGM4aER2QVhreHZURFhDMktfcUtQMXA4YnAxUVY1VmM3UWtRQlU4ZXhsV21NSDdrVXYzUmFNbkJhblA3ZWhWVzgxT0VEcENiZ3lfVmhFZHpLR0NoMWNPZUJhQVRjNHB5aEdHRVN4cmROdFZYak1TdUdjZTBkbDh0YldqOU4xN1N0RnJlY2N3SF9UUnpLcnhlM0szZHVUeHp5V3lsNElrbWNLZ19F?oc=5",
-   "sources": [
-    {
-     "name": "The Standard (HK)",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGM4aER2QVhreHZURFhDMktfcUtQMXA4YnAxUVY1VmM3UWtRQlU4ZXhsV21NSDdrVXYzUmFNbkJhblA3ZWhWVzgxT0VEcENiZ3lfVmhFZHpLR0NoMWNPZUJhQVRjNHB5aEdHRVN4cmROdFZYak1TdUdjZTBkbDh0YldqOU4xN1N0RnJlY2N3SF9UUnpLcnhlM0szZHVUeHp5V3lsNElrbWNLZ19F?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T10:01:56.000Z",
-     "text": "Prudential reports customer data breach on service portal",
-     "source": "The Standard (HK)"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "a85aebe697",
-   "title": "Hackers target gas tankers as cyber war threatens to turn explosive",
-   "headline": "Hackers target gas tankers as cyber war threatens to turn explosive",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Hackers target gas tankers as cyber war threatens to turn explosive The Telegraph",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T10:00:00.000Z",
-   "updatedAt": "2026-11-29T10:00:00.000Z",
-   "sourceName": "The Telegraph",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWW40ZDZGRHVZTE01UFBXeGE5dThjUGNLSzZPUTZUZUJ5dWozempGNU9kQU1Zb25qN3diOVlZdDAwZTRqUVNWQnVQa3V4NnZiT3U4WXI1SExfektocThMa3VIcUowNG9uYVNxcjNURjVkVm9vczNJOWxRVFFQWExubjFGaEJFMjdHczloR3ZmYlpIQWZsV3RCN0w5ci1oY1ZoUjlXczBtb2g?oc=5",
-   "sources": [
-    {
-     "name": "The Telegraph",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWW40ZDZGRHVZTE01UFBXeGE5dThjUGNLSzZPUTZUZUJ5dWozempGNU9kQU1Zb25qN3diOVlZdDAwZTRqUVNWQnVQa3V4NnZiT3U4WXI1SExfektocThMa3VIcUowNG9uYVNxcjNURjVkVm9vczNJOWxRVFFQWExubjFGaEJFMjdHczloR3ZmYlpIQWZsV3RCN0w5ci1oY1ZoUjlXczBtb2g?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T10:00:00.000Z",
-     "text": "Hackers target gas tankers as cyber war threatens to turn explosive",
-     "source": "The Telegraph"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "0ef4cbad03",
-   "title": "SafePal expands crypto payment data breach to 3...",
-   "headline": "SafePal expands crypto payment data breach to 3...",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "See the original report for details.",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T09:55:03.000Z",
-   "updatedAt": "2026-11-29T09:55:03.000Z",
-   "sourceName": "Pluang",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUW1HVmRVYjU3Z2N5TW1BZFlWak5NS2xldjE5dThZcXBtSU0wNFR2NlhxaUpzaWlKV1QzRFMxdzdLQlRURXJ5ckUxWVNfc3dlMW4yNzNHRFZ6enlHNWdqTFZ4Nk1kTnB4NzdtcGNkcVJKZldzWkhTVUpVbkFMWk5PeEMwUUJfbFY2WE5JV0hYLTJJdkV3?oc=5",
-   "sources": [
-    {
-     "name": "Pluang",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUW1HVmRVYjU3Z2N5TW1BZFlWak5NS2xldjE5dThZcXBtSU0wNFR2NlhxaUpzaWlKV1QzRFMxdzdLQlRURXJ5ckUxWVNfc3dlMW4yNzNHRFZ6enlHNWdqTFZ4Nk1kTnB4NzdtcGNkcVJKZldzWkhTVUpVbkFMWk5PeEMwUUJfbFY2WE5JV0hYLTJJdkV3?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T09:55:03.000Z",
-     "text": "SafePal expands crypto payment data breach to 3...",
-     "source": "Pluang"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "943fcd5fbb",
-   "title": "UK confirms cyberattack on government pension and benefits systems",
-   "headline": "UK confirms cyberattack on government pension and benefits systems",
-   "category": "Fraud",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "what": "UK confirms cyberattack on government pension and benefits systems Anadolu Ajansı",
-   "how": "Not yet reported.",
-   "status": "Ongoing",
-   "tone": "red",
-   "statusText": "Update (Computing UK): DWP confirms cyberattack behind pension and benefits outage",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-11-29T09:39:42.000Z",
-   "updatedAt": "2026-11-30T07:45:20.000Z",
-   "sourceName": "Anadolu Ajansı",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTklWclc3d1gzN096TXNaM2pSME1jdVI2aEdiUEtmRlFWOGtwX0tnWFBqcGFFcVNMNzJadUpqcktJa2ZGRll2V2t6VFdBeDJMeWlXaklxM0laeTR3a3FxQ3RNYmtrWlV0X1ZtWUIzc2FyYklHSHNzNTdxZTRONl9GM04tWFpCdjFWdmF4UEpNMHgxWDZPb3YtVWFYMUZjMjNHNVRqUmlUU0VOUQ?oc=5",
-   "sources": [
-    {
-     "name": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTklWclc3d1gzN096TXNaM2pSME1jdVI2aEdiUEtmRlFWOGtwX0tnWFBqcGFFcVNMNzJadUpqcktJa2ZGRll2V2t6VFdBeDJMeWlXaklxM0laeTR3a3FxQ3RNYmtrWlV0X1ZtWUIzc2FyYklHSHNzNTdxZTRONl9GM04tWFpCdjFWdmF4UEpNMHgxWDZPb3YtVWFYMUZjMjNHNVRqUmlUU0VOUQ?oc=5"
-    },
-    {
-     "name": "Tasnim",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcHZ2b2lKQk9hajJlaHY3MXljTUc2VGRyeE1JT1FBajdBNG1zYmN1d0tkUVM0aGdvcExTNDJYNWFPdW8zUUdjUC1vWGYyN1JoVWh4bkdnN0R2c0dNWUg0YmZ1RXI1ZkVWMkZYeDM5MVJwY09LQndFeXRMMjRjeF9lYUVjRlRpc3RFbTdqbmNQVXYtaVptM1FyWUR2cWhIWTl4OUI4elpJV096MThiRGFZS3dPWS1ad9IBuwFBVV95cUxNSGpfSnhXa2p1cWFxWVFBc0EtVUJjVVlrNlF0eWdZM1pFTW1QcVhXWjdsMVNNbHc2VElwN1l0anFJTUxJQzhQM3VCcElzZDg1RGI4M19lTEZmZUM5Sm90dHhZSmg4OTgtaG05dE1adkZPb0RDRGxEb2pINUVWX0dCOWx0WDdRM0EtUzRjUlQ5aXpxYVkwR0syXzVPU0puYUZZb0dYMTl1Q1BCcXBLQWhXOXo1eVVINDB5czhv?oc=5"
-    },
-    {
-     "name": "US Muslims",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNUNKQ1lsLUxOdmp1em9TQV9FNE1ENGpHU0tlcTdjbWZEc3hQM3hxajVOVmU2NzVib1BnLW5UWjN5OUtRa0JTbjJFWDcycjk4eFRhZ0VWV19oYzJWX29nZEtEQzZtcWFBU09HM0xwa01iSnA2Yk05ZnJRaFprT0dRcXRUdm9Ub0dLTWJZSFlCM3QzQTRYRzBOSzFOendkM1lTWUl1dWRlTFFFWEJDVU15Tm1hRTRfWWfSAbcBQVVfeXFMTzVDSkNZbC1MTnZqdXpvU0FfRTRNRDRqR1NLZXE3Y21mRHN4UDN4cWo1TlZlNjc1Ym9QZy1uVFozeTlLUWtCU24yRVg3MnI5OHhUYWdFVldfaGMyVl9vZ2RLREM2bXFhQVNPRzNMcGtNYkpwNmJNOWZyUWhaa09HUXF0VHZvVG9HS01iWUhZQjN0M0E0WEcwTksxTnp3ZDNZU1lJdXVkZUxRRVhCQ1VNeU5tYUU0X1ln?oc=5"
-    },
-    {
-     "name": "SuaraGarut.ID",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aWTBZTGVBMGJMWjMwZmE2VFV2ZnR3TlpVQk45dlVRQ3VLNDJsUmZFM0ducUNmV1h0SnZ4QUVTRWxxY0FHUXh4MWFoQnpmckE2S1UwMURVMkZKc24xOFRZYTZTWjE0WFJmWldFdA?oc=5"
-    },
-    {
-     "name": "cwibc.co.id",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kMHRXOGlpVnlGWUJtTnF3V1lxNm5IMFNTRzZyb2VtQTBRaFVxenpQcElqVmtidVNsOW9CX2NuZjNIcUNVU1hhUGxUR19BNE0xSTFTbnROTE11Z3YyMW1RbVJyYw?oc=5"
-    },
-    {
-     "name": "Demokratis.co.id",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5FeXpXM05TQno3UldVYjZKdE9RZFVCWks1ZnVCV2I4REZyWndJbXJKbUNQQUtPN2plZ3RjNm9sbzdyZDhXVEkxRkNlek9QZHdNSDczbXpJdVdSNzJ5dXh4MEdkQTFMZDFKRUJxcXYxMA?oc=5"
-    },
-    {
-     "name": "Computing UK",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeThSNXhfSUt1dnoyREppNnBWblI1bE5YVkdDRUhzTm1UMmg3QUVfZmdwd05zUGh0UjBpU3AtaFdKWG5ON3hkUkQ5VzVxVURsS3RWZE9NdzBMMVNmcldQbmloeENadll6R3ROa3hyMWpOMGlPS1RrVDAxSTR6T2NWMHVfa2hkWWx6MGhPVEpZSXdHbG05dHlRb29RM3YxQ05aT3ZZWHRKaHQ?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T09:17:52.000Z",
-     "text": "UK confirms cyberattack on government pension and benefits systems",
-     "source": "US Muslims"
-    },
-    {
-     "at": "2026-11-29T09:39:42.000Z",
-     "text": "UK confirms cyberattack on government pension and benefits systems",
-     "source": "Anadolu Ajansı"
-    },
-    {
-     "at": "2026-11-29T11:58:23.000Z",
-     "text": "UK Confirms Cyberattack on Government Pension, Benefits Systems",
-     "source": "Tasnim"
-    },
-    {
-     "at": "2026-11-29T15:08:52.000Z",
-     "text": "UK Confirms Cyberattack on Welfare and Pension Systems",
-     "source": "Demokratis.co.id"
-    },
-    {
-     "at": "2026-11-29T15:11:47.000Z",
-     "text": "UK Confirms Cyberattack on Pension and Benefit Systems",
-     "source": "SuaraGarut.ID"
-    },
-    {
-     "at": "2026-11-29T15:42:13.000Z",
-     "text": "UK Confirms Cyberattack on Pension and Welfare Systems",
-     "source": "cwibc.co.id"
-    },
-    {
-     "at": "2026-11-30T07:45:20.000Z",
-     "text": "DWP confirms cyberattack behind pension and benefits outage",
-     "source": "Computing UK"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "f223410f00",
-   "title": "SafePal cannot notify affected buyers after 37,542 more order records exposed in data breach",
-   "headline": "SafePal cannot notify affected buyers after 37,542 more order records exposed in data breach",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "SafePal cannot notify affected buyers after 37,542 more order records exposed in data breach Crypto News",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T09:32:55.000Z",
-   "updatedAt": "2026-11-29T09:32:55.000Z",
-   "sourceName": "Crypto News",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOT25uS0ZtdXdzemszakZLNWhtQWFoa25wM2FVbEZrX2dyM09oQnJMYkJETlZ2NWpGUmRpTjZ0YW9jOUc2dkRIa3BKTmRYbDFINV9rM1ZoWE1YQjUweXY1eTIyOWdYVWY0dnd2Rw?oc=5",
-   "sources": [
-    {
-     "name": "Crypto News",
-     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBOT25uS0ZtdXdzemszakZLNWhtQWFoa25wM2FVbEZrX2dyM09oQnJMYkJETlZ2NWpGUmRpTjZ0YW9jOUc2dkRIa3BKTmRYbDFINV9rM1ZoWE1YQjUweXY1eTIyOWdYVWY0dnd2Rw?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T09:32:55.000Z",
-     "text": "SafePal cannot notify affected buyers after 37,542 more order records exposed in data breach",
-     "source": "Crypto News"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "2f3018d110",
-   "title": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400",
-   "headline": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400",
-   "category": "Data Breach",
-   "country": "South Korea",
-   "region": "Asia",
-   "what": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400 BigGo Finance",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-11-29T09:25:00.000Z",
-   "updatedAt": "2026-11-29T09:25:00.000Z",
-   "sourceName": "BigGo Finance",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bjJKeFM5Zzh1M0oyeUhIdGx2dkIybG82TVYta0RmRDFla0lITWxBbXo4QjV3RG9UU1FNTWtWVjdHQTg1b1UyeEd5OUhoajgtdml3b0NBVF9tdlVXZGhoZDlKUDJPdkhsU2xUVmN1eEQtWjBMd1E?oc=5",
-   "sources": [
-    {
-     "name": "BigGo Finance",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14bjJKeFM5Zzh1M0oyeUhIdGx2dkIybG82TVYta0RmRDFla0lITWxBbXo4QjV3RG9UU1FNTWtWVjdHQTg1b1UyeEd5OUhoajgtdml3b0NBVF9tdlVXZGhoZDlKUDJPdkhsU2xUVmN1eEQtWjBMd1E?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T09:25:00.000Z",
-     "text": "South Korea's KEPCO Data Breach: 1.52 Million Customers' Personal Data Sold on Dark Web for $400",
-     "source": "BigGo Finance"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
-  },
-  {
-   "id": "2b6632244e",
-   "title": "COLLEGE BOARD PROBES SAT DATA BREACH",
-   "headline": "COLLEGE BOARD PROBES SAT DATA BREACH",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "COLLEGE BOARD PROBES SAT DATA BREACH Heart 104.9 FM",
-   "how": "Not yet reported.",
-   "status": "Investigating",
-   "tone": "blue",
-   "statusText": "Reported as: investigating.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-11-29T09:16:02.000Z",
-   "updatedAt": "2026-11-29T13:32:18.000Z",
-   "sourceName": "Heart 104.9 FM",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZYkFwaGJUNExvWGJ2Mk1WanBSN201NG4zcmFOeEgxa29pRTlnRlNiamVRSDZhaHp4aXFYZy1PRWVweFh2MGNsR1h3WDFmbmY2c0kwQW1yS1dKWDJqTzRqcnRPU0lDWFc0MDVF?oc=5",
-   "sources": [
-    {
-     "name": "Heart 104.9 FM",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZYkFwaGJUNExvWGJ2Mk1WanBSN201NG4zcmFOeEgxa29pRTlnRlNiamVRSDZhaHp4aXFYZy1PRWVweFh2MGNsR1h3WDFmbmY2c0kwQW1yS1dKWDJqTzRqcnRPU0lDWFc0MDVF?oc=5"
-    },
-    {
-     "name": "Hoodline",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPempHMWRlc01nMnRrQzkwQmVnems3bmhTeVdaTGxxV2tKcm9MQ0dwY0V5Z2gtTlNoTXQ4N25xNDl3RmRxOF9SLXlUVE5nQmVMeDhUZG5vMFl5a2FSRVhUVmthWWwyQVlBeFhLSG9XemdEbU1PY29BUXJOdU9fUUVJQkhoMTRIcWhaTFE0U01hQnlwUDUxNzd0alVQMEFIRzRiQzln?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-11-29T09:16:02.000Z",
-     "text": "COLLEGE BOARD PROBES SAT DATA BREACH",
-     "source": "Heart 104.9 FM"
-    },
-    {
-     "at": "2026-11-29T13:32:18.000Z",
-     "text": "College Board Data Breach Exposes Student Accounts",
-     "source": "Hoodline"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-11-30T16:00:54.168Z"
+   "checkedAt": "2026-11-30T16:30:59.606Z"
   }
  ],
  "seen": [
-  "2b3541b271",
-  "4c8577f563",
-  "d6d3c6c139",
-  "929bed069d",
-  "d90a9095f4",
-  "f9229bfe68",
-  "1385ebaa76",
-  "88ab5358d7",
-  "2762901d7a",
-  "4a2c6c1d1d",
-  "7510305372",
-  "b7872fd6d0",
-  "c885f82fa7",
-  "b0b409663d",
-  "2b702d6035",
-  "683ea40d92",
-  "9538499196",
-  "1279f487fa",
-  "30103508e5",
-  "ed6b200f68",
-  "03602a6c57",
-  "791c47d893",
-  "cb673b121b",
-  "4cd3ef950e",
-  "6fe657d06c",
-  "d0674ab0c4",
-  "fcf3d91113",
-  "9147c3ae92",
-  "6cb9b4aec0",
-  "98eb5240cd",
-  "1827a9eb99",
-  "028aac18ff",
-  "cf7de25735",
-  "523b0e6b59",
-  "cfac850cc5",
-  "fb60da32a2",
-  "a8a00dda30",
-  "22977a6299",
-  "2ffcfaf0d2",
-  "d3e2872f28",
-  "92200efd52",
-  "d925ceb261",
-  "a72fe7c7dd",
-  "586558869c",
-  "bbfc0d71f9",
-  "0cd6b1d948",
-  "0dd5eae641",
-  "6fd8a23248",
-  "aea6c5614c",
-  "5f18ca2ee9",
-  "908c1bfa59",
-  "b942526cb7",
-  "ad184f23d7",
   "9a79f6f175",
   "289dec8490",
   "f6268fd758",
@@ -14767,6 +14668,59 @@
   "e20659f639",
   "0627947517",
   "27ab83f28f",
-  "916629091c"
+  "916629091c",
+  "7a1027e259",
+  "062535417a",
+  "1859e7b61d",
+  "7b62e3ebf0",
+  "bff2b2c071",
+  "852a324e96",
+  "cbe2d9ce74",
+  "9368b4d3f1",
+  "f133b5590a",
+  "ee489c4503",
+  "915bb26d24",
+  "232f76f576",
+  "11354b8080",
+  "8cd50f8a25",
+  "4babf343b3",
+  "e233a7fece",
+  "2a1b80843f",
+  "db58223cfa",
+  "be67f69500",
+  "49e11b4939",
+  "caa96ee1b4",
+  "cdb62d8384",
+  "935f0da22e",
+  "303f102a7f",
+  "67d4afeda7",
+  "9bbf86653e",
+  "02e247f126",
+  "8aecb7f4c5",
+  "89b6a7c93d",
+  "8ba2d9ec8f",
+  "619ffacd93",
+  "97af748c92",
+  "cab75ff1e0",
+  "f4c6d454e3",
+  "79cc1a95a0",
+  "bcdc54016f",
+  "43bf4a8efc",
+  "159ce0fc46",
+  "6ff8455aea",
+  "1fd3dbe86d",
+  "1244aa9c41",
+  "ee8a17afe7",
+  "48fd38ddea",
+  "c26ee49376",
+  "cbc7e5ea09",
+  "d485bd9b33",
+  "da49f7636c",
+  "7732edf23d",
+  "1b2a62ba82",
+  "fb57928a8f",
+  "20c5b5b163",
+  "501426a5e2",
+  "c50ded1a2a"
  ]
 }

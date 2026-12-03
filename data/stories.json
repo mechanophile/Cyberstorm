@@ -1,7 +1,181 @@
 {
- "updatedAt": "2026-12-03T09:30:55.137Z",
+ "updatedAt": "2026-12-03T10:01:07.108Z",
  "sample": false,
  "stories": [
+  {
+   "id": "8aaf2daa0c",
+   "title": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+   "headline": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+   "category": "Fraud",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "what": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-12-03T10:00:00.000Z",
+   "updatedAt": "2026-12-03T10:00:00.000Z",
+   "sourceName": "Infosecurity Magazine",
+   "sourceUrl": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/",
+   "sources": [
+    {
+     "name": "Infosecurity Magazine",
+     "url": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T10:00:00.000Z",
+     "text": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
+     "source": "Infosecurity Magazine"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-03T10:01:07.108Z"
+  },
+  {
+   "id": "4272e15db3",
+   "title": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+   "headline": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-i",
+   "category": "Ransomware",
+   "country": "United Kingdom",
+   "region": "Europe",
+   "what": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban GOV.UK",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-12-03T09:49:20.000Z",
+   "updatedAt": "2026-12-03T09:49:20.000Z",
+   "sourceName": "GOV.UK",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU1lTLVRmZXVaLWVXYkEya0pVRkVhMVBuUmZ5U3JpMW1mMGNwOGlsbUgyQ2lFdmlNOVUwZHU5OGVXYVY3b1N5LTY2LW8wZHBfU3ljY0M4MmxyOW10ZzVjbWNxbXQxaHlHX01IXzR1bUM2SWc1ZHMzUUF1WG15TEQwRGVaYko2T1I2UG1Zc21iUDJldWg5M1dTaVJubEQ4Uk5xQktnekJMa252M0lKVHgwVGNxa0lEbnZTVVRCNjdPSHNtMVJRVlNrYVdLRHRTOW9hWFhmVmRZbUt0OVltemdXU21HTHNPS1FNTDczYg?oc=5",
+   "sources": [
+    {
+     "name": "GOV.UK",
+     "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOU1lTLVRmZXVaLWVXYkEya0pVRkVhMVBuUmZ5U3JpMW1mMGNwOGlsbUgyQ2lFdmlNOVUwZHU5OGVXYVY3b1N5LTY2LW8wZHBfU3ljY0M4MmxyOW10ZzVjbWNxbXQxaHlHX01IXzR1bUM2SWc1ZHMzUUF1WG15TEQwRGVaYko2T1I2UG1Zc21iUDJldWg5M1dTaVJubEQ4Uk5xQktnekJMa252M0lKVHgwVGNxa0lEbnZTVVRCNjdPSHNtMVJRVlNrYVdLRHRTOW9hWFhmVmRZbUt0OVltemdXU21HTHNPS1FNTDczYg?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T09:49:20.000Z",
+     "text": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+     "source": "GOV.UK"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-03T10:01:07.108Z"
+  },
+  {
+   "id": "7314e865e7",
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "headline": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "category": "Vulnerability",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and s",
+   "how": "Not yet reported.",
+   "status": "Contained",
+   "tone": "green",
+   "statusText": "Reported as: contained.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-03T09:33:45.000Z",
+   "updatedAt": "2026-12-03T09:33:45.000Z",
+   "sourceName": "The Hacker News",
+   "sourceUrl": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T09:33:45.000Z",
+     "text": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "source": "The Hacker News"
+    }
+   ],
+   "breaking": false,
+   "ai": false
+  },
+  {
+   "id": "294ba67a7e",
+   "title": "Gift cars from Bol.com, VVV and Hema unusable after cyberattack on processor",
+   "headline": "Gift cars from Bol.com, VVV and Hema unusable after cyberattack on processor",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Gift cars from Bol.com, VVV and Hema unusable after cyberattack on processor NL Times",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-03T09:30:00.000Z",
+   "updatedAt": "2026-12-03T09:30:00.000Z",
+   "sourceName": "NL Times",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLXJSNVd0UHVXQzV6V1JPbWZ1UmwzM1RrYmVPcGlSb0V0ODFicWI3RURnazRzOElkRGJjNWhUMVpVQm5PeUQ1N2dnRzZXTlFhNGVXWUtlOFlLbGg4RWZuTkNlOGJJV2xTal80RXZsMlZQVEljMmI3NzE1XzhmYUQ1QXFtWHdBbmI1XzRjRm96SQ?oc=5",
+   "sources": [
+    {
+     "name": "NL Times",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLXJSNVd0UHVXQzV6V1JPbWZ1UmwzM1RrYmVPcGlSb0V0ODFicWI3RURnazRzOElkRGJjNWhUMVpVQm5PeUQ1N2dnRzZXTlFhNGVXWUtlOFlLbGg4RWZuTkNlOGJJV2xTal80RXZsMlZQVEljMmI3NzE1XzhmYUQ1QXFtWHdBbmI1XzRjRm96SQ?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T09:30:00.000Z",
+     "text": "Gift cars from Bol.com, VVV and Hema unusable after cyberattack on processor",
+     "source": "NL Times"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-03T10:01:07.108Z"
+  },
+  {
+   "id": "a0e98229e4",
+   "title": "Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data",
+   "headline": "Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data",
+   "category": "Data Breach",
+   "country": "India",
+   "region": "Asia",
+   "what": "Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data Analytics India Magazine",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-03T09:27:38.000Z",
+   "updatedAt": "2026-12-03T09:27:38.000Z",
+   "sourceName": "Analytics India Magazine",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3FaVGRpN2x0MUx1M2VSNVdRVzNuNzF2VlpXaUZnZldlMWQ0aEhPZEk1RmlpRENjdUtJUFJab2tIQklqeUloX2RzemM2U3BEQ3g5R3RTN3JNZnFSeWswQnNJejUwSkw1dnh4U1JtOVRpUzRrZlFTenhiZmtWbGdDeFpDcGYxLVNfVTFYbVk4WkJjVXVadVFOZUlIb1Jwanp1ZGFpMXl0dFotTHVwTzRqd0x3?oc=5",
+   "sources": [
+    {
+     "name": "Analytics India Magazine",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3FaVGRpN2x0MUx1M2VSNVdRVzNuNzF2VlpXaUZnZldlMWQ0aEhPZEk1RmlpRENjdUtJUFJab2tIQklqeUloX2RzemM2U3BEQ3g5R3RTN3JNZnFSeWswQnNJejUwSkw1dnh4U1JtOVRpUzRrZlFTenhiZmtWbGdDeFpDcGYxLVNfVTFYbVk4WkJjVXVadVFOZUlIb1Jwanp1ZGFpMXl0dFotTHVwTzRqd0x3?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T09:27:38.000Z",
+     "text": "Foxconn Hit by Cyberattack as Hackers Threaten to Leak 55GB of Stolen Data",
+     "source": "Analytics India Magazine"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-03T10:01:07.108Z"
+  },
   {
    "id": "841515fc02",
    "title": "ONLINE FRAUD LOSSES IN MONGOLIA REACH MNT 235.6 BILLION OVER THE PAST THREE YEARS",
@@ -35,7 +209,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0d767bf905",
@@ -70,7 +244,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5369cf09c6",
@@ -105,7 +279,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1d57e0dd38",
@@ -136,11 +310,16 @@
      "at": "2026-12-03T09:08:34.000Z",
      "text": "Port of Rotterdam Authority discloses data breach after cyberattack",
      "source": "BleepingComputer"
+    },
+    {
+     "at": "2026-12-03T09:08:34.000Z",
+     "text": "Port of Rotterdam Authority discloses data breach after cyberattack",
+     "source": "BleepingComputer"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9855c9d039",
@@ -175,7 +354,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f4fccf13d7",
@@ -210,7 +389,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4c71bc9da3",
@@ -245,7 +424,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "503685b755",
@@ -276,11 +455,51 @@
      "at": "2026-12-03T09:00:00.000Z",
      "text": "Azalea Investment Management hit by cybersecurity incident, about 87,000 users’ data affected",
      "source": "The Straits Times"
+    },
+    {
+     "at": "2026-12-03T09:00:00.000Z",
+     "text": "Azalea Investment Management hit by cybersecurity incident, about 87,000 users’ data affected",
+     "source": "The Straits Times"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
+  },
+  {
+   "id": "b504084c2a",
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "headline": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "category": "Data Breach",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service cr",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-03T08:56:46.000Z",
+   "updatedAt": "2026-12-03T08:56:46.000Z",
+   "sourceName": "The Hacker News",
+   "sourceUrl": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T08:56:46.000Z",
+     "text": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+     "source": "The Hacker News"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d64ca20cd6",
@@ -315,7 +534,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
+  },
+  {
+   "id": "2a7277912f",
+   "title": "Over IDR 1 trillion scam proceeds in Indonesia converted into crypto",
+   "headline": "Over IDR 1 trillion scam proceeds in Indonesia converted into crypto",
+   "category": "Fraud",
+   "country": "Indonesia",
+   "region": "Asia",
+   "what": "Over IDR 1 trillion scam proceeds in Indonesia converted into crypto IDNFinancials",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-03T08:50:00.000Z",
+   "updatedAt": "2026-12-03T08:50:00.000Z",
+   "sourceName": "IDNFinancials",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09kZmRIUUFMOGVQckIzWVFGemNIUmkxWTVMc3BVVkgyVWh0OU5HVS1RLXVGcVU5MlVOTzdHNjBHTG5GendOQ3BiZS10bXlRUTU1d2dHTlMyQ2YwdDJXMkFlS0kxOUhfQkdDOWN2UGZ0VUxSY3owTVpzbTRGZDZDai12Q2hzOS03dkU0YzhKV1p3NXpmWG0tN2dwLXlDTHZwVTZCb0R0dDBwMFhqcHc?oc=5",
+   "sources": [
+    {
+     "name": "IDNFinancials",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09kZmRIUUFMOGVQckIzWVFGemNIUmkxWTVMc3BVVkgyVWh0OU5HVS1RLXVGcVU5MlVOTzdHNjBHTG5GendOQ3BiZS10bXlRUTU1d2dHTlMyQ2YwdDJXMkFlS0kxOUhfQkdDOWN2UGZ0VUxSY3owTVpzbTRGZDZDai12Q2hzOS03dkU0YzhKV1p3NXpmWG0tN2dwLXlDTHZwVTZCb0R0dDBwMFhqcHc?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-03T08:50:00.000Z",
+     "text": "Over IDR 1 trillion scam proceeds in Indonesia converted into crypto",
+     "source": "IDNFinancials"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8291aad838",
@@ -350,7 +604,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4cf9023102",
@@ -385,7 +639,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5812c662af",
@@ -420,7 +674,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "ead3afac37",
@@ -455,7 +709,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "dab6582ce0",
@@ -490,7 +744,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3af2c29e67",
@@ -525,7 +779,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9c314b217e",
@@ -560,7 +814,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0e38f0b5cf",
@@ -595,7 +849,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "be0ccf5148",
@@ -630,7 +884,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "ecd2b3d6bc",
@@ -665,7 +919,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "66789c17e4",
@@ -700,7 +954,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a03675bf1c",
@@ -735,7 +989,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "30f95710a7",
@@ -775,7 +1029,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d9a31c5ca3",
@@ -819,7 +1073,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "482f860b94",
@@ -854,7 +1108,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7e25555afc",
@@ -889,7 +1143,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1377557a23",
@@ -929,7 +1183,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "52b9094653",
@@ -964,7 +1218,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1390fd428f",
@@ -999,7 +1253,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "686bffd8f1",
@@ -1068,7 +1322,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "009990d2c2",
@@ -1103,7 +1357,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "55f11e78aa",
@@ -1138,7 +1392,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c26287051e",
@@ -1173,7 +1427,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a1c644a1e3",
@@ -1208,7 +1462,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4e6e33ac6f",
@@ -1243,7 +1497,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "220af23b10",
@@ -1278,7 +1532,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7713251e8a",
@@ -1318,7 +1572,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0ac7b4277c",
@@ -1353,7 +1607,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c5a82c630e",
@@ -1388,7 +1642,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d263f99801",
@@ -1423,7 +1677,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "e3f4e41088",
@@ -1458,7 +1712,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a2d87d5dc3",
@@ -1520,7 +1774,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4c483dfc58",
@@ -1560,7 +1814,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "659874b184",
@@ -1595,7 +1849,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2102ce795f",
@@ -1630,7 +1884,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c22339d03b",
@@ -1665,7 +1919,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6b144ece61",
@@ -1700,7 +1954,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9dfaa9de0f",
@@ -1735,7 +1989,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3c178fdbc9",
@@ -1770,7 +2024,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "30296263a9",
@@ -1805,7 +2059,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "613a77b480",
@@ -1840,7 +2094,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "08705f7b3e",
@@ -1875,7 +2129,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "42b95898b6",
@@ -1910,7 +2164,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "ddd08ab5f8",
@@ -1945,7 +2199,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d5374b10d3",
@@ -1980,7 +2234,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "069b2d75eb",
@@ -2034,7 +2288,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8db9dd2327",
@@ -2092,7 +2346,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2dfcefd04e",
@@ -2166,7 +2420,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "cb647bc595",
@@ -2201,7 +2455,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8a45cdb769",
@@ -2236,7 +2490,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "896c20beb2",
@@ -2271,7 +2525,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4ff3775d68",
@@ -2306,7 +2560,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "146eb075aa",
@@ -2341,7 +2595,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "add09031ee",
@@ -2397,7 +2651,7 @@
    "severity": 2,
    "advice": [],
    "publishedAt": "2026-12-03T02:48:00.000Z",
-   "updatedAt": "2026-12-03T03:17:02.000Z",
+   "updatedAt": "2026-12-03T03:35:00.000Z",
    "sourceName": "Toowoomba Chronicle",
    "sourceUrl": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNa2VoQlpPRzVZQzNYblotR096YVNGRW1Falc0emhwUTJsZUhIV1ppTHpadnd4cl85Y0FVNUJUODAxOWstbEhmallNRGNBUkJURmtfaVlDZHFwUFJ2eWdpT2t5Qk1uNHFwajVucWFpMGF6SHY0LXZQZzBLS2J6NHNBbjc1Qy1PdFhObUZCVVBaV01IeHpJRll0bk5wOUdoalBfTFlBZkpHNFdCWkZVRjZWZkdNcllLUGMzc2paWjQ4Z0xkUDNBZ3ptLU9BVExLVU9PVjJreWFqQlpVLTJwcE95S1VrbTVtNG83dmFyeUpFNGdKNTNpcVFwTkJERTBOQQ?oc=5",
    "sources": [
@@ -2412,6 +2666,10 @@
     {
      "name": "www.suaralandak.co.id",
      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1TdE9CR1dqREtXbTM2bkRmXzVOS0pJVG1DQm9QeGhHZ0VvT1J5Q2xrTGF4SnpSN0VJNzBBRXhESjZlVWNfTUtRY3BpODdMU3VaeDNtTGl6alZpbzl0dk84cFdBbC1NQQ?oc=5"
+    },
+    {
+     "name": "BigGo Finance",
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OZVhuUUY4MWF4VHE3N25pNzVpOWowWTEzbnJrUWxyTmxjV3FFYXQxR2NXd0dGN1ZLM0EtOEtyQWl6Rmpwai0tdmhhTUdsaFRFejVqNWxhc0ZvT0NQb2swZ0hURFlaVks2a0FCZGhsV0YyS0tTemc?oc=5"
     }
    ],
    "updates": [
@@ -2429,11 +2687,16 @@
      "at": "2026-12-03T03:17:02.000Z",
      "text": "Monash IVF halts share trading after detecting major data breach",
      "source": "Herald Sun"
+    },
+    {
+     "at": "2026-12-03T03:35:00.000Z",
+     "text": "Monash IVF Halts Trading After Disclosing 'Material' Data Breach",
+     "source": "BigGo Finance"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "94f4c0af57",
@@ -2468,7 +2731,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f9c64d17a3",
@@ -2503,7 +2766,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "453dc03272",
@@ -2538,7 +2801,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5c9ffd8c33",
@@ -2578,7 +2841,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2d230becb5",
@@ -2656,7 +2919,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "45fea1330e",
@@ -2691,7 +2954,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5bb8e87214",
@@ -2726,7 +2989,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0f17447484",
@@ -2761,7 +3024,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2bdf30b7ed",
@@ -2796,7 +3059,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a76c50aa4a",
@@ -2831,7 +3094,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "31f6991212",
@@ -2866,7 +3129,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "60e83d8ed2",
@@ -2901,7 +3164,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1dccf4b159",
@@ -2954,7 +3217,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a9602ad18c",
@@ -3052,7 +3315,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "860a125527",
@@ -3087,7 +3350,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "104ee70967",
@@ -3122,7 +3385,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0fada92a36",
@@ -3157,7 +3420,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c3d645885e",
@@ -3226,7 +3489,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9523548488",
@@ -3261,7 +3524,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "44452e52d0",
@@ -3296,7 +3559,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5a3fdf73d7",
@@ -3331,7 +3594,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "25c64405b1",
@@ -3366,7 +3629,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4fafcd0a1d",
@@ -3401,7 +3664,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7f57e1cd70",
@@ -3436,7 +3699,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "266e989c01",
@@ -3471,7 +3734,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a9ea4fc9d4",
@@ -3506,7 +3769,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "33182f4244",
@@ -3604,7 +3867,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d231fddc4c",
@@ -3639,7 +3902,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "74bec25afb",
@@ -3674,7 +3937,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5770f3e082",
@@ -3709,7 +3972,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2f6bc4a47b",
@@ -3744,7 +4007,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "fca5c9679b",
@@ -3779,7 +4042,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0cc33f376d",
@@ -3814,7 +4077,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "acc2ffa498",
@@ -3858,7 +4121,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2c268bf20e",
@@ -3893,7 +4156,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "dd3e4995be",
@@ -3976,7 +4239,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "dfff7e5932",
@@ -4011,7 +4274,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3af358d954",
@@ -4046,7 +4309,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a9c5a5cd18",
@@ -4081,7 +4344,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2ac7b84310",
@@ -4121,7 +4384,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "03106dd7e9",
@@ -4156,7 +4419,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c787e60007",
@@ -4191,7 +4454,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5434e3fd7f",
@@ -4226,7 +4489,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c14552beb5",
@@ -4261,7 +4524,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2bd76e9fac",
@@ -4296,7 +4559,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0a85eaf9ca",
@@ -4331,7 +4594,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "e892868b83",
@@ -4375,7 +4638,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f3dcbe4f86",
@@ -4410,7 +4673,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8a8baed46b",
@@ -4445,7 +4708,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6f23c889f8",
@@ -4480,7 +4743,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a93e8cdf9a",
@@ -4515,7 +4778,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a5d6a9b966",
@@ -4550,7 +4813,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6edbce6abb",
@@ -4639,7 +4902,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a442a69792",
@@ -4708,7 +4971,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7505260436",
@@ -4743,7 +5006,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7f84e44e42",
@@ -4778,7 +5041,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1687d300ab",
@@ -4813,7 +5076,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d3a848ed0f",
@@ -4882,7 +5145,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "cbaf29fbcd",
@@ -4985,7 +5248,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f18c738ba6",
@@ -5020,7 +5283,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "e1dba3d81d",
@@ -5055,7 +5318,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "ef5619f8a3",
@@ -5090,7 +5353,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c0715e66c8",
@@ -5125,7 +5388,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6bbc6c811e",
@@ -5160,7 +5423,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7d37329bbf",
@@ -5195,7 +5458,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "608c474245",
@@ -5230,7 +5493,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6ad3bc2ed9",
@@ -5265,7 +5528,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "b51deb1aa0",
@@ -5300,7 +5563,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "e5942d2b17",
@@ -5335,7 +5598,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "941d8d9766",
@@ -5384,7 +5647,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "665fe6d126",
@@ -5433,7 +5696,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1894f389d5",
@@ -5468,7 +5731,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0529c45437",
@@ -5512,7 +5775,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a0cf847295",
@@ -5547,7 +5810,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a496ac4bfb",
@@ -5582,7 +5845,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "11aec5d7ee",
@@ -5617,7 +5880,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "57a9850fb8",
@@ -5675,7 +5938,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d0774544df",
@@ -5710,7 +5973,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "98367ce322",
@@ -5745,7 +6008,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "fe698d9f7d",
@@ -5780,7 +6043,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d762e89a65",
@@ -5815,7 +6078,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f8a4c96883",
@@ -5850,7 +6113,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "347e400e26",
@@ -5890,7 +6153,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a8a6cde691",
@@ -5925,7 +6188,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "48d248c858",
@@ -5960,7 +6223,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2a4ca5e622",
@@ -5995,7 +6258,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "eeebfee418",
@@ -6030,7 +6293,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c33a2ac964",
@@ -6083,7 +6346,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f3ebdd4b3a",
@@ -6118,7 +6381,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "540b7d429a",
@@ -6153,7 +6416,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5b2cbc214b",
@@ -6193,7 +6456,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0fa8b3bf0f",
@@ -6228,7 +6491,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c580021296",
@@ -6263,7 +6526,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9fadb360ac",
@@ -6298,7 +6561,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "eb85a4f260",
@@ -6333,7 +6596,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "78a7894de1",
@@ -6368,7 +6631,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1b3a68d091",
@@ -6403,7 +6666,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6007ebf009",
@@ -6438,7 +6701,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "70e9d2b24a",
@@ -6482,7 +6745,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "92b2e5ff26",
@@ -6517,7 +6780,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d0528d6e07",
@@ -6552,7 +6815,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1cf562b2e8",
@@ -6587,7 +6850,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "2c8264e268",
@@ -6622,7 +6885,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "23ea532d32",
@@ -6657,7 +6920,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9e236ce8d9",
@@ -6692,7 +6955,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c3d9442f2a",
@@ -6727,7 +6990,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4729aa9442",
@@ -6767,7 +7030,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "bb56d0764b",
@@ -6802,7 +7065,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "12aeeb827e",
@@ -6837,7 +7100,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "031732b231",
@@ -6881,7 +7144,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "b112c34604",
@@ -6973,7 +7236,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9755636c55",
@@ -7018,7 +7281,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "26b5b28da8",
@@ -7053,7 +7316,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "adf0e55d56",
@@ -7088,7 +7351,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a08c5d9bf0",
@@ -7132,7 +7395,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5efe348d96",
@@ -7167,7 +7430,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "af08ecfc06",
@@ -7236,7 +7499,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7dcff3f693",
@@ -7271,7 +7534,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "703f358920",
@@ -7306,7 +7569,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "e128c99492",
@@ -7341,7 +7604,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "172aee3b9b",
@@ -7381,7 +7644,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9f000bab43",
@@ -7416,7 +7679,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "86c69e77d8",
@@ -7481,7 +7744,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "63f1a907bc",
@@ -7516,7 +7779,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c1ec36cdbe",
@@ -7551,7 +7814,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4065238070",
@@ -7586,7 +7849,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "87dc944e26",
@@ -7666,7 +7929,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a250cf233d",
@@ -7715,7 +7978,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "b72e067dc0",
@@ -7886,7 +8149,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "dba1e0d97f",
@@ -7921,7 +8184,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "58eb30a4de",
@@ -7965,7 +8228,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "446743c726",
@@ -8000,7 +8263,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "766de8fd51",
@@ -8035,7 +8298,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c397b1bb67",
@@ -8070,7 +8333,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "eec77e5451",
@@ -8110,7 +8373,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f82e22c48f",
@@ -8145,7 +8408,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c2da0661d9",
@@ -8180,7 +8443,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "b24fbf898b",
@@ -8215,7 +8478,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "267f861c7a",
@@ -8259,7 +8522,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c5b214e99c",
@@ -8303,7 +8566,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9dd75881e3",
@@ -8338,7 +8601,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9252b60219",
@@ -8373,7 +8636,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "dde70d5c00",
@@ -8408,7 +8671,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "41c5970d1f",
@@ -8443,7 +8706,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6403a32346",
@@ -8478,7 +8741,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "15d2c3e424",
@@ -8513,7 +8776,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d2f43087a0",
@@ -8611,7 +8874,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8fa0b06802",
@@ -8664,7 +8927,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "21ef1a1fd7",
@@ -8699,7 +8962,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "90ac76e5f9",
@@ -8734,7 +8997,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7ee3b42423",
@@ -8787,7 +9050,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "359dd0d0f7",
@@ -8822,7 +9085,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "953d9d388c",
@@ -8862,7 +9125,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "b3b678d379",
@@ -8897,7 +9160,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "10ea3d323b",
@@ -8932,7 +9195,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "26adc69207",
@@ -8967,7 +9230,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "fc59b51b0b",
@@ -9002,7 +9265,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3af8bf92af",
@@ -9037,7 +9300,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "be3ee2adc2",
@@ -9072,7 +9335,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "34c731ed68",
@@ -9107,7 +9370,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0d59582bf0",
@@ -9142,7 +9405,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.136Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "33620dcb59",
@@ -9177,7 +9440,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8330b92e2b",
@@ -9212,7 +9475,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "be34730964",
@@ -9247,7 +9510,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d4b2a8040b",
@@ -9282,7 +9545,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9aa8119c09",
@@ -9317,7 +9580,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8a5560d4b9",
@@ -9352,7 +9615,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c79c72552b",
@@ -9387,7 +9650,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "afe5aa8706",
@@ -9422,7 +9685,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9c97b2b1a0",
@@ -9466,7 +9729,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "5a9a8fc01c",
@@ -9546,7 +9809,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "042d0466ab",
@@ -9604,7 +9867,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a04bb0b61f",
@@ -9673,7 +9936,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "69623e5a6d",
@@ -9717,7 +9980,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "02b6d39262",
@@ -9752,7 +10015,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "9f311e6b44",
@@ -9787,7 +10050,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "118332f9e3",
@@ -9822,7 +10085,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6cc5960da7",
@@ -9857,7 +10120,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4eefd27f19",
@@ -9892,7 +10155,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "aaa767cca2",
@@ -9941,7 +10204,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4235db5a1f",
@@ -9981,7 +10244,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "abbb2fa54f",
@@ -10034,7 +10297,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "36f6d1e43b",
@@ -10069,7 +10332,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "a3f1bccc47",
@@ -10109,7 +10372,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "48222a52dc",
@@ -10144,7 +10407,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c0a83b3421",
@@ -10184,7 +10447,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "840787bd27",
@@ -10224,7 +10487,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "03f354188b",
@@ -10259,7 +10522,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "40686c8f4e",
@@ -10294,7 +10557,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "7fbba11004",
@@ -10329,7 +10592,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "bfa44af8f0",
@@ -10400,7 +10663,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "6da30818ea",
@@ -10469,7 +10732,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1d21aba084",
@@ -10504,7 +10767,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "1bfadfe5a2",
@@ -10539,7 +10802,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "c1825fb7d3",
@@ -10574,7 +10837,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "57cc4453e3",
@@ -10609,7 +10872,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "71c7e02548",
@@ -10644,7 +10907,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d7260a3b54",
@@ -10679,7 +10942,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "199a6bec6d",
@@ -10714,7 +10977,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3d3f699358",
@@ -10783,7 +11046,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "e94988fde6",
@@ -10818,7 +11081,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d6ec18681a",
@@ -10835,7 +11098,7 @@
    "severity": 2,
    "advice": [],
    "publishedAt": "2026-12-02T12:00:48.000Z",
-   "updatedAt": "2026-12-02T14:38:57.000Z",
+   "updatedAt": "2026-12-03T09:24:12.000Z",
    "sourceName": "UA.NEWS",
    "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOGVOMjNhbk9vTk9qSWZWLXdVcGtCQWxsQllWWnQ4bm5rSWFlbkFuX3NTa0dkZjVPZVVvWVhaUHhWOVV4QUJwaWtHU3dhdE5CXzNLUE5CUGwzc3hJckZBZ2lOanpseElQNGNYdFZ6dnZfR0MxcnZoQzFNWF8xZmlmY2hIdzVObDZsX3hTZWVwdHZJc3Fxa3FtOFBpeVNiN1lzejNaRkx5ZEExZHRTR0dOc01qRW95SWJMS1RzOA?oc=5",
    "sources": [
@@ -10894,11 +11157,21 @@
      "at": "2026-12-02T14:38:57.000Z",
      "text": "DWP Restores Universal Credit After AI-Enabled Cyberattack",
      "source": "Demokratis.co.id"
+    },
+    {
+     "at": "2026-12-03T09:19:20.000Z",
+     "text": "DWP Restores Universal Credit After Cyberattack as Burnham Seeks AI Rules",
+     "source": "cwibc.co.id"
+    },
+    {
+     "at": "2026-12-03T09:24:12.000Z",
+     "text": "Universal Credit Restores Online Service After Cyberattack",
+     "source": "Demokratis.co.id"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "43ecfc125b",
@@ -10942,7 +11215,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3831dfb0c5",
@@ -11022,7 +11295,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "df77ac038d",
@@ -11057,7 +11330,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "d47de92279",
@@ -11092,7 +11365,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0e05a2da85",
@@ -11127,7 +11400,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4d05818824",
@@ -11162,7 +11435,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "f7c4262e95",
@@ -11197,7 +11470,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "0411293ee5",
@@ -11266,7 +11539,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "aae8862448",
@@ -11301,7 +11574,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "4e5dbb34de",
@@ -11336,7 +11609,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "ce01786267",
@@ -11371,7 +11644,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8214381298",
@@ -11406,7 +11679,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "8185e98899",
@@ -11441,7 +11714,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   },
   {
    "id": "3b89bcd721",
@@ -11476,279 +11749,10 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "e977bc830a",
-   "title": "ACFE calls for stronger cybersecurity to combat digital fraud",
-   "headline": "ACFE calls for stronger cybersecurity to combat digital fraud",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "ACFE calls for stronger cybersecurity to combat digital fraud The New Dawn Liberia",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-02T11:06:23.000Z",
-   "updatedAt": "2026-12-02T11:06:23.000Z",
-   "sourceName": "The New Dawn Liberia",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDhmM2Y3WHduZ1RxMlByaDhzX1Ytel91d0ZENEw4SXZ5QnM2SGo3R0JtUHlMRUNoQXNlRGVzM0stODVTb3g1TkFFOGxQMjJ6LVBMcUtyV3lXNW5wTTVfdE1QZ0tVUzJUUmZLMXU5eWlkU3Jid2lkWGxRUWdzLXZnVFRiZC1sY2tzaEpYRzBNR2xLU3lwMkJXNFhYaFE?oc=5",
-   "sources": [
-    {
-     "name": "The New Dawn Liberia",
-     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeDhmM2Y3WHduZ1RxMlByaDhzX1Ytel91d0ZENEw4SXZ5QnM2SGo3R0JtUHlMRUNoQXNlRGVzM0stODVTb3g1TkFFOGxQMjJ6LVBMcUtyV3lXNW5wTTVfdE1QZ0tVUzJUUmZLMXU5eWlkU3Jid2lkWGxRUWdzLXZnVFRiZC1sY2tzaEpYRzBNR2xLU3lwMkJXNFhYaFE?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T11:06:23.000Z",
-     "text": "ACFE calls for stronger cybersecurity to combat digital fraud",
-     "source": "The New Dawn Liberia"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "9ba9541719",
-   "title": "LifeStance data leak exposes millions of patient records",
-   "headline": "LifeStance data leak exposes millions of patient records",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "LifeStance data leak exposes millions of patient records Cybernews",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-12-02T11:05:07.000Z",
-   "updatedAt": "2026-12-02T11:05:07.000Z",
-   "sourceName": "Cybernews",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZ0dQTXNULXJNMjJvSHJzc3pPWnBhNjJBanFnT1pRQjZZRzJKNjdEYVA5RzhkTWR6UmE2ZGlyNDhKQTlnUGJnWE9lSEFsazB2S01jWnZ0Wk0wMGdlNjBqNVFGMmhsal80R3gw?oc=5",
-   "sources": [
-    {
-     "name": "Cybernews",
-     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CZ0dQTXNULXJNMjJvSHJzc3pPWnBhNjJBanFnT1pRQjZZRzJKNjdEYVA5RzhkTWR6UmE2ZGlyNDhKQTlnUGJnWE9lSEFsazB2S01jWnZ0Wk0wMGdlNjBqNVFGMmhsal80R3gw?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T11:05:07.000Z",
-     "text": "LifeStance data leak exposes millions of patient records",
-     "source": "Cybernews"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "a9db19dfec",
-   "title": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack",
-   "headline": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack Українська правда",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-12-02T11:04:00.000Z",
-   "updatedAt": "2026-12-02T11:04:00.000Z",
-   "sourceName": "Українська правда",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52WGJfV1hyV0hZM3VsejJCX3hVTExxVlNjWkRRR2RXMWtJV3dRUTlpUUZFUGgwbDA5bDNySTV4SkVSejVWU2xRVzFuOGtxQ2FCWHlPY0hwOTdsQ0JIcGhKLU5ZbG_SAXBBVV95cUxOS09VSnd3dnNPZzhkRnZJb2pMT25hQXdmLWhsS2w0dlU3ZjRKNGNMT2ZwSDFoaGdOUFk3cUxKOFJSbC03bnp4UTFETDRZMTdIX0VoT2Z0ZllkMkVKRjMzMGJZMVFSbUZKTnNRS1FsQ2Y4?oc=5",
-   "sources": [
-    {
-     "name": "Українська правда",
-     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52WGJfV1hyV0hZM3VsejJCX3hVTExxVlNjWkRRR2RXMWtJV3dRUTlpUUZFUGgwbDA5bDNySTV4SkVSejVWU2xRVzFuOGtxQ2FCWHlPY0hwOTdsQ0JIcGhKLU5ZbG_SAXBBVV95cUxOS09VSnd3dnNPZzhkRnZJb2pMT25hQXdmLWhsS2w0dlU3ZjRKNGNMT2ZwSDFoaGdOUFk3cUxKOFJSbC03bnp4UTFETDRZMTdIX0VoT2Z0ZllkMkVKRjMzMGJZMVFSbUZKTnNRS1FsQ2Y4?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T11:04:00.000Z",
-     "text": "Website of Ukrainian energy company DTEK's Kyiv branch hit by cyberattack",
-     "source": "Українська правда"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "c2862808e9",
-   "title": "AI Cyberattack Rocks Parliament Hill",
-   "headline": "AI Cyberattack Rocks Parliament Hill",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "AI Cyberattack Rocks Parliament Hill readthepeak.com",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-02T11:00:00.000Z",
-   "updatedAt": "2026-12-02T11:00:00.000Z",
-   "sourceName": "readthepeak.com",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GZEtEb20waGhNTFZjUVJhU2w3QWNkTnVBbEY4TG5VanVfRnd2eWJDT3Nib09DbU0ybmlubXBKbkw1QXBhaDdhZ0lHWVN5YlhRU01oaF9qVUw2M3lKTnFJMzRkdTZURi12TjdWbmUzTlVUd21lSTdKU2EyX2NDQQ?oc=5",
-   "sources": [
-    {
-     "name": "readthepeak.com",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GZEtEb20waGhNTFZjUVJhU2w3QWNkTnVBbEY4TG5VanVfRnd2eWJDT3Nib09DbU0ybmlubXBKbkw1QXBhaDdhZ0lHWVN5YlhRU01oaF9qVUw2M3lKTnFJMzRkdTZURi12TjdWbmUzTlVUd21lSTdKU2EyX2NDQQ?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T11:00:00.000Z",
-     "text": "AI Cyberattack Rocks Parliament Hill",
-     "source": "readthepeak.com"
-    },
-    {
-     "at": "2026-12-02T11:00:00.000Z",
-     "text": "AI Cyberattack Rocks Parliament Hill",
-     "source": "readthepeak.com"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "e5b15fce75",
-   "title": "Hesper COO: Fraud AI should work the claim, not just flag it",
-   "headline": "Hesper COO: Fraud AI should work the claim, not just flag it",
-   "category": "AI Scams",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Hesper COO: Fraud AI should work the claim, not just flag it Digital Insurance",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-02T11:00:00.000Z",
-   "updatedAt": "2026-12-02T11:00:00.000Z",
-   "sourceName": "Digital Insurance",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGtmSEh1cUpzaVE3OUhWQk9ob0MzTzlDd0paaHpNWWRoc1BjejRjV1p2bDhpcnVUVXFGemJ1aXUxczZvcWV4MlhEdnZBdGRXdUNnNHFUSUJGTXNsVUNqa0c4QjQwUE1EcWp2UW8wcFFUQ2ZwaVhiand6N0tJU0d1cHkwcFVFdlBCNnV3bGp0NA?oc=5",
-   "sources": [
-    {
-     "name": "Digital Insurance",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbGtmSEh1cUpzaVE3OUhWQk9ob0MzTzlDd0paaHpNWWRoc1BjejRjV1p2bDhpcnVUVXFGemJ1aXUxczZvcWV4MlhEdnZBdGRXdUNnNHFUSUJGTXNsVUNqa0c4QjQwUE1EcWp2UW8wcFFUQ2ZwaVhiand6N0tJU0d1cHkwcFVFdlBCNnV3bGp0NA?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T11:00:00.000Z",
-     "text": "Hesper COO: Fraud AI should work the claim, not just flag it",
-     "source": "Digital Insurance"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "b396e33bbb",
-   "title": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-   "headline": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-   "category": "Fraud",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "what": "OpenAI’s GPT-6 and GPT-6.2 Astra models beat the most difficult cyber range built by the UK’s AI Security Institute (AISI). The post UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round appeared first on SecurityWeek .",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-02T10:47:13.000Z",
-   "updatedAt": "2026-12-02T10:47:13.000Z",
-   "sourceName": "SecurityWeek",
-   "sourceUrl": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/",
-   "sources": [
-    {
-     "name": "SecurityWeek",
-     "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T10:47:13.000Z",
-     "text": "UK’s Hardest AI Hacking Test Doesn’t Survive Its First Round",
-     "source": "SecurityWeek"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
-  },
-  {
-   "id": "fa9dd0108b",
-   "title": "Cyberattack carried out on Batumi City Hall website: A photo of Turkey's first president, Mustafa Kemal Ataturk, and the inscription \"Turks were here\" were placed on the site",
-   "headline": "Cyberattack carried out on Batumi City Hall website: A photo of Turkey's first president, Mustafa Kemal Atatur",
-   "category": "Fraud",
-   "country": "Turkey",
-   "region": "Asia",
-   "what": "Cyberattack carried out on Batumi City Hall website: A photo of Turkey's first president, Mustafa Kemal Ataturk, and the inscription \"Turks were here\" were placed on the site ინტერპრესნიუსი",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-02T10:30:00.000Z",
-   "updatedAt": "2026-12-02T10:30:00.000Z",
-   "sourceName": "ინტერპრესნიუსი",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPX3RPbUJQYlduZ05XVnhtUjFJMmYtSzlZbzhHT3d1a1dHMjIzSkVQbHhtNmhlaTNfM2U5R2xRR0VzTDU1QjhXVmU0N3dvTmE1OFg3Q0ZPOExfSUw2NXVaZy1lOHRFUzU4VmxaMnJtV1RwWHhKcy01QVJaYldaeWNVaFNyTllDYkh5TEt1TlpVRHllSkx3OENvd0lSdGZudWJ1bDlDMXUzSkxoSV94VGg2QUlYd0pJZE1LRWxTM1kxdldBcWJfRS16VzhvS0w0SUlrcnppSXFmSG5aSjREUlR5SF8xb2tReTBkc0lvemJWb3ZneWdZM3pLamNEaVRyMHVjT1dBMEhjU2JDQ1pjUTFVOEc5SEFGOS1JeEhNUkVMUW9VYmpOLVAySDNULW5OOWt2Mmg1a1FYZ0Y?oc=5",
-   "sources": [
-    {
-     "name": "ინტერპრესნიუსი",
-     "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPX3RPbUJQYlduZ05XVnhtUjFJMmYtSzlZbzhHT3d1a1dHMjIzSkVQbHhtNmhlaTNfM2U5R2xRR0VzTDU1QjhXVmU0N3dvTmE1OFg3Q0ZPOExfSUw2NXVaZy1lOHRFUzU4VmxaMnJtV1RwWHhKcy01QVJaYldaeWNVaFNyTllDYkh5TEt1TlpVRHllSkx3OENvd0lSdGZudWJ1bDlDMXUzSkxoSV94VGg2QUlYd0pJZE1LRWxTM1kxdldBcWJfRS16VzhvS0w0SUlrcnppSXFmSG5aSjREUlR5SF8xb2tReTBkc0lvemJWb3ZneWdZM3pLamNEaVRyMHVjT1dBMEhjU2JDQ1pjUTFVOEc5SEFGOS1JeEhNUkVMUW9VYmpOLVAySDNULW5OOWt2Mmg1a1FYZ0Y?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-02T10:30:00.000Z",
-     "text": "Cyberattack carried out on Batumi City Hall website: A photo of Turkey's first president, Mustafa Kemal Ataturk, and the inscription \"Turks were here\" were placed on the site",
-     "source": "ინტერპრესნიუსი"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-03T09:30:55.137Z"
+   "checkedAt": "2026-12-03T10:01:07.108Z"
   }
  ],
  "seen": [
-  "266d10c2c2",
-  "33bfed5823",
-  "2f1ec6a04a",
-  "98d06ac842",
-  "588fc7487a",
-  "687e8d2d76",
-  "81ed2b60d6",
-  "c785ce286f",
-  "5253df9d93",
-  "e0a8331661",
-  "e843a8885f",
-  "3e08867c13",
-  "f9fa1f888e",
-  "9c17d3b4a7",
-  "88574b246b",
-  "b57fb833fe",
-  "cee8f4e8b0",
-  "a893d454a3",
-  "f5a47896b5",
   "e72de8f82d",
   "bb10178b88",
   "5cb6d1df12",
@@ -14729,6 +14733,25 @@
   "e1a95e9c31",
   "0357ebd544",
   "8c1b1a16ae",
-  "4254a7222e"
+  "4254a7222e",
+  "8aaf2daa0c",
+  "4272e15db3",
+  "359ddf608f",
+  "7314e865e7",
+  "e93b393fb9",
+  "294ba67a7e",
+  "a0e98229e4",
+  "3b57a7066a",
+  "0f76fba7d0",
+  "db11db0567",
+  "de820a79c0",
+  "73babd9408",
+  "b504084c2a",
+  "2a7277912f",
+  "b4fbd9747d",
+  "448e8638c8",
+  "71060bd511",
+  "2319b562f8",
+  "ce6b0e4dd1"
  ]
 }

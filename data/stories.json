@@ -1,7 +1,261 @@
 {
- "updatedAt": "2026-12-24T09:31:13.748Z",
+ "updatedAt": "2026-12-24T10:00:56.850Z",
  "sample": false,
  "stories": [
+  {
+   "id": "93c5cb3657",
+   "title": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+   "headline": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+   "category": "Data Breach",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk CFJC Today Kamloops",
+   "how": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk Yahoo News Canada (reported by Yahoo News Canada)",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:56:47.000Z",
+   "updatedAt": "2026-12-24T09:56:47.000Z",
+   "sourceName": "CFJC Today Kamloops",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNjX0ZxQmtNZGlJTEIxNGJkNmNEc0V4N0FGZUd5XzBjTDc0cHl0QzlkeUZFZXJfNmcxSjRQSjNCbzJ3SUt6dzNEck95TnVUQzQtRHFhUmYwSExmeUVJbGpXVjBQUXYycURheFdKNWNBNGdKOTZPQnJGWFp1cm1sMXAwdmY0bzVfVHhCZ3BIOFRta0NfRkVjYWhuSXE5cWJ5ZGxndWt6UlhWbzVaeWR1bUY2ck05Zw?oc=5",
+   "sources": [
+    {
+     "name": "CFJC Today Kamloops",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPamNjX0ZxQmtNZGlJTEIxNGJkNmNEc0V4N0FGZUd5XzBjTDc0cHl0QzlkeUZFZXJfNmcxSjRQSjNCbzJ3SUt6dzNEck95TnVUQzQtRHFhUmYwSExmeUVJbGpXVjBQUXYycURheFdKNWNBNGdKOTZPQnJGWFp1cm1sMXAwdmY0bzVfVHhCZ3BIOFRta0NfRkVjYWhuSXE5cWJ5ZGxndWt6UlhWbzVaeWR1bUY2ck05Zw?oc=5"
+    },
+    {
+     "name": "Yahoo News Canada",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVUNXd0t5ZTl2bVRhbmwyNm1WQ0NVS3BUS1JnS1JsclRkb3lQa29QaHNvVm52RmhkaVNOQUc4OGhhTDEtTVBKTjhzUVpmTFE4RElPaURuUXhDZ2VUcThnaHZNX3VZQm12aDh1R0VBcHo5SWJSTjNha2UtVzBoRkNXUGZYUkY?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:49:04.000Z",
+     "text": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+     "source": "Yahoo News Canada"
+    },
+    {
+     "at": "2026-12-24T09:56:47.000Z",
+     "text": "In the news: Housing market pressures, Alberta data breach, and a Canadian spacewalk",
+     "source": "CFJC Today Kamloops"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
+  {
+   "id": "38cba3a36a",
+   "title": "Singapore Health Group Investigates Cyberattack",
+   "headline": "Singapore Health Group Investigates Cyberattack",
+   "category": "Fraud",
+   "country": "Singapore",
+   "region": "Asia",
+   "what": "Singapore Health Group Investigates Cyberattack www.tokenpost.com",
+   "how": "Not yet reported.",
+   "status": "Investigating",
+   "tone": "blue",
+   "statusText": "Reported as: investigating.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:56:11.000Z",
+   "updatedAt": "2026-12-24T09:56:11.000Z",
+   "sourceName": "www.tokenpost.com",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PMjFpcWs5X19CRFZIYWhhM0ZoQy1iRjYwRzF5OHZTZEEtSDgxcGUxSUVZb0JJN25QSjNPLXctb1VodDk5dUpOMEpiXzRlejhqOFltcUFLU0NQS1k?oc=5",
+   "sources": [
+    {
+     "name": "www.tokenpost.com",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PMjFpcWs5X19CRFZIYWhhM0ZoQy1iRjYwRzF5OHZTZEEtSDgxcGUxSUVZb0JJN25QSjNPLXctb1VodDk5dUpOMEpiXzRlejhqOFltcUFLU0NQS1k?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:56:11.000Z",
+     "text": "Singapore Health Group Investigates Cyberattack",
+     "source": "www.tokenpost.com"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
+  {
+   "id": "880d98c082",
+   "title": "MongoDB warns of critical flaw enabling admin password resets",
+   "headline": "MongoDB warns of critical flaw enabling admin password resets",
+   "category": "Vulnerability",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges.",
+   "how": "Not yet reported.",
+   "status": "Warning issued",
+   "tone": "amber",
+   "statusText": "Reported as: warning issued.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:49:51.000Z",
+   "updatedAt": "2026-12-24T09:49:51.000Z",
+   "sourceName": "BleepingComputer",
+   "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:49:51.000Z",
+     "text": "MongoDB warns of critical flaw enabling admin password resets",
+     "source": "BleepingComputer"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
+  {
+   "id": "8254d125f5",
+   "title": "Suspected AI cyberattack puts Singapore NHG health records at risk",
+   "headline": "Suspected AI cyberattack puts Singapore NHG health records at risk",
+   "category": "Fraud",
+   "country": "Singapore",
+   "region": "Asia",
+   "what": "Suspected AI cyberattack puts Singapore NHG health records at risk NewsBytes",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:36:09.000Z",
+   "updatedAt": "2026-12-24T09:36:09.000Z",
+   "sourceName": "NewsBytes",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0NwNzlWaFBDaU9PVmZpd3MzU1hLa3hnNGNadlNDaXpWcGF6aks1djlkRTZZLU5Uc01LU1paTVFYcHBWbXlmRUx4TXBuMUxtaGVMTVlmSVkyWUpXVWZuMWI2dlhQYm5ZNHBsZmpHcF9BVjMybVBpbjdnNkNKcG1PSjFPSUtYVi1rMXJ2dVR2UldvejJ4VXg0c3prS1VYblhaTzNkR295YlZBaGlyMFFRQWhIdw?oc=5",
+   "sources": [
+    {
+     "name": "NewsBytes",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd0NwNzlWaFBDaU9PVmZpd3MzU1hLa3hnNGNadlNDaXpWcGF6aks1djlkRTZZLU5Uc01LU1paTVFYcHBWbXlmRUx4TXBuMUxtaGVMTVlmSVkyWUpXVWZuMWI2dlhQYm5ZNHBsZmpHcF9BVjMybVBpbjdnNkNKcG1PSjFPSUtYVi1rMXJ2dVR2UldvejJ4VXg0c3prS1VYblhaTzNkR295YlZBaGlyMFFRQWhIdw?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:36:09.000Z",
+     "text": "Suspected AI cyberattack puts Singapore NHG health records at risk",
+     "source": "NewsBytes"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
+  {
+   "id": "5d6daf6b60",
+   "title": "Switzerland urges public to keep emergency cash reserves amid rising cyberattack risks",
+   "headline": "Switzerland urges public to keep emergency cash reserves amid rising cyberattack risks",
+   "category": "Fraud",
+   "country": "Switzerland",
+   "region": "Europe",
+   "what": "Switzerland urges public to keep emergency cash reserves amid rising cyberattack risks Anadolu Ajansı",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:33:23.000Z",
+   "updatedAt": "2026-12-24T09:33:23.000Z",
+   "sourceName": "Anadolu Ajansı",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0s0UjJZNVNoS01kVDRUX1BSbDFybzlYZ3RRdEZhXzZLdE1xbjRoakVqVnI1UUoybkJTWFpkNGZsZDRkSG1HVEZjTDc3cUFwUWo4UGluOXM1ZzRHdFRfVWZCbURiRlFBY0pKQ2dBRllKQ0IzUF9FNFBGWU9LTDQtVVBJOEEyTlNkaDdjaTlBb1M0MXVVN3g0Y21wQ0s0S1A4Z1ZILXY1NmhaM0k0YnI1b19IeG5nMjlLWHRTSHBxTmhLOTdM?oc=5",
+   "sources": [
+    {
+     "name": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0s0UjJZNVNoS01kVDRUX1BSbDFybzlYZ3RRdEZhXzZLdE1xbjRoakVqVnI1UUoybkJTWFpkNGZsZDRkSG1HVEZjTDc3cUFwUWo4UGluOXM1ZzRHdFRfVWZCbURiRlFBY0pKQ2dBRllKQ0IzUF9FNFBGWU9LTDQtVVBJOEEyTlNkaDdjaTlBb1M0MXVVN3g0Y21wQ0s0S1A4Z1ZILXY1NmhaM0k0YnI1b19IeG5nMjlLWHRTSHBxTmhLOTdM?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:33:23.000Z",
+     "text": "Switzerland urges public to keep emergency cash reserves amid rising cyberattack risks",
+     "source": "Anadolu Ajansı"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
+  {
+   "id": "d888781c5a",
+   "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "headline": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "category": "Vulnerability",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host ",
+   "how": "Not yet reported.",
+   "status": "Warning issued",
+   "tone": "amber",
+   "statusText": "Reported as: warning issued.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:24:16.000Z",
+   "updatedAt": "2026-12-24T09:24:16.000Z",
+   "sourceName": "The Hacker News",
+   "sourceUrl": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+   "sources": [
+    {
+     "name": "The Hacker News",
+     "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:24:16.000Z",
+     "text": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+     "source": "The Hacker News"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
+  {
+   "id": "45e56b60dc",
+   "title": "French Interior Ministry Targeted by Cyberattack on Phone System",
+   "headline": "French Interior Ministry Targeted by Cyberattack on Phone System",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "French Interior Ministry Targeted by Cyberattack on Phone System Bloomberg.com",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:21:47.000Z",
+   "updatedAt": "2026-12-24T09:21:47.000Z",
+   "sourceName": "Bloomberg.com",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1cyWmczNnhGYWwycUVEMlkyWHpyTzZsZmMtdzNTWnZnTlhaZ1d0emFtVXEyZ1lsOXpfMjZObVp2MS1aalZ5MUphd2x6WDhMSWh2UklFaEp5dkt3NlB2aHZkcjBOSEdmeEtDLU9xalVleGxWeGtBREFUUXo2Qzh1Z09adnBHZmZ1Mmlac3RvZTgwb0F0LVZmZlB3RUtUZURwN0dQeTlEUXRFMFZKSzdZZE5jNzBvZw?oc=5",
+   "sources": [
+    {
+     "name": "Bloomberg.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1cyWmczNnhGYWwycUVEMlkyWHpyTzZsZmMtdzNTWnZnTlhaZ1d0emFtVXEyZ1lsOXpfMjZObVp2MS1aalZ5MUphd2x6WDhMSWh2UklFaEp5dkt3NlB2aHZkcjBOSEdmeEtDLU9xalVleGxWeGtBREFUUXo2Qzh1Z09adnBHZmZ1Mmlac3RvZTgwb0F0LVZmZlB3RUtUZURwN0dQeTlEUXRFMFZKSzdZZE5jNzBvZw?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:21:47.000Z",
+     "text": "French Interior Ministry Targeted by Cyberattack on Phone System",
+     "source": "Bloomberg.com"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
+  },
   {
    "id": "d1bb7c47a5",
    "title": "Seven held for alleged cyber fraud in Jharkhand's Deoghar",
@@ -35,7 +289,41 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
+  },
+  {
+   "id": "d4619f2e1d",
+   "title": "Seven Arrested In Jharkhand Cyber Fraud Case",
+   "headline": "Seven Arrested In Jharkhand Cyber Fraud Case",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "Seven Arrested In Jharkhand Cyber Fraud Case Rediff.com",
+   "how": "Not yet reported.",
+   "status": "Arrests made",
+   "tone": "green",
+   "statusText": "Reported as: arrests made.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T09:18:16.000Z",
+   "updatedAt": "2026-12-24T09:18:16.000Z",
+   "sourceName": "Rediff.com",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkNHWXZUTnczbHhnTEtQeVZ5R0JkVEw0aklNU0xrX2xEZmhrbnJoUEQ3Y0FTX2xTMTJSc19nQ0ZqNWEybGFLMmM2YlNPUnFXYU81UGlSa0lrb1hzaU1KT2N2WVdyU1JZRlhWWG1EdThfWi1YR0pIVE1xblE2UlVrYlBlTHc2VE56dFF1SzdwQXRSdmpnb1VuMnB1OW7SAZ8BQVVfeXFMTlJ5c21xdEZHY3ZFR3R5S0hJM2dnM3JOWGswdnUyQXV4T2dlNHRoTUVKWjdrR1VEVV9JSXRmazFhV0Q2YWIzTDhFY3RWMHJaNnlaNHZRWERoYzBiNEpjQjNVYXN0cmd1eE1Xem5vYktBMG9pb2lxMHlFaS1FQ0tYT0wyVnpVQzI2VjRlY0pRMUg4eGpPOWxXVGJwYzZaZENv?oc=5",
+   "sources": [
+    {
+     "name": "Rediff.com",
+     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkNHWXZUTnczbHhnTEtQeVZ5R0JkVEw0aklNU0xrX2xEZmhrbnJoUEQ3Y0FTX2xTMTJSc19nQ0ZqNWEybGFLMmM2YlNPUnFXYU81UGlSa0lrb1hzaU1KT2N2WVdyU1JZRlhWWG1EdThfWi1YR0pIVE1xblE2UlVrYlBlTHc2VE56dFF1SzdwQXRSdmpnb1VuMnB1OW7SAZ8BQVVfeXFMTlJ5c21xdEZHY3ZFR3R5S0hJM2dnM3JOWGswdnUyQXV4T2dlNHRoTUVKWjdrR1VEVV9JSXRmazFhV0Q2YWIzTDhFY3RWMHJaNnlaNHZRWERoYzBiNEpjQjNVYXN0cmd1eE1Xem5vYktBMG9pb2lxMHlFaS1FQ0tYT0wyVnpVQzI2VjRlY0pRMUg4eGpPOWxXVGJwYzZaZENv?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T09:18:16.000Z",
+     "text": "Seven Arrested In Jharkhand Cyber Fraud Case",
+     "source": "Rediff.com"
+    }
+   ],
+   "breaking": false,
+   "ai": false
   },
   {
    "id": "9a5476d72d",
@@ -70,7 +358,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ce871192a6",
@@ -105,7 +393,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3dc13a3721",
@@ -140,7 +428,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "9a91486a9b",
@@ -175,7 +463,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f30157b65a",
@@ -210,7 +498,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "61eb4bc3db",
@@ -245,7 +533,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b5ddf7a26c",
@@ -289,7 +577,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "10f2d120a4",
@@ -324,7 +612,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3d14584e25",
@@ -364,7 +652,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "2d1ae5a3e9",
@@ -399,7 +687,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1439ebd336",
@@ -434,7 +722,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
+  },
+  {
+   "id": "da5b7cf48f",
+   "title": "IKEA Hong Kong data breach may affect 16,000 customers via third-party logistics system",
+   "headline": "IKEA Hong Kong data breach may affect 16,000 customers via third-party logistics system",
+   "category": "Data Breach",
+   "country": "Hong Kong",
+   "region": "Asia",
+   "what": "IKEA Hong Kong data breach may affect 16,000 customers via third-party logistics system clb.org.hk",
+   "how": "Not yet reported.",
+   "status": "Unconfirmed",
+   "tone": "gray",
+   "statusText": "Not yet reported.",
+   "severity": 2,
+   "advice": [],
+   "publishedAt": "2026-12-24T08:30:27.000Z",
+   "updatedAt": "2026-12-24T08:30:27.000Z",
+   "sourceName": "clb.org.hk",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalFBa1l3Wm5sajRTYmVvWEVnRWRYdDBZc3pRWDVQUzBQZFpGdnNxUWZ0UUdyUUNIWU1YNTd4SE5PeHMzYkNwUE44S3lJN1NBOU9YRElnbjgtaWRRbkxfVTZ3bXJWUkZJSnBNZHdaUm04dGM5YkQzT2RmaHhySGlZemM5UE1JdkxWdURQUTZUU2NzZ1M0NUdQVEY4N3V1NEpl?oc=5",
+   "sources": [
+    {
+     "name": "clb.org.hk",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalFBa1l3Wm5sajRTYmVvWEVnRWRYdDBZc3pRWDVQUzBQZFpGdnNxUWZ0UUdyUUNIWU1YNTd4SE5PeHMzYkNwUE44S3lJN1NBOU9YRElnbjgtaWRRbkxfVTZ3bXJWUkZJSnBNZHdaUm04dGM5YkQzT2RmaHhySGlZemM5UE1JdkxWdURQUTZUU2NzZ1M0NUdQVEY4N3V1NEpl?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T08:30:27.000Z",
+     "text": "IKEA Hong Kong data breach may affect 16,000 customers via third-party logistics system",
+     "source": "clb.org.hk"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
   },
   {
    "id": "38c8adac9c",
@@ -469,7 +792,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7a499e01cc",
@@ -504,7 +827,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "73203241a7",
@@ -539,7 +862,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d8a072cba6",
@@ -574,7 +897,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3ef7166077",
@@ -609,7 +932,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "648294f902",
@@ -644,7 +967,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "de9a746063",
@@ -679,7 +1002,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "adda12f14d",
@@ -714,7 +1037,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f851db2ac1",
@@ -749,7 +1072,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b7b15892ae",
@@ -784,7 +1107,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8838ffc773",
@@ -819,7 +1142,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6eb7ebdb92",
@@ -854,7 +1177,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "82aa0576b3",
@@ -889,7 +1212,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "25154be718",
@@ -924,7 +1247,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "24fca55645",
@@ -959,7 +1282,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a44a7e269f",
@@ -994,7 +1317,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7c4eaf6d99",
@@ -1029,7 +1352,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e9bbd1a5e0",
@@ -1064,7 +1387,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4f7d5fb2fb",
@@ -1099,7 +1422,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "080b0391fa",
@@ -1134,7 +1457,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a79cc43d50",
@@ -1169,7 +1492,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "badaa7c257",
@@ -1209,7 +1532,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "85474052cc",
@@ -1244,7 +1567,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c6524d29d8",
@@ -1279,7 +1602,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3013b1392f",
@@ -1314,7 +1637,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "28940c8afa",
@@ -1349,7 +1672,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c2fe92e0ea",
@@ -1384,7 +1707,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "54e82266af",
@@ -1419,7 +1742,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f8a11dc181",
@@ -1454,7 +1777,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "968e505e3a",
@@ -1499,7 +1822,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7655c70218",
@@ -1534,7 +1857,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "df78388c6f",
@@ -1578,7 +1901,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b9b7728505",
@@ -1613,7 +1936,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d4bb22f26d",
@@ -1658,7 +1981,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "547913c85a",
@@ -1693,7 +2016,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f184268c23",
@@ -1728,7 +2051,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ba3eab37e1",
@@ -1763,7 +2086,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "328090497e",
@@ -1798,7 +2121,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "9d68857260",
@@ -1833,7 +2156,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3ea7d84c8e",
@@ -1873,7 +2196,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5a4d611cf9",
@@ -1908,7 +2231,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "bb97547b68",
@@ -1943,7 +2266,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a039cef88d",
@@ -1978,7 +2301,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "534bc3ce28",
@@ -2013,7 +2336,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c3b19866b4",
@@ -2053,7 +2376,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "02d2465fab",
@@ -2122,7 +2445,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "771ac18bf5",
@@ -2157,7 +2480,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "bbab20f2f0",
@@ -2192,7 +2515,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "00f1d72ff5",
@@ -2227,7 +2550,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "32e002b381",
@@ -2262,7 +2585,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "506d302eaf",
@@ -2302,7 +2625,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ac98a2cc4e",
@@ -2337,7 +2660,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3e10e7a9fb",
@@ -2372,7 +2695,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7a7935a9e4",
@@ -2407,7 +2730,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a57f447186",
@@ -2451,7 +2774,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4633f0d5e9",
@@ -2486,7 +2809,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6ef4bc1a06",
@@ -2521,7 +2844,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "80adc208a4",
@@ -2556,7 +2879,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ee26fee84f",
@@ -2591,7 +2914,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "23e9449467",
@@ -2626,7 +2949,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1b2eaab066",
@@ -2661,7 +2984,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "921d85db86",
@@ -2696,7 +3019,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "365e7b1141",
@@ -2731,7 +3054,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e698a4e60b",
@@ -2766,7 +3089,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0005c72b79",
@@ -2801,7 +3124,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "788029f590",
@@ -2836,7 +3159,42 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
+  },
+  {
+   "id": "86f896b691",
+   "title": "BB probes 12 banks after cyberattack reports",
+   "headline": "BB probes 12 banks after cyberattack reports",
+   "category": "Fraud",
+   "country": "Unknown",
+   "region": "Other",
+   "what": "BB probes 12 banks after cyberattack reports The Daily Star",
+   "how": "Not yet reported.",
+   "status": "Investigating",
+   "tone": "blue",
+   "statusText": "Reported as: investigating.",
+   "severity": 3,
+   "advice": [],
+   "publishedAt": "2026-12-24T04:12:06.000Z",
+   "updatedAt": "2026-12-24T04:12:06.000Z",
+   "sourceName": "The Daily Star",
+   "sourceUrl": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGNWUmtuSW5EcXI4ajRMMHBvb2NNUVdQU21qQXFXRTlvMkMwVFNHc0FWcEdjYTlXVFRRSlVvUlRkQlVXT0pZNWdrTWtMSUxnSEtWbE51Y09od3lRb2hSOWJMdzF0S1FxTFlxT2Uxb2xyRFFneWM1d3FxbjlVbHJrNHZKaEQxZjNRSUxjYTRTTlppQWg0YWlaamZCSQ?oc=5",
+   "sources": [
+    {
+     "name": "The Daily Star",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVGNWUmtuSW5EcXI4ajRMMHBvb2NNUVdQU21qQXFXRTlvMkMwVFNHc0FWcEdjYTlXVFRRSlVvUlRkQlVXT0pZNWdrTWtMSUxnSEtWbE51Y09od3lRb2hSOWJMdzF0S1FxTFlxT2Uxb2xyRFFneWM1d3FxbjlVbHJrNHZKaEQxZjNRSUxjYTRTTlppQWg0YWlaamZCSQ?oc=5"
+    }
+   ],
+   "updates": [
+    {
+     "at": "2026-12-24T04:12:06.000Z",
+     "text": "BB probes 12 banks after cyberattack reports",
+     "source": "The Daily Star"
+    }
+   ],
+   "breaking": false,
+   "ai": false,
+   "checkedAt": "2026-12-24T10:00:56.850Z"
   },
   {
    "id": "a62d283c01",
@@ -2871,7 +3229,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4013dbe030",
@@ -2915,7 +3273,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f8fecde50e",
@@ -2950,7 +3308,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6664cb4e61",
@@ -2994,7 +3352,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7f0fbe5a1b",
@@ -3034,7 +3392,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f7ee09bd04",
@@ -3074,7 +3432,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0bbbbf503b",
@@ -3109,7 +3467,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6b55863d80",
@@ -3149,7 +3507,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "61d7920bc5",
@@ -3202,7 +3560,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0955f11438",
@@ -3237,7 +3595,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3cbea3b49e",
@@ -3272,7 +3630,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "04e9434bc5",
@@ -3307,7 +3665,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8d288170ec",
@@ -3342,7 +3700,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "416393c68e",
@@ -3377,7 +3735,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "09e5a27e22",
@@ -3439,7 +3797,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f7d9eca722",
@@ -3474,7 +3832,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3ecc71c688",
@@ -3509,7 +3867,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7eb6fb61e4",
@@ -3544,7 +3902,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "99b1c51582",
@@ -3579,7 +3937,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1512f72375",
@@ -3614,7 +3972,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "518fcc0312",
@@ -3649,7 +4007,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7044b8923b",
@@ -3727,7 +4085,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0ee264cd3b",
@@ -3771,7 +4129,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "2221a8402e",
@@ -3824,7 +4182,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "33ecf78af4",
@@ -3859,7 +4217,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "104f033c27",
@@ -3894,7 +4252,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b543ff3c12",
@@ -3929,7 +4287,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "cbf26de693",
@@ -3978,7 +4336,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a25f722b3d",
@@ -4013,7 +4371,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "654a371692",
@@ -4134,7 +4492,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b83a95e74f",
@@ -4169,7 +4527,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "53c68df207",
@@ -4204,7 +4562,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "21597f6aaf",
@@ -4239,7 +4597,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ec22bb53b9",
@@ -4274,7 +4632,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "439462e91b",
@@ -4309,7 +4667,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "fe5204f800",
@@ -4344,7 +4702,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1dd64b31a5",
@@ -4379,7 +4737,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1d75eb7dc0",
@@ -4414,7 +4772,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0410473bdf",
@@ -4458,7 +4816,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "eebefe5213",
@@ -4529,7 +4887,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "27f95f0f79",
@@ -4564,7 +4922,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "be0b178f01",
@@ -4635,6 +4993,11 @@
      "source": "The Straits Times"
     },
     {
+     "at": "2026-12-24T01:07:00.000Z",
+     "text": "Australian government services go dark on holiday cyberattack fears",
+     "source": "The Straits Times"
+    },
+    {
      "at": "2026-12-24T01:14:00.000Z",
      "text": "Australian government services go dark on holiday cyberattack fears",
      "source": "The Manila Times"
@@ -4667,7 +5030,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1b2af226af",
@@ -4702,7 +5065,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1548b1b541",
@@ -4742,7 +5105,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d02db811d9",
@@ -4777,7 +5140,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a12d5d1ba4",
@@ -4812,7 +5175,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "98a38675ab",
@@ -4847,7 +5210,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "051a9cc164",
@@ -4882,7 +5245,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c6603cc6b1",
@@ -4917,7 +5280,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "17102678ae",
@@ -4957,7 +5320,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "cd9e00b5cd",
@@ -4992,7 +5355,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8691248d43",
@@ -5063,7 +5426,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6f0aa188e3",
@@ -5112,7 +5475,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5a687f97d2",
@@ -5147,7 +5510,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "dd9c400d3d",
@@ -5182,7 +5545,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "51b03435d3",
@@ -5217,7 +5580,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "08d88b920e",
@@ -5261,7 +5624,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "85e1d0dce3",
@@ -5296,7 +5659,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "58eb30e5b3",
@@ -5379,7 +5742,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "43606707c8",
@@ -5414,7 +5777,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6c891d0a9d",
@@ -5449,7 +5812,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "443c775a85",
@@ -5484,7 +5847,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ff87c1dbdc",
@@ -5528,7 +5891,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4f5741a23c",
@@ -5563,7 +5926,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0dec9bde1d",
@@ -5598,7 +5961,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d47c98fcc3",
@@ -5633,7 +5996,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "46b06a3f39",
@@ -5668,7 +6031,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d4ff2cd3d6",
@@ -5712,7 +6075,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8d2d2f3732",
@@ -5756,7 +6119,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6ead3df71b",
@@ -5791,7 +6154,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b400fc6df3",
@@ -5826,7 +6189,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "55ba07dc42",
@@ -5861,7 +6224,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "2c530abeac",
@@ -5896,7 +6259,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f94e7c4284",
@@ -5974,7 +6337,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "01d3cd09df",
@@ -6018,7 +6381,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1153c0816d",
@@ -6053,7 +6416,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "07d44bfb11",
@@ -6088,7 +6451,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a41b29df58",
@@ -6132,7 +6495,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "68b0018714",
@@ -6167,7 +6530,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b37555b17c",
@@ -6216,7 +6579,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "977b13fa56",
@@ -6251,7 +6614,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c333275cde",
@@ -6286,7 +6649,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5b9e01c3fb",
@@ -6326,7 +6689,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "885f449fb8",
@@ -6361,7 +6724,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "58c8aae97a",
@@ -6396,7 +6759,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a3844b8546",
@@ -6468,7 +6831,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0f70503596",
@@ -6503,7 +6866,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "213f4ab6d7",
@@ -6520,7 +6883,7 @@
    "severity": 3,
    "advice": [],
    "publishedAt": "2026-12-23T20:56:29.000Z",
-   "updatedAt": "2026-12-24T02:58:50.000Z",
+   "updatedAt": "2026-12-24T09:36:19.000Z",
    "sourceName": "BleepingComputer",
    "sourceUrl": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
    "sources": [
@@ -6531,6 +6894,10 @@
     {
      "name": "CyberSecurityNews",
      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1XcVFTeGhlMXdZWFRSWVpiRWZaaEQ0c0FTU2hRcWNSdUlCYXhLZlgyc3pVTk5sZjd6aHZzUGlNbDVXVGZTUFVFSkJVT1FaenFyd1N3TS02MU1DZ25EaUdJX3EtX0jSAWpBVV95cUxOWlgzVklQQzIzem5EcTFHaXQ1czlrSWI1Q2xjSUtkWnhvVWVsSktIcDVicEEyY3RhVXNtRlptNTZJY3hrekp6WnFJdVpQcGdkUnFqWmNnbjFqMUR6MWxLOEtCR01UMVNZYjF3?oc=5"
+    },
+    {
+     "name": "Bitdefender",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBJZjhGUXJfNXBXUUFNa0Y3MnFwZzlNQnlrUTdRNG1PS05HLWtUTVdHTzNvV2JhSTRpWm9rdU9jQ09ualBYSy1leE5JUW5fN1ZkSjVoUTRYWTY1TGVyRHBqVldnV2VORnJyZEFSdkNrMnZlXzhJUTZ1eWFqRQ?oc=5"
     }
    ],
    "updates": [
@@ -6543,11 +6910,16 @@
      "at": "2026-12-24T02:58:50.000Z",
      "text": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
      "source": "CyberSecurityNews"
+    },
+    {
+     "at": "2026-12-24T09:36:19.000Z",
+     "text": "Casio data breach puts 1.35 million customer records at risk",
+     "source": "Bitdefender"
     }
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ef8a93cc30",
@@ -6582,7 +6954,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f07cfcfeac",
@@ -6617,7 +6989,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c0e5a60570",
@@ -6811,7 +7183,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e33b612b56",
@@ -6846,7 +7218,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "32a3269859",
@@ -6886,7 +7258,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5f8dbc6399",
@@ -6926,7 +7298,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "814840379c",
@@ -6985,7 +7357,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4b2d12d092",
@@ -7020,7 +7392,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "2fb849a8c0",
@@ -7055,7 +7427,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "fc389e0864",
@@ -7090,7 +7462,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0efbbbe643",
@@ -7134,7 +7506,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5e71ec4805",
@@ -7169,7 +7541,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d5dca19d1e",
@@ -7204,7 +7576,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4955651773",
@@ -7239,7 +7611,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5f6da3b262",
@@ -7274,7 +7646,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "734b89b434",
@@ -7309,7 +7681,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "79c9b39266",
@@ -7344,7 +7716,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6250166fbe",
@@ -7397,7 +7769,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "81ab2af210",
@@ -7466,7 +7838,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "2110e94151",
@@ -7501,7 +7873,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "485e41f869",
@@ -7545,7 +7917,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f4b50d1dad",
@@ -7589,7 +7961,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1843007bff",
@@ -7624,7 +7996,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0c9775b2b4",
@@ -7668,7 +8040,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7711fc4c3a",
@@ -7712,7 +8084,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5a080ec220",
@@ -7747,7 +8119,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "ca637c6b06",
@@ -7782,7 +8154,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "cfffccf6e3",
@@ -7831,7 +8203,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0bea2bcd14",
@@ -7866,7 +8238,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "103f506f13",
@@ -7901,7 +8273,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "9ef592a0ec",
@@ -7941,7 +8313,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8d4b3d8df7",
@@ -7976,7 +8348,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e44382821c",
@@ -8011,7 +8383,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0063ede372",
@@ -8046,7 +8418,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e4bdc46cff",
@@ -8081,7 +8453,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "33b36e8d2e",
@@ -8116,7 +8488,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "16bb278961",
@@ -8151,7 +8523,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "14524165f9",
@@ -8191,7 +8563,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c7cbed718c",
@@ -8236,7 +8608,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "07816008b5",
@@ -8271,7 +8643,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3ac2d1f19e",
@@ -8306,7 +8678,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "6148ad209f",
@@ -8341,7 +8713,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "c14f20ea46",
@@ -8381,7 +8753,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a9d34cb9a3",
@@ -8416,7 +8788,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "45ce47d06e",
@@ -8451,7 +8823,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "19a53ca76a",
@@ -8486,7 +8858,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "41686a9b10",
@@ -8521,7 +8893,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "30ed313cbe",
@@ -8556,7 +8928,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "12ee6843f2",
@@ -8600,7 +8972,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "9413b6f0f3",
@@ -8635,7 +9007,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1dd15d1091",
@@ -8670,7 +9042,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5ee954f558",
@@ -8705,7 +9077,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f29a7d59bf",
@@ -8745,7 +9117,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a202bd7661",
@@ -8780,7 +9152,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "66324bfd34",
@@ -8815,7 +9187,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "78e6f12fa3",
@@ -8850,7 +9222,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "25be01c4ca",
@@ -8885,7 +9257,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b3fbc9c7b3",
@@ -8920,7 +9292,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "b3f7712835",
@@ -8955,7 +9327,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "97f70eb50d",
@@ -9004,7 +9376,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "fb8fe2adb0",
@@ -9039,7 +9411,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "52f2cbc21d",
@@ -9074,7 +9446,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "eddce57f8f",
@@ -9109,7 +9481,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "00e4d57980",
@@ -9153,7 +9525,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5a0b760341",
@@ -9188,7 +9560,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "4f309b29a2",
@@ -9223,7 +9595,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0f12026ff1",
@@ -9267,7 +9639,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0e025ebf7a",
@@ -9302,7 +9674,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e6213f2039",
@@ -9337,7 +9709,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "43f28b7bae",
@@ -9399,7 +9771,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d6fc4cc026",
@@ -9439,7 +9811,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0502e09c99",
@@ -9474,7 +9846,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7063dc0051",
@@ -9509,7 +9881,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "9bd005f7d7",
@@ -9544,7 +9916,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8c199f247f",
@@ -9579,7 +9951,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "df4e1d7b9f",
@@ -9614,7 +9986,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "75666b2110",
@@ -9663,7 +10035,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "0c8ebd5978",
@@ -9712,7 +10084,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "bdafedc0bd",
@@ -9783,7 +10155,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "074a7b1ef0",
@@ -9818,7 +10190,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7702ea1b3c",
@@ -9853,7 +10225,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f8c9da25d6",
@@ -9888,7 +10260,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "1f6fd23ce8",
@@ -9932,7 +10304,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a845cb63de",
@@ -9967,7 +10339,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "a50b68b0ce",
@@ -10002,7 +10374,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "85292ac2e4",
@@ -10037,7 +10409,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "5d30c768d1",
@@ -10081,7 +10453,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f44d129379",
@@ -10116,7 +10488,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "be4bc520dd",
@@ -10151,7 +10523,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "99e4e566fe",
@@ -10186,7 +10558,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "2b2db1a9ac",
@@ -10221,7 +10593,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "def381b684",
@@ -10290,7 +10662,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "429096b90d",
@@ -10325,7 +10697,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f53af1ab99",
@@ -10360,7 +10732,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "43b7a26b21",
@@ -10400,7 +10772,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "375c8b5e66",
@@ -10435,7 +10807,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "8af6419a39",
@@ -10488,7 +10860,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "edf1dd816b",
@@ -10532,7 +10904,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f7881bbdd3",
@@ -10572,7 +10944,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "79ac97e076",
@@ -10616,7 +10988,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f5d6be3f79",
@@ -10651,7 +11023,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "f2ad22ea1e",
@@ -10686,7 +11058,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "54f7886948",
@@ -10739,7 +11111,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "df3144809d",
@@ -10774,7 +11146,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "7679656154",
@@ -10809,7 +11181,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "d372184ab1",
@@ -10844,7 +11216,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "030641ce6e",
@@ -10879,7 +11251,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "e4be16184c",
@@ -10914,7 +11286,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "480c6f22ac",
@@ -10992,7 +11364,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "edd3ce5cd8",
@@ -11027,7 +11399,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "245be30d24",
@@ -11062,7 +11434,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "3d0244c287",
@@ -11097,7 +11469,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "36963d7bb7",
@@ -11141,7 +11513,7 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   },
   {
    "id": "00fdeeb9d4",
@@ -11324,438 +11696,10 @@
    ],
    "breaking": false,
    "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "e7d23acad1",
-   "title": "AT&T to pay North Carolina more than $2 million as part of data breach settlement",
-   "headline": "AT&T to pay North Carolina more than $2 million as part of data breach settlement",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "AT&T to pay North Carolina more than $2 million as part of data breach settlement CBS17.com",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:20:32.000Z",
-   "updatedAt": "2026-12-23T14:20:32.000Z",
-   "sourceName": "CBS17.com",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUFZ4TjJpbk13V0Z6YzJUcEdQanAzUUhLeEpVX2F6OUVLemNieU0xQWIwUTlqSUpqT2ZXNXZCc1E4RXZGQmsxa2d0TTJXUHpKMkhhN3hXRV95Ym44cG5GT3N5QWw2X2tMTmdmT0E1VFREdHJlLVBrMnBDVG5RczhLemFKZ2o5TEQ2dTk5cFdfUW9LUW1oanEzV19RdFRpOEE0TnB5X2xWMVNpaE54bklWMXVGNThEclVhLURxN2pxdjFmeGE0SUHSAcsBQVVfeXFMTmo5Um02MG1NTGFkMmJkclByZUtucUw3dVgxS3FsQXJzZEdfRHU1emVjZUVBdWlNU3ltZVRxenhnQVo4MWZUV3I2amdWcEFaWm9GTkZSYnBodldKYjBHaHlHSHBaOXVPU1U3eGt4UHQxWXpYc1Nidlg5a0g3M2pqeGVtc2VTaXY3UUhvdHQ5VFFjYXhScktHdkJQcUwyMWlPN3VyclNrMXRRdVFxbjB5NVlyRUcxa1VpTUdDVVE1RGMzVm1lX2ZvdmRUTVk?oc=5",
-   "sources": [
-    {
-     "name": "CBS17.com",
-     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUFZ4TjJpbk13V0Z6YzJUcEdQanAzUUhLeEpVX2F6OUVLemNieU0xQWIwUTlqSUpqT2ZXNXZCc1E4RXZGQmsxa2d0TTJXUHpKMkhhN3hXRV95Ym44cG5GT3N5QWw2X2tMTmdmT0E1VFREdHJlLVBrMnBDVG5RczhLemFKZ2o5TEQ2dTk5cFdfUW9LUW1oanEzV19RdFRpOEE0TnB5X2xWMVNpaE54bklWMXVGNThEclVhLURxN2pxdjFmeGE0SUHSAcsBQVVfeXFMTmo5Um02MG1NTGFkMmJkclByZUtucUw3dVgxS3FsQXJzZEdfRHU1emVjZUVBdWlNU3ltZVRxenhnQVo4MWZUV3I2amdWcEFaWm9GTkZSYnBodldKYjBHaHlHSHBaOXVPU1U3eGt4UHQxWXpYc1Nidlg5a0g3M2pqeGVtc2VTaXY3UUhvdHQ5VFFjYXhScktHdkJQcUwyMWlPN3VyclNrMXRRdVFxbjB5NVlyRUcxa1VpTUdDVVE1RGMzVm1lX2ZvdmRUTVk?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:20:32.000Z",
-     "text": "AT&T to pay North Carolina more than $2 million as part of data breach settlement",
-     "source": "CBS17.com"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "3c683fa465",
-   "title": "Worried about an AI cyberattack? Build yourself an emergency kit",
-   "headline": "Worried about an AI cyberattack? Build yourself an emergency kit",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Worried about an AI cyberattack? Build yourself an emergency kit AP News",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:20:00.000Z",
-   "updatedAt": "2026-12-23T14:37:48.000Z",
-   "sourceName": "AP News",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLW5MemFKSS1aTjFZcF9XOWxzNnU0YkhZWURaNENGSVRXS0dqbjA5TXBINFpscVdpcGdGN1JSUXp3SVk1a1hkVmhUaGlKTXRTcThWSi1OYklGYlBvSUExVVF5VmprX0x4em9ZTlozd3A1aDZCUmJRMzFVMVdTM1NidEtCbjBwaFN2amVYdE9oOGlqX3dRQl9TaGNkSWFxUk16blRVTTN6SHU0NW1rTjhNLThuOS1SQWkycDA2TldB?oc=5",
-   "sources": [
-    {
-     "name": "AP News",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLW5MemFKSS1aTjFZcF9XOWxzNnU0YkhZWURaNENGSVRXS0dqbjA5TXBINFpscVdpcGdGN1JSUXp3SVk1a1hkVmhUaGlKTXRTcThWSi1OYklGYlBvSUExVVF5VmprX0x4em9ZTlozd3A1aDZCUmJRMzFVMVdTM1NidEtCbjBwaFN2amVYdE9oOGlqX3dRQl9TaGNkSWFxUk16blRVTTN6SHU0NW1rTjhNLThuOS1SQWkycDA2TldB?oc=5"
-    },
-    {
-     "name": "Yahoo",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVVWMURyZ2RwTk11a1NsWDREOHFrQTB6ZjRmblc0TmtnSVd4cnFtTFdPSUVkOS1Kb1FTOWFNNmZreDhWSzQ3OU5fdVo2dGJCSktzWDAtbDJJcU4xQ3ZZM0dlTVZkeDg0T0UzTnFCdVdxZFZENTN3ajMxQlJTeUpNbVBhRzRPTE01TVlsZ1Z6aw?oc=5"
-    },
-    {
-     "name": "Daily Gate City",
-     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNGNVSFpHQzJ2RG91ZjJ6S1E3NGFSWVdNSXJSeTRJZ2Zuc3B0eS00UVF0VkhobDZyc3g3QzRwUGc5bTdaQmEtODh4YmRPa1FJSVQ2UWZIbTFoakwzT0d6NU53cE9tdmhyY1BsMVR0cHRyWVBUamY3bWJOOGJOU3JRbkYwREozLU5YdXZTWkNHSkVhZEpDRjlVLWhDVEtYME1wZUJjb1lkUU5yQjZVUTBKQmtQOVZzZmJZbzhTenoyQnRnb01Za0dHSS1rTExDZW5ZRFBnbGs3WF9uZmtVdFQ1MVlFX0pQR0h4djg0?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:20:00.000Z",
-     "text": "Worried about an AI cyberattack? Build yourself an emergency kit",
-     "source": "AP News"
-    },
-    {
-     "at": "2026-12-23T14:24:45.000Z",
-     "text": "Worried about an AI cyberattack? Build yourself an emergency kit",
-     "source": "Yahoo"
-    },
-    {
-     "at": "2026-12-23T14:37:48.000Z",
-     "text": "Worried about an AI cyberattack? Build yourself an emergency kit",
-     "source": "Daily Gate City"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "f8e1e235a9",
-   "title": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
-   "headline": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
-   "category": "Ransomware",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "(SGQ) Reports Ransomware Incident; Mine Operations Continue TradingView",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:20:00.000Z",
-   "updatedAt": "2026-12-23T14:20:00.000Z",
-   "sourceName": "TradingView",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEY5MTYyOWtnM0dhSlVyem1ZMlQ1NDdWcl95aGRyT1pPM2cwRzlBd3FZSS00eG1LbU8tU1VoUUhEMHRBNzhuZmYxSVZId25CLTZVdU9lbEQwaWd2dzNkeVBKLVY3bVNfenAwd29pSUY2TU5pcUZtZlJkTDJSa0ZzMEhPMUFENlJiSFBBUk9ZZ2xkanpOV1RnRUJLb0ZubjZIZThmRmQtMXIxdUtGRzRqa185cHRvdDZvazBndU1uMzFRUlBqZTFVRkJKWFU0MWVPNXNjb3BSczNidw?oc=5",
-   "sources": [
-    {
-     "name": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVEY5MTYyOWtnM0dhSlVyem1ZMlQ1NDdWcl95aGRyT1pPM2cwRzlBd3FZSS00eG1LbU8tU1VoUUhEMHRBNzhuZmYxSVZId25CLTZVdU9lbEQwaWd2dzNkeVBKLVY3bVNfenAwd29pSUY2TU5pcUZtZlJkTDJSa0ZzMEhPMUFENlJiSFBBUk9ZZ2xkanpOV1RnRUJLb0ZubjZIZThmRmQtMXIxdUtGRzRqa185cHRvdDZvazBndU1uMzFRUlBqZTFVRkJKWFU0MWVPNXNjb3BSczNidw?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:20:00.000Z",
-     "text": "SouthGobi Resources Ltd. (SGQ) Reports Ransomware Incident; Mine Operations Continue",
-     "source": "TradingView"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "e837da84ea",
-   "title": "Guitar Center Data Breach Affects Nearly 4.4 Million",
-   "headline": "Guitar Center Data Breach Affects Nearly 4.4 Million",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Guitar Center Data Breach Affects Nearly 4.4 Million Bitdefender",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:19:35.000Z",
-   "updatedAt": "2026-12-23T14:19:35.000Z",
-   "sourceName": "Bitdefender",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSE5Ra1FWLVpObEFsTGJVYXRJcUlPVE9TMkNoMENGMHRIUnpyb0YzMWZ4cFduVEVCdDJhNVY0VDV0RGl3VnVhNVVWeHFYU29WUmRRUEhCYmFCeDlvMGlKb1VHRTAxVWtBRGJoLWlZMW5fSlhFRUlvZTkxM2dkVVVTdzhGNUhySUxrRkdMcg?oc=5",
-   "sources": [
-    {
-     "name": "Bitdefender",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSE5Ra1FWLVpObEFsTGJVYXRJcUlPVE9TMkNoMENGMHRIUnpyb0YzMWZ4cFduVEVCdDJhNVY0VDV0RGl3VnVhNVVWeHFYU29WUmRRUEhCYmFCeDlvMGlKb1VHRTAxVWtBRGJoLWlZMW5fSlhFRUlvZTkxM2dkVVVTdzhGNUhySUxrRkdMcg?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:19:35.000Z",
-     "text": "Guitar Center Data Breach Affects Nearly 4.4 Million",
-     "source": "Bitdefender"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "813e9d6e5a",
-   "title": "Fidelity Cyberattack UK Exposes Personal Data, Funds Secure",
-   "headline": "Fidelity Cyberattack UK Exposes Personal Data, Funds Secure",
-   "category": "Fraud",
-   "country": "United Kingdom",
-   "region": "Europe",
-   "what": "Fidelity Cyberattack UK Exposes Personal Data, Funds Secure The Cryptonomist",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:10:13.000Z",
-   "updatedAt": "2026-12-23T14:10:13.000Z",
-   "sourceName": "The Cryptonomist",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzUC1ET0FmOEh4dzI5b25scGxuSHdMaHB6Vnkzdm1nSHhta2I1N1V5b0ZXcnFZdFJsQlBLT2hpdGZKWWlNVzFBdkFxWUxRWXN0YzJNaWh3X0c1M2hVT05HTXpxUERWZWdKQVhJNTVMRQ?oc=5",
-   "sources": [
-    {
-     "name": "The Cryptonomist",
-     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBzUC1ET0FmOEh4dzI5b25scGxuSHdMaHB6Vnkzdm1nSHhta2I1N1V5b0ZXcnFZdFJsQlBLT2hpdGZKWWlNVzFBdkFxWUxRWXN0YzJNaWh3X0c1M2hVT05HTXpxUERWZWdKQVhJNTVMRQ?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:10:13.000Z",
-     "text": "Fidelity Cyberattack UK Exposes Personal Data, Funds Secure",
-     "source": "The Cryptonomist"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "3201871802",
-   "title": "USPS confirms cyberattack after criminals steal data — but don't worry, it'll keep working during Christmas",
-   "headline": "USPS confirms cyberattack after criminals steal data — but don't worry, it'll keep working during Christmas",
-   "category": "Fraud",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "USPS confirms cyberattack after criminals steal data — but don't worry, it'll keep working during Christmas TechRadar",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:05:00.000Z",
-   "updatedAt": "2026-12-23T14:05:00.000Z",
-   "sourceName": "TechRadar",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdVdHT2RSQXd6RU5OVDRSLWh3THZsOTA3WmxzRTJpVm0zUXpjcFNTelEyaXRZYUtFTm1LckdNLWNNUVE1bG9RRXhqTmxwU0paMnZvcTBUcmxCZDFPWnVOYl80VlIxbHZQUksydmxqOXRpemtXQktrNVB6b2V1Uk5TTGNzOUotazlXWlFGSEpUYTk1cldtYXIxS3FSVnZhSnVGM2ViSHB1QWVNdklXNDV5R0dHaURSV3dOSEhpcWxyNmkwRm15bUE0cV9TS0RxNUdqeUNkdEI3czY?oc=5",
-   "sources": [
-    {
-     "name": "TechRadar",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdVdHT2RSQXd6RU5OVDRSLWh3THZsOTA3WmxzRTJpVm0zUXpjcFNTelEyaXRZYUtFTm1LckdNLWNNUVE1bG9RRXhqTmxwU0paMnZvcTBUcmxCZDFPWnVOYl80VlIxbHZQUksydmxqOXRpemtXQktrNVB6b2V1Uk5TTGNzOUotazlXWlFGSEpUYTk1cldtYXIxS3FSVnZhSnVGM2ViSHB1QWVNdklXNDV5R0dHaURSV3dOSEhpcWxyNmkwRm15bUE0cV9TS0RxNUdqeUNkdEI3czY?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:05:00.000Z",
-     "text": "USPS confirms cyberattack after criminals steal data — but don't worry, it'll keep working during Christmas",
-     "source": "TechRadar"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "625e423de3",
-   "title": "Blood test giant’s data breach exposes 2.45 million patients",
-   "headline": "Blood test giant’s data breach exposes 2.45 million patients",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Blood test giant’s data breach exposes 2.45 million patients Kurt the CyberGuy",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:01:43.000Z",
-   "updatedAt": "2026-12-23T14:01:43.000Z",
-   "sourceName": "Kurt the CyberGuy",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ05BTnczMy1hQ0dWcVV6M05WT010ZGdSUGxBaUdEVUUzeWRMdE1JcEtNYWUtWjU1SllsRDVrOGpBdGtJTGRWS2JuVVJLMFB4WGJPQ3VhR0RBOUFZemVTT2dHaWFBbkdXNnVOMF9tSTBZSEN6b2o4bWxkN2FfOTljbkZHTzFDWmJZQW1vZzcyVHRpaVU?oc=5",
-   "sources": [
-    {
-     "name": "Kurt the CyberGuy",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ05BTnczMy1hQ0dWcVV6M05WT010ZGdSUGxBaUdEVUUzeWRMdE1JcEtNYWUtWjU1SllsRDVrOGpBdGtJTGRWS2JuVVJLMFB4WGJPQ3VhR0RBOUFZemVTT2dHaWFBbkdXNnVOMF9tSTBZSEN6b2o4bWxkN2FfOTljbkZHTzFDWmJZQW1vZzcyVHRpaVU?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:01:43.000Z",
-     "text": "Blood test giant’s data breach exposes 2.45 million patients",
-     "source": "Kurt the CyberGuy"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "b75fc4cc58",
-   "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-   "headline": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-   "category": "Vulnerability",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:00:00.000Z",
-   "updatedAt": "2026-12-23T14:00:00.000Z",
-   "sourceName": "Infosecurity Magazine",
-   "sourceUrl": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
-   "sources": [
-    {
-     "name": "Infosecurity Magazine",
-     "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:00:00.000Z",
-     "text": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-     "source": "Infosecurity Magazine"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "4426d23162",
-   "title": "Yazio data breach: What 26.5 million affected users should do now",
-   "headline": "Yazio data breach: What 26.5 million affected users should do now",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Yazio data breach: What 26.5 million affected users should do now Notebookcheck",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 3,
-   "advice": [],
-   "publishedAt": "2026-12-23T14:00:00.000Z",
-   "updatedAt": "2026-12-23T15:20:12.000Z",
-   "sourceName": "Notebookcheck",
-   "sourceUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk5MMzhub2cyR1BVVjJjT0VTOTBhYzJZREd2M1MwZm9lUDZjU0MxcEZNLVZVaWVqeThBZUhERl93M2VQTUIxd2d0WG5JQ2E0cFdwSktkVmRxLWd2LXJxSXRXS2V2WmtLb01BLU5lVzlIaUdZUmEtTTU1NTJ6NTc2OHdiSUVZLTh2WGpMVDhDZlJtaWNyQTRhNEs4alN2cU9GbnJHNnJmT2I5bC1KclE?oc=5",
-   "sources": [
-    {
-     "name": "Notebookcheck",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVk5MMzhub2cyR1BVVjJjT0VTOTBhYzJZREd2M1MwZm9lUDZjU0MxcEZNLVZVaWVqeThBZUhERl93M2VQTUIxd2d0WG5JQ2E0cFdwSktkVmRxLWd2LXJxSXRXS2V2WmtLb01BLU5lVzlIaUdZUmEtTTU1NTJ6NTc2OHdiSUVZLTh2WGpMVDhDZlJtaWNyQTRhNEs4alN2cU9GbnJHNnJmT2I5bC1KclE?oc=5"
-    },
-    {
-     "name": "eSecurity Planet",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVFdPUk9yWmMxSGZIeGdxQWhrM1FrZ1BIWHkxSHdPeTM2NTRJWEVwX200WWZUczlGNkJYaDNEZEh3WFJiWVdwU3JlVU1KVXZWWDc4VndSdkVhRTBnQy1vUTJTZXJPeFVXbmtPRVRuS2RZNFBjR0JaNEtXYzNtSHlvUHZn?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T14:00:00.000Z",
-     "text": "Yazio data breach: What 26.5 million affected users should do now",
-     "source": "Notebookcheck"
-    },
-    {
-     "at": "2026-12-23T15:20:12.000Z",
-     "text": "Yazio Breach Exposes Fitness and Personal Data of 26.5 Million Users",
-     "source": "eSecurity Planet"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
-  },
-  {
-   "id": "b818d4dd14",
-   "title": "Game marketplace itch.io discloses data breach affecting early users",
-   "headline": "Game marketplace itch.io discloses data breach affecting early users",
-   "category": "Data Breach",
-   "country": "Unknown",
-   "region": "Other",
-   "what": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server.",
-   "how": "Not yet reported.",
-   "status": "Unconfirmed",
-   "tone": "gray",
-   "statusText": "Not yet reported.",
-   "severity": 2,
-   "advice": [],
-   "publishedAt": "2026-12-23T13:54:39.000Z",
-   "updatedAt": "2026-12-23T23:46:33.000Z",
-   "sourceName": "BleepingComputer",
-   "sourceUrl": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-   "sources": [
-    {
-     "name": "BleepingComputer",
-     "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
-    },
-    {
-     "name": "SC Media",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQkFySDhzWDdXMWNUeFhkcFljY1NKUElPR1llRG90QnZrdF8yd0dNaGdCdHlzckhzQjhNcjA3V3o0VWR3OE9nNDhmT19ZYmRNLUtvSHR1bjN0TjNldnBmR05zbmtITXR2cnJRU0JhUEF2aUNkR3E2dG5OSktIQUt4MHVPbXQ4ZDVoM0hvcVVUVW43Zw?oc=5"
-    }
-   ],
-   "updates": [
-    {
-     "at": "2026-12-23T13:54:39.000Z",
-     "text": "Game marketplace itch.io discloses data breach affecting early users",
-     "source": "BleepingComputer"
-    },
-    {
-     "at": "2026-12-23T13:54:39.000Z",
-     "text": "Game marketplace itch.io discloses data breach affecting early users",
-     "source": "BleepingComputer"
-    },
-    {
-     "at": "2026-12-23T23:46:33.000Z",
-     "text": "Itch.io discloses data breach affecting accounts from 2015",
-     "source": "SC Media"
-    }
-   ],
-   "breaking": false,
-   "ai": false,
-   "checkedAt": "2026-12-24T09:31:13.747Z"
+   "checkedAt": "2026-12-24T10:00:56.849Z"
   }
  ],
  "seen": [
-  "1f4fa99b1a",
-  "173c6ee0e4",
-  "c0fd1b3766",
-  "49f2cec298",
-  "4a926237f6",
-  "9ea2ef3e8c",
-  "61219dfb46",
-  "65247c1f84",
-  "787e0edd4d",
-  "677c53edae",
-  "2f68e857bf",
-  "47be97a389",
-  "fbb2f1018f",
-  "8a504f111f",
-  "b29554326d",
-  "b31576b995",
-  "4ae97e7796",
-  "61cda84910",
-  "1705b8dccd",
-  "4b515fd83c",
-  "385f282d15",
-  "c6fb739d03",
-  "ed494384b8",
-  "1260be2f7b",
-  "f4d2842216",
-  "63ae0c4723",
-  "623df9c35e",
-  "44a6d6e6d4",
-  "bbec9b24ca",
-  "fa2ba818e0",
-  "4625a615ea",
-  "5d43740aa6",
-  "c13c539a86",
-  "83ae15a09b",
-  "ab2a602c9b",
-  "34a0837d72",
-  "fa3a684cc9",
   "1f0a85501c",
   "2d3f550234",
   "aec2c82b7f",
@@ -14718,6 +14662,43 @@
   "328090497e",
   "3e10e7a9fb",
   "c3b2a62969",
-  "45b9ec9960"
+  "45b9ec9960",
+  "93c5cb3657",
+  "38cba3a36a",
+  "880d98c082",
+  "698bfdb0fc",
+  "ec918ee6d5",
+  "4b53f258d0",
+  "a6db897cc3",
+  "1699f4b387",
+  "8254d125f5",
+  "1e3dbb08ce",
+  "5d6daf6b60",
+  "0f39d880d0",
+  "5d6d007f96",
+  "d888781c5a",
+  "41115864b6",
+  "545fbbbf77",
+  "45e56b60dc",
+  "d4619f2e1d",
+  "29fee863a0",
+  "d829521ea0",
+  "a889b75558",
+  "5f862654af",
+  "22e5b38d6e",
+  "da5b7cf48f",
+  "f3e11e98d1",
+  "e49f401b1e",
+  "86f896b691",
+  "6699b74189",
+  "f19fd8ce57",
+  "f9723d4f52",
+  "949b7f5046",
+  "948774b746",
+  "8a0c803ce6",
+  "47305fd1c2",
+  "1ab6b114b9",
+  "8fc324294c",
+  "e5b5ba882d"
  ]
 }
